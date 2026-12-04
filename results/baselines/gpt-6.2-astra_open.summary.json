@@ -1,0 +1,47 @@
+{
+  "overall": {
+    "tasks": 5,
+    "pass@1": 0.8
+  },
+  "by_plugin": {
+    "llmanim": {
+      "tasks": 1,
+      "pass@1": 1.0
+    },
+    "manim-chess": {
+      "tasks": 1,
+      "pass@1": 0.0
+    },
+    "manim-ec": {
+      "tasks": 1,
+      "pass@1": 1.0
+    },
+    "manim-hardware": {
+      "tasks": 1,
+      "pass@1": 1.0
+    },
+    "manim-pymunk": {
+      "tasks": 1,
+      "pass@1": 1.0
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "tasks": 2,
+      "pass@1": 1.0
+    },
+    "hard": {
+      "tasks": 2,
+      "pass@1": 0.5
+    },
+    "medium": {
+      "tasks": 1,
+      "pass@1": 1.0
+    }
+  },
+  "failure_types": {
+    "TypeError": 1
+  },
+  "samples": 5,
+  "tasks_without_predictions": 345
+}

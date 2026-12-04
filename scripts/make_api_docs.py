@@ -17,7 +17,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_CHARS = 9000          # per plugin
-MAX_METHODS = 8           # per class
+MAX_METHODS = 14          # per class, chosen by overlap with the task prompt
 
 
 def plugin_modules():
@@ -104,13 +104,14 @@ def index_for(tops):
                     imp = f"from {top} import {name}"
                 else:
                     imp = f"from {home} import {name}"
-                methods = []
+                methods, mtoks = [], []
                 for mname, m in inspect.getmembers(cls, inspect.isfunction):
                     if mname.startswith("_") or m.__qualname__.split(".")[0] != name:
                         continue
-                    methods.append(f".{mname}{sig(m)}")
+                    methods.append(f".{mname}{sig(m)}  {first_line(m)}".rstrip())
+                    mtoks.append(set(toks(mname) + toks(first_line(m))))
                 entries.append({"name": name, "imp": imp, "sig": sig(cls), "doc": first_line(cls),
-                                "methods": methods[:MAX_METHODS],
+                                "methods": methods, "mtoks": mtoks,
                                 "tokens": toks(name) * 3 + toks(first_line(cls)) + toks(" ".join(
                                     m.split("(")[0] for m in methods))})
         # public functions and anything else callable re-exported at the package top level
@@ -120,11 +121,11 @@ def index_for(tops):
                     continue
                 if inspect.isfunction(obj) and obj.__module__.split(".")[0] == top:
                     entries.append({"name": name, "imp": f"from {top} import {name}", "sig": sig(obj),
-                                    "doc": first_line(obj), "methods": [],
+                                    "doc": first_line(obj), "methods": [], "mtoks": [],
                                     "tokens": toks(name) * 3 + toks(first_line(obj))})
                 elif inspect.isclass(obj) and obj.__module__.split(".")[0] == top:
                     entries.append({"name": name, "imp": f"from {top} import {name}", "sig": sig(obj),
-                                    "doc": first_line(obj), "methods": [],
+                                    "doc": first_line(obj), "methods": [], "mtoks": [],
                                     "tokens": toks(name) * 3 + toks(first_line(obj))})
     return entries
 
@@ -167,9 +168,18 @@ def contents(entries, skip, cap=5000):
     return "\n".join(out)
 
 
-def render(e):
+def pick_methods(e, q, n=MAX_METHODS):
+    scored = []
+    for i, (m, mt) in enumerate(zip(e["methods"], e.get("mtoks", []))):
+        scored.append((-len(q & mt), i, m))
+    scored.sort()
+    keep = sorted(scored[:n], key=lambda x: x[1])      # back to source order
+    return [m for _, _, m in keep]
+
+
+def render(e, q=frozenset()):
     kind = 'def' if e['sig'] and not e['methods'] and e['imp'].split()[-1][:1].islower() else 'class'
-    ms = "\n".join("    " + m for m in e["methods"])
+    ms = "\n".join("    " + m for m in pick_methods(e, set(q)))
     return f"{e['imp']}\n{kind} {e['name']}{e['sig']}  - {e['doc']}" + (f"\n{ms}" if ms else "")
 
 
@@ -181,6 +191,7 @@ def main():
     args.out.mkdir(parents=True, exist_ok=True)
     idx = {pl: index_for(tops) for pl, tops in sorted(plugin_modules().items())}
     hit = tot = vis_hit = 0
+    m_need = m_hit = 0
     sizes, rows, per_plugin = [], [], {}
     for f in sorted((ROOT / "tasks").glob("*/*.json")):
         t = json.loads(f.read_text())
@@ -190,18 +201,28 @@ def main():
         hit += ok
         tot += 1
         pp = per_plugin.setdefault(t["plugin"], [0, 0]); pp[0] += ok; pp[1] += 1
-        text = "\n\n".join(render(e) for e in got)
+        qt = frozenset(toks(t["prompt"]))
+        text = "\n\n".join(render(e, qt) for e in got)
         toc = contents(idx[t["plugin"]], names)
         if toc:
             text += "\n\n# Other public names in this plugin (name only):\n" + toc
         visible = names | {n for n in re.findall(r"[A-Za-z_][A-Za-z0-9_]*", toc)}
         vis_ok = all(c in visible for c in t["required_classes"])
         vis_hit += vis_ok
+        sol = ROOT / t["reference_solution"]
+        if sol.is_file():
+            import ast
+            used = {n.attr for n in ast.walk(ast.parse(sol.read_text())) if isinstance(n, ast.Attribute)}
+            known = {m.split("(")[0].lstrip(".") for e in idx[t["plugin"]] for m in e["methods"]}
+            need = used & known
+            shown = {m for m in need if f".{m}(" in text}
+            m_need += len(need); m_hit += len(shown)
         sizes.append(len(text))
         rows.append({"id": t["id"], "api_docs": text})
     with open(args.out / "open_book.jsonl", "w") as fh:
         for r in rows:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    print(f"methods used by the reference that are shown in the prompt: {m_hit}/{m_need}")
     print(f"required class visible in prompt (details or name list): {vis_hit}/{tot}")
     print(f"required classes retrieved in detail for {hit}/{tot} tasks (k={args.k}); "
           f"avg {sum(sizes)//len(sizes)} chars, max {max(sizes)}")
