@@ -1,0 +1,51 @@
+{
+  "overall": {
+    "tasks": 6,
+    "pass@1": 0.6667
+  },
+  "by_plugin": {
+    "llmanim": {
+      "tasks": 1,
+      "pass@1": 1.0
+    },
+    "manim-chess": {
+      "tasks": 1,
+      "pass@1": 1.0
+    },
+    "manim-dsa": {
+      "tasks": 1,
+      "pass@1": 0.0
+    },
+    "manim-extensions": {
+      "tasks": 1,
+      "pass@1": 1.0
+    },
+    "manim-ml": {
+      "tasks": 1,
+      "pass@1": 0.0
+    },
+    "manim-radar": {
+      "tasks": 1,
+      "pass@1": 1.0
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "tasks": 2,
+      "pass@1": 1.0
+    },
+    "hard": {
+      "tasks": 2,
+      "pass@1": 0.5
+    },
+    "medium": {
+      "tasks": 2,
+      "pass@1": 0.5
+    }
+  },
+  "failure_types": {
+    "TypeError": 2
+  },
+  "samples": 6,
+  "tasks_without_predictions": 344
+}
