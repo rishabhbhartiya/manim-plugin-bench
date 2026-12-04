@@ -1,7 +1,7 @@
 {
   "overall": {
     "tasks": 84,
-    "pass@1": 0.3214
+    "pass@1": 0.5952
   },
   "by_plugin": {
     "llmanim": {
@@ -10,11 +10,11 @@
     },
     "manim-chemistry": {
       "tasks": 7,
-      "pass@1": 0.2857
+      "pass@1": 0.7143
     },
     "manim-chess": {
       "tasks": 5,
-      "pass@1": 0.6
+      "pass@1": 1.0
     },
     "manim-code-blocks-redux": {
       "tasks": 5,
@@ -22,11 +22,11 @@
     },
     "manim-dsa": {
       "tasks": 7,
-      "pass@1": 0.0
+      "pass@1": 0.4286
     },
     "manim-ec": {
       "tasks": 5,
-      "pass@1": 0.6
+      "pass@1": 1.0
     },
     "manim-eng": {
       "tasks": 7,
@@ -34,57 +34,55 @@
     },
     "manim-extensions": {
       "tasks": 7,
-      "pass@1": 0.2857
+      "pass@1": 0.8571
     },
     "manim-hardware": {
       "tasks": 5,
-      "pass@1": 0.4
+      "pass@1": 0.6
     },
     "manim-ml": {
       "tasks": 5,
-      "pass@1": 0.0
+      "pass@1": 0.4
     },
     "manim-pymunk": {
       "tasks": 7,
-      "pass@1": 0.2857
+      "pass@1": 0.7143
     },
     "manim-radar": {
       "tasks": 7,
-      "pass@1": 0.4286
+      "pass@1": 0.7143
     },
     "manim-straightedge-compass": {
       "tasks": 5,
-      "pass@1": 0.6
+      "pass@1": 1.0
     },
     "statanim": {
       "tasks": 7,
-      "pass@1": 0.2857
+      "pass@1": 0.1429
     }
   },
   "by_difficulty": {
     "easy": {
       "tasks": 28,
-      "pass@1": 0.3571
+      "pass@1": 0.6786
     },
     "hard": {
       "tasks": 21,
-      "pass@1": 0.1429
+      "pass@1": 0.5238
     },
     "medium": {
       "tasks": 35,
-      "pass@1": 0.4
+      "pass@1": 0.5714
     }
   },
   "failure_types": {
-    "AttributeError": 16,
-    "TypeError": 13,
-    "ModuleNotFoundError": 7,
-    "ValueError": 6,
-    "NameError": 5,
-    "ImportError": 4,
-    "PluginNotUsed": 3,
-    "OtherCheckFailed": 2,
-    "AssertionError": 1
+    "AttributeError": 12,
+    "TypeError": 7,
+    "PluginNotUsed": 6,
+    "OtherCheckFailed": 3,
+    "ValueError": 3,
+    "NameError": 2,
+    "SyntaxError": 1
   },
   "samples": 84,
   "tasks_without_predictions": 266
