@@ -1,0 +1,32 @@
+{
+  "overall": {
+    "tasks": 5,
+    "pass@1": 0.0
+  },
+  "by_plugin": {
+    "llmanim": {
+      "tasks": 5,
+      "pass@1": 0.0
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "tasks": 2,
+      "pass@1": 0.0
+    },
+    "hard": {
+      "tasks": 1,
+      "pass@1": 0.0
+    },
+    "medium": {
+      "tasks": 2,
+      "pass@1": 0.0
+    }
+  },
+  "failure_types": {
+    "ImportError": 4,
+    "NameError": 1
+  },
+  "samples": 5,
+  "tasks_without_predictions": 345
+}

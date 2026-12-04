@@ -1,0 +1,213 @@
+"""Build a compact API cheat sheet per plugin from the INSTALLED package (open-book prompts).
+
+    python scripts/make_api_docs.py --out api_docs
+
+Writes api_docs/<plugin>.md: for every public class defined in the plugin's modules, its import
+path, signature, first docstring line and public method signatures. Capped per plugin so the
+prompt stays small. Run in the environment where the plugins are installed (the venv).
+"""
+import argparse
+import importlib
+import inspect
+import json
+import pkgutil
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+MAX_CHARS = 9000          # per plugin
+MAX_METHODS = 8           # per class
+
+
+def plugin_modules():
+    mods = defaultdict(set)
+    for f in (ROOT / "tasks").glob("*/*.json"):
+        t = json.loads(f.read_text())
+        for m in t["required_imports"]:
+            mods[t["plugin"]].add(m.split(".")[0])
+    return mods
+
+
+def first_line(obj):
+    d = inspect.getdoc(obj) or ""
+    return d.strip().splitlines()[0][:110] if d.strip() else ""
+
+
+def sig(obj):
+    try:
+        s = str(inspect.signature(obj))
+    except (TypeError, ValueError):
+        return "(...)"
+    return s if len(s) < 160 else s[:157] + "...)"
+
+
+def walk(top):
+    try:
+        pkg = importlib.import_module(top)
+    except Exception as e:
+        print(f"  cannot import {top}: {e}", file=sys.stderr)
+        return
+    yield pkg
+    if hasattr(pkg, "__path__"):
+        for info in pkgutil.walk_packages(pkg.__path__, top + "."):
+            if any(p.startswith("_") for p in info.name.split(".")[1:]):
+                continue
+            try:
+                yield importlib.import_module(info.name)
+            except BaseException:
+                continue
+
+
+import math
+import re
+
+STOP = set("a an the of to in on and or with for from by at as is are be it its this that then each into "
+           "using use show draw animate animation animations make play screen centre center fade out "
+           "side then also over under all one two three four five six seven eight nine ten first last".split())
+
+
+def toks(text):
+    text = re.sub(r"([a-z])([A-Z])", r"\1 \2", text)
+    words = re.findall(r"[A-Za-z]+", text.lower())
+    out = []
+    for w in words:
+        if len(w) > 2 and w not in STOP:
+            out.append(w[:-1] if w.endswith("s") and len(w) > 3 else w)
+    return out
+
+
+def index_for(tops):
+    """List of class entries: import line, signature, doc, method names."""
+    entries, seen = [], set()
+    for top in sorted(tops):
+        if top == "manim":
+            continue
+        top_mod = None
+        try:
+            top_mod = importlib.import_module(top)
+        except Exception:
+            pass
+        for mod in walk(top):
+            for name, cls in inspect.getmembers(mod, inspect.isclass):
+                if name.startswith("_") or cls.__module__.split(".")[0] != top or cls in seen:
+                    continue
+                seen.add(cls)
+                try:
+                    from manim import Scene
+                    if issubclass(cls, Scene) and name.endswith("Demo") or name == "DemoScene":
+                        continue
+                except Exception:
+                    pass
+                home = cls.__module__
+                if top_mod is not None and getattr(top_mod, name, None) is cls:
+                    imp = f"from {top} import {name}"
+                else:
+                    imp = f"from {home} import {name}"
+                methods = []
+                for mname, m in inspect.getmembers(cls, inspect.isfunction):
+                    if mname.startswith("_") or m.__qualname__.split(".")[0] != name:
+                        continue
+                    methods.append(f".{mname}{sig(m)}")
+                entries.append({"name": name, "imp": imp, "sig": sig(cls), "doc": first_line(cls),
+                                "methods": methods[:MAX_METHODS],
+                                "tokens": toks(name) * 3 + toks(first_line(cls)) + toks(" ".join(
+                                    m.split("(")[0] for m in methods))})
+        # public functions and anything else callable re-exported at the package top level
+        if top_mod is not None:
+            for name, obj in inspect.getmembers(top_mod):
+                if name.startswith("_") or inspect.ismodule(obj) or any(e["name"] == name for e in entries):
+                    continue
+                if inspect.isfunction(obj) and obj.__module__.split(".")[0] == top:
+                    entries.append({"name": name, "imp": f"from {top} import {name}", "sig": sig(obj),
+                                    "doc": first_line(obj), "methods": [],
+                                    "tokens": toks(name) * 3 + toks(first_line(obj))})
+                elif inspect.isclass(obj) and obj.__module__.split(".")[0] == top:
+                    entries.append({"name": name, "imp": f"from {top} import {name}", "sig": sig(obj),
+                                    "doc": first_line(obj), "methods": [],
+                                    "tokens": toks(name) * 3 + toks(first_line(obj))})
+    return entries
+
+
+def retrieve(entries, prompt, k):
+    df = defaultdict(int)
+    for e in entries:
+        for t in set(e["tokens"]):
+            df[t] += 1
+    n = max(len(entries), 1)
+    if len(entries) <= 20:            # small plugin: just show everything
+        return list(entries)
+    q = set(toks(prompt))
+    scored = []
+    for e in entries:
+        s = 0.0
+        for t in q:
+            c = e["tokens"].count(t)
+            if c:
+                s += c * math.log(1 + n / df[t])
+        scored.append((s, e))
+    scored.sort(key=lambda x: -x[0])
+    return [e for sc, e in scored[:k] if sc > 0]
+
+
+def contents(entries, skip, cap=5000):
+    """Table of contents: remaining public names grouped by import line, capped."""
+    groups = defaultdict(list)
+    for e in entries:
+        if e["name"] not in skip:
+            groups[e["imp"].rsplit(" import ", 1)[0]].append(e["name"])
+    out, used = [], 0
+    for imp, ns in sorted(groups.items()):
+        line = f"{imp} import {', '.join(sorted(ns))}"
+        if used + len(line) > cap:
+            out.append("# ... (more not listed)")
+            break
+        out.append(line)
+        used += len(line) + 1
+    return "\n".join(out)
+
+
+def render(e):
+    kind = 'def' if e['sig'] and not e['methods'] and e['imp'].split()[-1][:1].islower() else 'class'
+    ms = "\n".join("    " + m for m in e["methods"])
+    return f"{e['imp']}\n{kind} {e['name']}{e['sig']}  - {e['doc']}" + (f"\n{ms}" if ms else "")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", type=Path, default=ROOT / "api_docs")
+    ap.add_argument("--k", type=int, default=15, help="classes per task")
+    args = ap.parse_args()
+    args.out.mkdir(parents=True, exist_ok=True)
+    idx = {pl: index_for(tops) for pl, tops in sorted(plugin_modules().items())}
+    hit = tot = vis_hit = 0
+    sizes, rows, per_plugin = [], [], {}
+    for f in sorted((ROOT / "tasks").glob("*/*.json")):
+        t = json.loads(f.read_text())
+        got = retrieve(idx[t["plugin"]], t["prompt"], args.k)
+        names = {e["name"] for e in got}
+        ok = all(c in names for c in t["required_classes"])
+        hit += ok
+        tot += 1
+        pp = per_plugin.setdefault(t["plugin"], [0, 0]); pp[0] += ok; pp[1] += 1
+        text = "\n\n".join(render(e) for e in got)
+        toc = contents(idx[t["plugin"]], names)
+        if toc:
+            text += "\n\n# Other public names in this plugin (name only):\n" + toc
+        visible = names | {n for n in re.findall(r"[A-Za-z_][A-Za-z0-9_]*", toc)}
+        vis_ok = all(c in visible for c in t["required_classes"])
+        vis_hit += vis_ok
+        sizes.append(len(text))
+        rows.append({"id": t["id"], "api_docs": text})
+    with open(args.out / "open_book.jsonl", "w") as fh:
+        for r in rows:
+            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    print(f"required class visible in prompt (details or name list): {vis_hit}/{tot}")
+    print(f"required classes retrieved in detail for {hit}/{tot} tasks (k={args.k}); "
+          f"avg {sum(sizes)//len(sizes)} chars, max {max(sizes)}")
+    for p, (h, n) in sorted(per_plugin.items()):
+        print(f"  {p}: {h}/{n}")
+
+
+if __name__ == "__main__":
+    main()
