@@ -1,0 +1,6 @@
+{
+  "manim-chess": [
+    "convert_from_PGN: despite its type hint and docstring (`list[str]`), it takes ONE string with the full PGN text, including a header block, e.g. '[Event \"x\"]\\n\\n1. e4 e5 2. Nf3'. Pass FEN=... as a keyword when the game starts from a custom position. It returns a list of (start, end) squares for play_game(scene=..., board=..., moves=...).",
+    "Board has set_board_from_FEN(fen) to set up a position; use that rather than add_piece when a FEN is given."
+  ]
+}

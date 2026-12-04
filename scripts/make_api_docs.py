@@ -20,6 +20,9 @@ MAX_CHARS = 9000          # per plugin
 MAX_METHODS = 14          # per class, chosen by overlap with the task prompt
 
 
+QUIRKS = json.loads((ROOT / "api_docs" / "quirks.json").read_text()) if (ROOT / "api_docs" / "quirks.json").exists() else {}
+
+
 def plugin_modules():
     mods = defaultdict(set)
     for f in (ROOT / "tasks").glob("*/*.json"):
@@ -204,8 +207,11 @@ def main():
         qt = frozenset(toks(t["prompt"]))
         text = "\n\n".join(render(e, qt) for e in got)
         toc = contents(idx[t["plugin"]], names)
+        quirks = QUIRKS.get(t["plugin"])
         if toc:
             text += "\n\n# Other public names in this plugin (name only):\n" + toc
+        if quirks:
+            text += "\n\n# Known documentation errors (corrections):\n" + "\n".join("- " + x for x in quirks)
         visible = names | {n for n in re.findall(r"[A-Za-z_][A-Za-z0-9_]*", toc)}
         vis_ok = all(c in visible for c in t["required_classes"])
         vis_hit += vis_ok
