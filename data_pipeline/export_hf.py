@@ -12,10 +12,12 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
 FIELDS = ["id", "plugin", "plugin_version", "difficulty", "prompt", "required_imports",
           "required_classes", "reference_solution", "checks", "min_duration_s", "tags",
           "notes", "frame_edge_ok"]
@@ -25,7 +27,12 @@ def load():
     rows = []
     for f in sorted((ROOT / "tasks").glob("*/*.json")):
         t = json.loads(f.read_text())
-        t["reference_solution"] = (ROOT / t["reference_solution"]).read_text()
+        from harness.evaluate import find_solution
+        ref = find_solution(ROOT, t["reference_solution"])
+        if ref is None:
+            raise SystemExit(f"missing reference solution {t['reference_solution']}: "
+                             "clone manim-plugin-bench-private next to this repo (or set MPB_PRIVATE_DIR)")
+        t["reference_solution"] = ref.read_text()
         t.setdefault("notes", "")
         t.setdefault("frame_edge_ok", False)
         t.setdefault("tags", [])
@@ -106,7 +113,7 @@ and say so when you report numbers.
 A generated scene passes only if it (1) renders with Manim CE 0.22.1, (2) imports the plugin and
 uses every class in `required_classes` (checked on the AST), (3) lasts at least `min_duration_s`
 seconds, and (4) passes the frame check: not blank and nothing cut off at the final frames.
-The harness is in the GitHub repo (`harness/`); a pinned Docker image fixes plugin versions.
+The harness is in the GitHub repo, https://github.com/rishabhbhartiya/manim-plugin-bench (`harness/`); a pinned Docker image fixes plugin versions.
 All reference solutions pass all checks.
 
 ## Plugins
