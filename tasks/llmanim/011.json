@@ -1,0 +1,26 @@
+{
+  "id": "llmanim/011",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "medium",
+  "prompt": "Using llmanim, show a causal mask over a 4 x 4 score matrix [[1.2, 0.3, -0.5, 0.8], [0.1, 2.0, 0.4, -1.0], [0.7, -0.2, 1.5, 0.6], [0.3, 0.9, -0.4, 1.1]] for the tokens \"I\", \"like\", \"green\", \"tea\" (future positions shown as minus infinity), build it, and highlight the diagonal.",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "CausalMask"
+  ],
+  "reference_solution": "solutions/llmanim/011.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "attention",
+    "causal-mask"
+  ],
+  "notes": "build_anim fades in the grid but animates the mask cells with .animate.set_opacity on mobjects that never enter the scene, so on manim 0.22 the -inf cells never appear. Adding the CausalMask to the scene before build_anim fixes it."
+}

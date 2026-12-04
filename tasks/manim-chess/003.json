@@ -1,0 +1,27 @@
+{
+  "id": "manim-chess/003",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "easy",
+  "prompt": "Using manim-chess, set up the starting position and play the moves e2-e4, e7-e5 and g1-f3 with play_game.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board",
+    "play_game"
+  ],
+  "reference_solution": "solutions/manim-chess/003.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "moves"
+  ],
+  "notes": "play_game moves pieces instantly and waits one second after each move."
+}

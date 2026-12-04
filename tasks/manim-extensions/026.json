@@ -1,0 +1,27 @@
+{
+  "id": "manim-extensions/026",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "hard",
+  "prompt": "Using manim-extensions' SolowDiagram (s=0.25, alpha=0.4, delta=0.08, n=0.02, g=0.02, with the production curve), draw it, write \"Savings rate up\" at the top, play every step of increase_savings(s=0.4) with arrows, then show the consumption and investment shares.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "SolowDiagram"
+  ],
+  "reference_solution": "solutions/manim-extensions/026.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "economics",
+    "solow",
+    "growth"
+  ],
+  "notes": "increase_savings returns a list of animations to play in order."
+}

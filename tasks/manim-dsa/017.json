@@ -1,0 +1,28 @@
+{
+  "id": "manim-dsa/017",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-dsa plugin, build a directed MGraph step by step: starting from an empty graph, animate adding nodes A (left), B (top), C (bottom) and D (right) one at a time, then animate adding the edges A->B, A->C, B->D and C->D one at a time.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MGraph"
+  ],
+  "reference_solution": "solutions/manim-dsa/017.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "graph",
+    "add_node",
+    "add_edge",
+    "incremental"
+  ],
+  "notes": "manim-dsa 0.4.0: an MGraph made from a single node with no edges raises KeyError, so the reference starts from an empty graph."
+}

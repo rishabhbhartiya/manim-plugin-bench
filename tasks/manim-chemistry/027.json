@@ -1,0 +1,27 @@
+{
+  "id": "manim-chemistry/027",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "hard",
+  "prompt": "Using the manim-chemistry plugin, show ethanol (atoms C1 (0, 0), C2 (1.3, 0.75), O3 (2.6, 0); bonds 1-2 single, 2-3 single) and acetic acid (atoms C1 (0, 0), C2 (1.3, 0.75), O3 (2.6, 0), O4 (1.3, 2.25); bonds 1-2 single, 2-3 single, 2-4 double) side by side as NamedMolecules, then circle the C=O double bond of acetic acid in yellow using the molecule's bond-centre lookup, with the label 'C=O' next to the circle.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "NamedMolecule"
+  ],
+  "reference_solution": "solutions/manim-chemistry/027.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "molecule",
+    "comparison",
+    "bond-lookup"
+  ],
+  "notes": "manim-chemistry 0.5.1: bond indices start at 0. manim-chemistry 0.5.1: molecule_from_string(..., format='mol') crashes (the MOL parser expects a list of lines), so the reference writes a temporary .mol file and uses molecule_from_file."
+}

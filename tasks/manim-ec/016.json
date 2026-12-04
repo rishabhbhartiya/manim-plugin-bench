@@ -1,0 +1,28 @@
+{
+  "id": "manim-ec/016",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-ec, animate stagflation in AD-AS with numbered equilibria (P1/Y1, P2/Y2, ...): an adverse supply shock that raises SRAS to 6 with axis arrows, followed by the long-run recovery. Show a caption \"Short run\" during the shock and \"Long run\" during the recovery.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "ADASDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/016.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "ad-as",
+    "supply-shock",
+    "numbered",
+    "caption"
+  ],
+  "notes": "ADASDiagram(numbered_eq=True), as in the plugin README, raises TypeError (the argument is not accepted and reaches Mobject.__init__). Numbered equilibria are enabled with mark_equilibrium(..., numbered=True) instead. The second SRAS shift also leaves a stale SRAS label (the plugin never stores the moved label), which the reference removes."
+}

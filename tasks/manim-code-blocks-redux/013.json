@@ -1,0 +1,27 @@
+{
+  "id": "manim-code-blocks-redux/013",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "medium",
+  "prompt": "Using manim-code-blocks, show a C++ code block (a main function printing with std::cout; leave out #include lines, which the plugin's C++ tokenizer rejects) scaled 1.8x, create it, then move it to the left half and scale it down to 1.2x while the plain text \"Compiled!\" appears on the right.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/013.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "cpp",
+    "layout",
+    "animate"
+  ],
+  "notes": "The C++ tokenizer raises 'Unrecognized Token' on preprocessor lines (#include, #define), so the snippet starts at main()."
+}

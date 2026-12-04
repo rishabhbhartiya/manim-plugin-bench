@@ -1,0 +1,25 @@
+{
+  "id": "manim-code-blocks-redux/001",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "easy",
+  "prompt": "Using manim-code-blocks, show a Python code block for a function add(a, b) that returns a + b, scaled 2x, and animate it in with the block's own create() animations.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/001.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "python",
+    "create"
+  ]
+}

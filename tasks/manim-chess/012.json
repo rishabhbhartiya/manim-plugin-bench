@@ -1,0 +1,26 @@
+{
+  "id": "manim-chess/012",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "medium",
+  "prompt": "Using manim-chess, demonstrate en passant: from the starting position play e2-e4, a7-a6, e4-e5, d7-d5, and then e5xd6 en passant, which removes the black pawn on d5.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board",
+    "play_game"
+  ],
+  "reference_solution": "solutions/manim-chess/012.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "en-passant"
+  ]
+}

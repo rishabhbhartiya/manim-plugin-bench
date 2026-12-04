@@ -1,0 +1,27 @@
+{
+  "id": "manim-pymunk/009",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-pymunk, attach a white 3 by 0.3 bar to a static dot at the origin with a VPivotJoint and drive it with a VSimpleMotor at rate PI, so it spins for 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "VPivotJoint",
+    "VSimpleMotor"
+  ],
+  "reference_solution": "solutions/manim-pymunk/009.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "motor",
+    "pivot-joint"
+  ]
+}

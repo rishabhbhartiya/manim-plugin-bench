@@ -1,0 +1,25 @@
+{
+  "id": "manim-ec/015",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-ec, show faster population growth in the Solow model: raise n from 0.05 to 0.1 with axis arrows, and write the label \"n rises\" in the upper-left corner at the same time.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "SolowDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "solow",
+    "population"
+  ]
+}

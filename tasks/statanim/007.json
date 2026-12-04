@@ -1,0 +1,26 @@
+{
+  "id": "statanim/007",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "easy",
+  "prompt": "Using statanim, show a numeric ticker labeled \"mean\" starting at 0, fade it in, and count it up to 3.14.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "Ticker3D"
+  ],
+  "reference_solution": "solutions/statanim/007.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "ticker",
+    "ui"
+  ],
+  "notes": "Ticker3D.write_in() sets opacity to 0 and then returns FadeIn, so the ticker never becomes visible; use FadeIn(ticker) instead."
+}

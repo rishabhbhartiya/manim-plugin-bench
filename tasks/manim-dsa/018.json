@@ -1,0 +1,29 @@
+{
+  "id": "manim-dsa/018",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-dsa plugin, animate a linear search for 9 in the indexed MArray [8, 3, 6, 1, 9, 4]. Show an MVariable labelled 'i' below the array. For each index, update 'i' and highlight the cell; unhighlight cells that do not match and highlight the matching cell in green, then stop.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MArray",
+    "MVariable"
+  ],
+  "reference_solution": "solutions/manim-dsa/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "array",
+    "linear-search",
+    "variable",
+    "highlight"
+  ],
+  "notes": "manim-dsa 0.4.0: arr[i] returns the wrong cell (an unused hidden element sits at submobject 0), so the reference uses arr.elements[i]."
+}

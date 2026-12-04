@@ -1,0 +1,28 @@
+{
+  "id": "manim-eng/028",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-eng plugin, draw a series Circuit (battery V, R_1 on top, R_2 on the right) with a current label I on R_2. Mark the wire between R_1 and R_2 with a red cross, remove that wire from the circuit, clear the current label, and write 'open circuit: I = 0' in red.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Battery",
+    "Resistor",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/028.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "disconnect",
+    "fault"
+  ]
+}

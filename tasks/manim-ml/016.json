@@ -1,0 +1,29 @@
+{
+  "id": "manim-ml/016",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "hard",
+  "prompt": "Using the manim-ml plugin, fade in the CNN Conv2D(1, 7, 3) -> Conv2D(3, 5, 3) -> FeedForward(3) scaled 1.5x and shifted up, then run its forward pass layer by layer (2 seconds per step) while a caption below the network changes to name the layer currently animating (\"Convolution\" or \"Dense\").",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "Convolutional2DLayer",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/016.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "cnn",
+    "forward-pass",
+    "caption"
+  ],
+  "notes": "NeuralNetwork.make_forward_pass_animation() raises ValueError on manim 0.22 (every step wraps an empty AnimationGroup). The reference plays each layer's make_forward_pass_animation() and skips empty ones. Create() on a network with Conv2D/Image/Embedding layers raises ValueError (empty Succession in the create override), so the reference uses FadeIn."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "manim-extensions/002",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "easy",
+  "prompt": "Using manim-extensions' WriteRandom, write the formula E = mc^2 (scaled 2x) with its parts appearing in random order, lag ratio 0.3.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "WriteRandom"
+  ],
+  "reference_solution": "solutions/manim-extensions/002.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "animation",
+    "mathtex"
+  ]
+}

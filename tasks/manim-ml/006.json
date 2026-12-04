@@ -1,0 +1,26 @@
+{
+  "id": "manim-ml/006",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "easy",
+  "prompt": "Using the manim-ml plugin, draw a 3-4-4-2 feed-forward network with node radius 0.12, node spacing 0.4 and layer spacing 0.4, scaled 1.5x, using Create.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/006.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "layer-options",
+    "spacing"
+  ]
+}

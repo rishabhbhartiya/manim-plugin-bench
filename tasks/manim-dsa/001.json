@@ -1,0 +1,26 @@
+{
+  "id": "manim-dsa/001",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-dsa plugin, show the array [4, 7, 1, 9, 3] as an MArray with index numbers above each cell and the label 'Array' above it. Animate its creation, then wait one second.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MArray"
+  ],
+  "reference_solution": "solutions/manim-dsa/001.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "array",
+    "indexes",
+    "label"
+  ]
+}

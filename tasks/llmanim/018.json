@@ -1,0 +1,26 @@
+{
+  "id": "llmanim/018",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "hard",
+  "prompt": "Using llmanim, show a residual connection: an attention sub-layer box with a residual stream around it. Show the box and the stream, animate data going through the sub-layer, then animate it taking the skip path, and finally activate the box. Show a caption at the top that changes from \"Through the sub-layer\" to \"Skip connection\".",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "SubLayerBox",
+    "ResidualStream"
+  ],
+  "reference_solution": "solutions/llmanim/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "residual",
+    "transformer-block"
+  ]
+}

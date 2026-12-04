@@ -1,0 +1,25 @@
+{
+  "id": "statanim/029",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "hard",
+  "prompt": "Using statanim in a ThreeDScene, show standardisation: draw a normal curve with mean 2 and standard deviation 0.7 (vertical scale 2.5), add its title, and animate standardising it into the standard normal.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "NormalCurve3D"
+  ],
+  "reference_solution": "solutions/statanim/029.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "normal",
+    "standardisation"
+  ]
+}

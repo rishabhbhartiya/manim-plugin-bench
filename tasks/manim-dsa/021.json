@@ -1,0 +1,27 @@
+{
+  "id": "manim-dsa/021",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-dsa plugin, draw a weighted directed MGraph with X on the left, Y in the middle and Z on the right, and edges X->Y (3) and Y->Z (4). Then animate adding a curved edge X->Z with weight 9, highlight the two-hop path X->Y->Z in blue and the direct curved edge in orange.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MGraph"
+  ],
+  "reference_solution": "solutions/manim-dsa/021.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "graph",
+    "weighted",
+    "curved-edge",
+    "highlight"
+  ]
+}

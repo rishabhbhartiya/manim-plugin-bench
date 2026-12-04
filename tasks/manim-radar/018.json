@@ -1,0 +1,26 @@
+{
+  "id": "manim-radar/018",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, burst in an overflow radar chart (Speed, Power, Range, Comfort, Price, Safety = 8, 6, 14, 9, 5, 8, full scale 10), then morph it to 7, 9, 17, 6, 8, 5 with the default burst transition.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "OverflowRadarChart"
+  ],
+  "reference_solution": "solutions/manim-radar/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "overflow",
+    "morph"
+  ]
+}

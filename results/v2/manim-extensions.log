@@ -1,0 +1,35 @@
+[1/30] PASS manim-extensions/001
+[2/30] PASS manim-extensions/002
+[3/30] PASS manim-extensions/004
+[4/30] PASS manim-extensions/003
+[5/30] PASS manim-extensions/005
+[6/30] PASS manim-extensions/006
+[7/30] PASS manim-extensions/008
+[8/30] PASS manim-extensions/007
+[9/30] PASS manim-extensions/010
+[10/30] PASS manim-extensions/009
+[11/30] PASS manim-extensions/011
+[12/30] PASS manim-extensions/012
+[13/30] PASS manim-extensions/013
+[14/30] PASS manim-extensions/014
+[15/30] PASS manim-extensions/015
+[16/30] PASS manim-extensions/016
+[17/30] PASS manim-extensions/017
+[18/30] PASS manim-extensions/018
+[19/30] PASS manim-extensions/019
+[20/30] PASS manim-extensions/021
+[21/30] PASS manim-extensions/020
+[22/30] PASS manim-extensions/023
+[23/30] PASS manim-extensions/022
+[24/30] PASS manim-extensions/025
+[25/30] PASS manim-extensions/024
+[26/30] PASS manim-extensions/026
+[27/30] PASS manim-extensions/027
+[28/30] PASS manim-extensions/029
+[29/30] PASS manim-extensions/028
+[30/30] PASS manim-extensions/030
+{
+  "tasks": 30,
+  "references_passing": 30,
+  "failing": []
+}

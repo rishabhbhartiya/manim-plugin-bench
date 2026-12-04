@@ -1,0 +1,26 @@
+{
+  "id": "llmanim/012",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "medium",
+  "prompt": "Using llmanim, animate softmax over the attention scores [2.0, 1.0, 0.1, -1.0] for the tokens \"the\", \"cat\", \"sat\", \"down\" with its formula shown, then show the effect of lowering the temperature to 0.5.",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "SoftmaxAnim"
+  ],
+  "reference_solution": "solutions/llmanim/012.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "softmax",
+    "attention",
+    "temperature"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "manim-hardware/016",
+  "plugin": "manim-hardware",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-hardware, build the default datapath scaled to 0.7 and shifted up a little, and compute the Fibonacci numbers: set x1 = 1 and x2 = 1, then run ADD cycles that write x3 = x1 + x2, then (x1 = x2 + x3 via source_a=2, source_b=3, destination=1), then (x2 = x3 + x1 via source_a=3, source_b=1, destination=2).",
+  "required_imports": [
+    "manim_hardware"
+  ],
+  "required_classes": [
+    "HardwareDatapath"
+  ],
+  "reference_solution": "solutions/manim-hardware/016.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "datapath",
+    "fibonacci"
+  ]
+}

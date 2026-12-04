@@ -1,0 +1,25 @@
+{
+  "id": "statanim/001",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "easy",
+  "prompt": "Using statanim in a ThreeDScene, show the standard normal distribution as a 3D bell curve (vertical scale 2.5) and play its full reveal.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "NormalCurve3D"
+  ],
+  "reference_solution": "solutions/statanim/001.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "normal",
+    "3d"
+  ]
+}

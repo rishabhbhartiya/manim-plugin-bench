@@ -1,0 +1,27 @@
+{
+  "id": "statanim/015",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "medium",
+  "prompt": "Using statanim in a ThreeDScene, draw the Exponential(rate 1) density with its PDF visualiser, animate the curve, and shade the right tail beyond x = 2.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "PDFVisualizer3D",
+    "ExponentialDist"
+  ],
+  "reference_solution": "solutions/statanim/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "exponential",
+    "pdf",
+    "tail"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "manim-hardware/012",
+  "plugin": "manim-hardware",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-hardware, build a bus with two bound waypoints routing from (-4, -1.5) via (-1, -1.5) and (-1, 1.5) to (4, 1.5), with capacity 16 and stroke colour ORANGE, add it, and pulse a GREEN data packet over 2 seconds.",
+  "required_imports": [
+    "manim_hardware"
+  ],
+  "required_classes": [
+    "DataBus"
+  ],
+  "reference_solution": "solutions/manim-hardware/012.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "bus",
+    "waypoints"
+  ]
+}

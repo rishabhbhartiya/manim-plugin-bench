@@ -1,0 +1,25 @@
+{
+  "id": "manim-radar/009",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "easy",
+  "prompt": "Using manim-radar, build a radar chart over the axes Speed, Power, Range, Comfort, Price and Safety (values 4, 9, 6, 7, 8, 5) and bring it in with its glitchy entrance animation.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart"
+  ],
+  "reference_solution": "solutions/manim-radar/009.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "glitch"
+  ]
+}

@@ -1,0 +1,2 @@
+NO = "no"
+YES = "yes"

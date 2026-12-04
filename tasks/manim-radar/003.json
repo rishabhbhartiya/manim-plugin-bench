@@ -1,0 +1,27 @@
+{
+  "id": "manim-radar/003",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "easy",
+  "prompt": "Using manim-radar, set the scene background to the \"midnight\" theme, reveal a five-axis radar chart (Attack, Defense, Speed, Magic, Luck with values 7, 5, 9, 4, 6), wait, then make it disappear.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart",
+    "set_scene_background"
+  ],
+  "reference_solution": "solutions/manim-radar/003.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "background"
+  ],
+  "notes": "set_scene_background() only sets config.background_color, so called inside construct() (as the README does) it has no effect; the reference also assigns its return value to self.camera.background_color."
+}

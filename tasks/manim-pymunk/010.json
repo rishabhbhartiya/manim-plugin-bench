@@ -1,0 +1,25 @@
+{
+  "id": "manim-pymunk/010",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-pymunk, drop a green 0.6 square from (-2, 2.5) onto a static line tilted downward to the right (from (-5, 0) to (3, -2.5)), with a floor at y=-3 and a static wall at x=5, so it lands, slides off the slope and stops against the wall. Simulate 4 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/010.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "slope",
+    "static-body"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "manim-extensions/023",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions' mindmap TimeLine, build a timeline titled \"Manim\" with the entries 2015, 2020 and 2026, scale it to 12 units wide, fade it in and then color the 2026 node yellow.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "TimeLine"
+  ],
+  "reference_solution": "solutions/manim-extensions/023.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "mindmap",
+    "timeline"
+  ],
+  "notes": "get_node takes a path tuple: (0, 2) is the third child of the root."
+}

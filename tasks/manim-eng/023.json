@@ -1,0 +1,28 @@
+{
+  "id": "manim-eng/023",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, draw a vertical resistor R connected between a V_DD supply symbol above it and a V_SS symbol below it, wired with a Circuit.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "VDD",
+    "VSS",
+    "Resistor",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/023.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "rails"
+  ]
+}

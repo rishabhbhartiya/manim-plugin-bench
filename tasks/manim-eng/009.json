@@ -1,0 +1,25 @@
+{
+  "id": "manim-eng/009",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-eng plugin, draw a resistor labelled R, then animate adding a current arrow labelled I on its left terminal, pointing into the resistor.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Resistor"
+  ],
+  "reference_solution": "solutions/manim-eng/009.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "resistor",
+    "current-arrow"
+  ]
+}

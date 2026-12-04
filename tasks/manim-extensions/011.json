@@ -1,0 +1,26 @@
+{
+  "id": "manim-extensions/011",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions, show three stacked lines of text (\"Given: a > 0\", \"Therefore: a^2 > 0\", \"QED\"), highlight the middle one with HighLightWithLines, wait, then remove the highlight with UnHighLightWithLines.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "HighLightWithLines",
+    "UnHighLightWithLines"
+  ],
+  "reference_solution": "solutions/manim-extensions/011.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "animation",
+    "highlight"
+  ]
+}

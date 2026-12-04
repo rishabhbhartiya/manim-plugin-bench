@@ -1,0 +1,26 @@
+{
+  "id": "manim-ec/020",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-ec, put two smaller supply-and-demand diagrams (axes 4.5 by 3) side by side, titled \"Demand rises\" and \"Supply falls\". In one animation, shift the left demand curve to P = 10 - 0.5Q and the right supply curve to P = 4 + 0.5Q, both with axis arrows.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "SupplyDemandDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/020.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "supply-demand",
+    "comparison",
+    "shift"
+  ]
+}

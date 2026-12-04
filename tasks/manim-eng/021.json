@@ -1,0 +1,28 @@
+{
+  "id": "manim-eng/021",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, draw a doorbell circuit as a Circuit: battery V, a push-to-make switch S on the top wire and a resistor labelled 'bell' on the right. Animate pressing the button (closing it) and then releasing it.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "PushToMakeSwitch",
+    "Battery",
+    "Resistor",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/021.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "push-switch"
+  ]
+}

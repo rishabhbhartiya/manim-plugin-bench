@@ -1,0 +1,27 @@
+{
+  "id": "manim-ml/010",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "medium",
+  "prompt": "Using the manim-ml plugin, build a 3-5-3 network whose hidden layer uses a ReLU activation function and whose output layer uses Sigmoid, scale it 2x, Create it and run a layer-by-layer forward pass.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/010.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "activation-function",
+    "forward-pass"
+  ],
+  "notes": "NeuralNetwork.make_forward_pass_animation() raises ValueError on manim 0.22 (every step wraps an empty AnimationGroup). The reference plays each layer's make_forward_pass_animation() and skips empty ones."
+}

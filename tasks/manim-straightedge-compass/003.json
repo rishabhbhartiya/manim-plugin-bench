@@ -1,0 +1,25 @@
+{
+  "id": "manim-straightedge-compass/003",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "easy",
+  "prompt": "Using manim-straightedge-compass, mark A at (-1, 0) and B at (1.5, 0.5) and draw the circle centred at A that passes through B.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/003.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circle",
+    "through"
+  ]
+}

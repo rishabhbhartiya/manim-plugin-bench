@@ -1,0 +1,27 @@
+{
+  "id": "manim-dsa/013",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-dsa plugin, draw the directed cycle A -> B -> C -> D -> A as an MGraph and let the plugin arrange the nodes with a circular layout instead of giving positions by hand. Animate its creation.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MGraph"
+  ],
+  "reference_solution": "solutions/manim-dsa/013.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "graph",
+    "directed",
+    "layout",
+    "cycle"
+  ]
+}

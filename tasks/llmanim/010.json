@@ -1,0 +1,26 @@
+{
+  "id": "llmanim/010",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "medium",
+  "prompt": "Using llmanim, generate causal attention weights for 4 tokens with make_attention_weights (seed 0; it returns shape (n_heads, seq, seq), so take head 0), show them as an attention heatmap labeled \"the\", \"cat\", \"sat\", \"down\", build it, highlight the row for \"sat\", and annotate the cell where \"sat\" attends to \"cat\".",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "AttentionHeatmap"
+  ],
+  "reference_solution": "solutions/llmanim/010.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "attention",
+    "heatmap",
+    "causal"
+  ]
+}

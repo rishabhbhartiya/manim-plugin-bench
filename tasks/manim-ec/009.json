@@ -1,0 +1,27 @@
+{
+  "id": "manim-ec/009",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-ec, animate a positive demand shock in the AD-AS model: raise the money supply to 30 with axis arrows, and play the short-run AD shift and the long-run SRAS adjustment one after another with a short pause between them.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "ADASDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/009.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "ad-as",
+    "demand-shock",
+    "long-run"
+  ],
+  "notes": "The shock methods return a list of animations that must be played in order."
+}

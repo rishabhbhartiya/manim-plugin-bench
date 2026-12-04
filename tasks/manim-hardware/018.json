@@ -1,0 +1,25 @@
+{
+  "id": "manim-hardware/018",
+  "plugin": "manim-hardware",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-hardware, build the default datapath and make a loop that sums 1 + 2 + 3 + 4: put 1 in x1, 2 in x2, then ADD into x3; write 3 in x1 and ADD x3 and x1 into x3 (source_a=3, source_b=1, destination=3); write 4 in x1 and ADD again into x3. Print the final sum as a Text label \"x3 = 10\" below the datapath.",
+  "required_imports": [
+    "manim_hardware"
+  ],
+  "required_classes": [
+    "HardwareDatapath"
+  ],
+  "reference_solution": "solutions/manim-hardware/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "datapath",
+    "loop"
+  ]
+}

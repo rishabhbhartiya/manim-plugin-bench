@@ -1,0 +1,25 @@
+{
+  "id": "manim-dsa/005",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-dsa plugin, create a stack (MStack) holding 1, 2, 3 and 4 (4 on top). Animate its creation, then animate popping two elements one after the other so only 1 and 2 remain.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MStack"
+  ],
+  "reference_solution": "solutions/manim-dsa/005.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "stack",
+    "pop"
+  ]
+}

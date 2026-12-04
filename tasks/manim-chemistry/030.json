@@ -1,0 +1,26 @@
+{
+  "id": "manim-chemistry/030",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "hard",
+  "prompt": "Using the manim-chemistry plugin, animate shell filling from hydrogen to neon: show a BohrAtom with Z electrons and protons (and a sensible neutron count) next to the element symbol and 'Z = n', and transform it step by step through Z = 1 to 10, ending by circumscribing neon.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "BohrAtom"
+  ],
+  "reference_solution": "solutions/manim-chemistry/030.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "bohr",
+    "sequence",
+    "shell-filling"
+  ]
+}

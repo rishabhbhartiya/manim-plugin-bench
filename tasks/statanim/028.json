@@ -1,0 +1,27 @@
+{
+  "id": "statanim/028",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "hard",
+  "prompt": "Using statanim in a ThreeDScene, draw a 12-bin 3D histogram of 300 standard-normal samples (numpy default_rng(0)), grow it, reveal its summary statistics, and then morph it into a histogram of 300 exponential samples from the same generator.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "Histogram3D",
+    "HistogramConfig"
+  ],
+  "reference_solution": "solutions/statanim/028.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "histogram",
+    "morph",
+    "stats"
+  ]
+}

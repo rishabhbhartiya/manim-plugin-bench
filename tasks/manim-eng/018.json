@@ -1,0 +1,30 @@
+{
+  "id": "manim-eng/018",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, draw a voltage divider: source V_in on the left, R_1 above R_2 in a vertical column, an open output terminal labelled V_out taken from the point between them, and the bottom tied to Ground. Then write V_out = V_in R_2/(R_1+R_2) in the top-right corner.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "VoltageSource",
+    "Resistor",
+    "OpenNode",
+    "Ground",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "divider",
+    "output"
+  ]
+}

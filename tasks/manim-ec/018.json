@@ -1,0 +1,27 @@
+{
+  "id": "manim-ec/018",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-ec, explore the Solow model's consumption/investment split: slide the c and i share braces along the production function from k = 1 to k = 8 over 3 seconds, remove them, and then mark the golden-rule capital level.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "SolowDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "solow",
+    "shares",
+    "golden-rule"
+  ],
+  "notes": "animate_shares_along returns an UpdateFromAlphaFunc on a group that is not yet in the scene, so the group is added first; without that the braces only appear at the end."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "manim-straightedge-compass/013",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "medium",
+  "prompt": "Using manim-straightedge-compass, draw a circle of radius 2 around (-1.5, 0) and a circle of radius 2.5 around (1.5, 0), mark their two intersections P and Q, briefly flash both points, and draw the common chord PQ.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/013.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "intersection",
+    "chord"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "manim-dsa/007",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-dsa plugin, draw an undirected weighted graph (MGraph) with nodes A, B, C, D and edges A-B (4), A-C (2), B-D (5), C-D (8). Place A on the left, B on top, C at the bottom and D on the right. Animate its creation, then highlight the edge A-C.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MGraph"
+  ],
+  "reference_solution": "solutions/manim-dsa/007.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "graph",
+    "weighted",
+    "edge",
+    "highlight"
+  ]
+}

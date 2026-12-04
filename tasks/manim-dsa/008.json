@@ -1,0 +1,28 @@
+{
+  "id": "manim-dsa/008",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-dsa plugin, start from an indexed MArray [1, 2]. Animate appending 3, 4 and 5 one at a time, then animate removing the last element, ending with [1, 2, 3, 4] and correct indexes 0 to 3.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MArray"
+  ],
+  "reference_solution": "solutions/manim-dsa/008.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "array",
+    "append",
+    "pop",
+    "indexes"
+  ],
+  "notes": "manim-dsa 0.4.0: pop() with the default index -1 shifts the new last cell onto its neighbour; the reference passes the last index explicitly."
+}

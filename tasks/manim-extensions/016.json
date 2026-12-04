@@ -1,0 +1,26 @@
+{
+  "id": "manim-extensions/016",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions' TreeDiagram, draw the outcome tree of two coin flips: root \"Start\" with children \"H\" and \"T\", where H has leaves HH and HT and T has leaves TH and TT. Fade it in and then wrap it with an ObjectBorder.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "TreeDiagram",
+    "ObjectBorder"
+  ],
+  "reference_solution": "solutions/manim-extensions/016.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "tree",
+    "probability"
+  ]
+}

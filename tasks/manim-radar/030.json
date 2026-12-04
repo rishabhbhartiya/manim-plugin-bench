@@ -1,0 +1,28 @@
+{
+  "id": "manim-radar/030",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "hard",
+  "prompt": "Using manim-radar, compare three datasets on one radar grid (\"GPT\" 9, 8, 6, 7, 5, \"Llama\" 7, 7, 8, 8, 8, \"Mistral\" 8, 9, 7, 6, 7 over Reasoning, Coding, Speed, Cost, Openness, full scale 10) with small numbers at every vertex (compare_numbers=\"all\"). Reveal it, focus on each dataset in turn for one second, then unfocus.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart",
+    "RadarData"
+  ],
+  "reference_solution": "solutions/manim-radar/030.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "compare",
+    "focus"
+  ],
+  "notes": "focus()/unfocus() are not animations; the chart's updater eases the dimming during the waits."
+}

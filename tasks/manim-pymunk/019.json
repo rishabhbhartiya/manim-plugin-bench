@@ -1,0 +1,26 @@
+{
+  "id": "manim-pymunk/019",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, hang a white 0.6 square from a static dot at (0, 2) with a VSlideJoint (min distance 1, max distance 3) like a slack rope, starting the square at (2, 2), and simulate 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "VSlideJoint"
+  ],
+  "reference_solution": "solutions/manim-pymunk/019.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "slide-joint",
+    "rope"
+  ]
+}

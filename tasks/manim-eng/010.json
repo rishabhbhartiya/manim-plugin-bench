@@ -1,0 +1,27 @@
+{
+  "id": "manim-eng/010",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-eng plugin, draw a variable resistor labelled R_v on the left and a thermistor labelled R_T with the annotation NTC on the right.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "VariableResistor",
+    "Thermistor"
+  ],
+  "reference_solution": "solutions/manim-eng/010.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "resistor",
+    "variable",
+    "sensor"
+  ]
+}

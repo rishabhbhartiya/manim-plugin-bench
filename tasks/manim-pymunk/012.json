@@ -1,0 +1,29 @@
+{
+  "id": "manim-pymunk/012",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, show two meshing gears (12 teeth, radius 1) pinned at (-1.6, 0) and (1.6, 0). Spin the left one at angular velocity PI and couple them with a VGearJoint so the right gear turns the opposite way at the same speed. Run 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "Gear",
+    "VGearJoint",
+    "VPinJoint"
+  ],
+  "reference_solution": "solutions/manim-pymunk/012.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "gear",
+    "gear-joint"
+  ],
+  "notes": "The gears are drawn meshing but do not collide (one filter group); the VGearJoint does the coupling."
+}

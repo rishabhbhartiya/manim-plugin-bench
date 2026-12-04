@@ -1,0 +1,27 @@
+{
+  "id": "statanim/004",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "easy",
+  "prompt": "Using statanim in a ThreeDScene, show a gold 3D coin of radius 0.6 and play a coin-flip animation that lands on tails.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "Coin3D",
+    "CoinFlipAnimation"
+  ],
+  "reference_solution": "solutions/statanim/004.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "coin",
+    "props"
+  ],
+  "notes": "CoinFlipAnimation.build(scene) returns a list of animations to play together."
+}

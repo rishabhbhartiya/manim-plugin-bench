@@ -1,0 +1,28 @@
+{
+  "id": "manim-ml/018",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "hard",
+  "prompt": "Using the manim-ml plugin, Create a 3-5-3 network scaled 2x, run a layer-by-layer forward pass, then shrink it to half size in place and slide it to the left, and write \"Trained!\" on the right.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "forward-pass",
+    "transform",
+    "layout"
+  ],
+  "notes": "NeuralNetwork.make_forward_pass_animation() raises ValueError on manim 0.22 (every step wraps an empty AnimationGroup). The reference plays each layer's make_forward_pass_animation() and skips empty ones. nn.animate.scale(...) raises AttributeError ('ListGroup' has no fill_rgbas); ScaleInPlace and nn.animate.shift work. NeuralNetwork.scale() returns None, so it cannot be chained."
+}

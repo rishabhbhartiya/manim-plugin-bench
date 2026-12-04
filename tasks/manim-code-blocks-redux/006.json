@@ -1,0 +1,25 @@
+{
+  "id": "manim-code-blocks-redux/006",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "easy",
+  "prompt": "Using manim-code-blocks, show a Python code block for a for-loop that prints the numbers 0 to 4, scaled 2x, placed in the upper-left corner of the screen, and fade the whole block in.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/006.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "python",
+    "layout"
+  ]
+}

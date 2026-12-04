@@ -1,0 +1,26 @@
+{
+  "id": "manim-straightedge-compass/017",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "hard",
+  "prompt": "Using manim-straightedge-compass, construct a square inscribed in a circle of radius 2.2 around the origin: draw the circle, draw the horizontal diameter AC, construct its perpendicular bisector with compass arcs of radius 3.2 around A and C (only near the two intersections), draw that bisector to get the vertical diameter with vertices B and D on the circle, and draw the four sides of the square ABCD.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/017.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "square",
+    "perpendicular-bisector",
+    "polygon"
+  ]
+}

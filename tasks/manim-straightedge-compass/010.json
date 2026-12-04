@@ -1,0 +1,24 @@
+{
+  "id": "manim-straightedge-compass/010",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "medium",
+  "prompt": "Using manim-straightedge-compass, bisect a 50-degree angle with vertex O at (-3, -1.5): draw rays of length 5 along 0 and 50 degrees, draw an arc of radius 2 around O between the rays, mark where it meets them as D and E, draw arcs of radius 2 around D and E near their intersection F (the one that is not O), and draw the bisector from O through F.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/010.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "angle-bisector"
+  ]
+}

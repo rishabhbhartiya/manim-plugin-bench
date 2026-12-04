@@ -1,0 +1,28 @@
+{
+  "id": "manim-ml/017",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "hard",
+  "prompt": "Using the manim-ml plugin, show a small 2-3-2 network on the left and a larger 4-6-6-3 network on the right (each scaled 1.5x, with titles \"Small\" and \"Large\"), Create both, then run a layer-by-layer forward pass on the small one followed by the large one.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/017.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "comparison",
+    "forward-pass",
+    "title"
+  ],
+  "notes": "NeuralNetwork.make_forward_pass_animation() raises ValueError on manim 0.22 (every step wraps an empty AnimationGroup). The reference plays each layer's make_forward_pass_animation() and skips empty ones."
+}

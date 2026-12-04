@@ -1,0 +1,27 @@
+{
+  "id": "manim-chemistry/023",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "medium",
+  "prompt": "Using the manim-chemistry plugin, draw acetic acid as a GraphMolecule with element labels (atoms C1 (0, 0), C2 (1.3, 0.75), O3 (2.6, 0), O4 (1.3, 2.25); bonds 1-2 single, 2-3 single, 2-4 double). Dim the methyl carbon (atom 1) and its bond, then box the carboxyl group (atoms 2, 3, 4 and their bonds) in yellow with the label 'COOH'.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "GraphMolecule"
+  ],
+  "reference_solution": "solutions/manim-chemistry/023.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "molecule",
+    "graph",
+    "functional-group"
+  ],
+  "notes": "manim-chemistry 0.5.1: GraphMolecule may store a bond as (to, from), so the reference looks edges up in both orders. manim-chemistry 0.5.1: molecule_from_string(..., format='mol') crashes (the MOL parser expects a list of lines), so the reference writes a temporary .mol file and uses molecule_from_file."
+}

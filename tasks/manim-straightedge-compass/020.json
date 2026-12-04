@@ -1,0 +1,26 @@
+{
+  "id": "manim-straightedge-compass/020",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "hard",
+  "prompt": "Using manim-straightedge-compass, copy a segment (Euclid I.2-style transfer): given segment AB from (-3.5, 1.5) to (-1.5, 2.5) and a point C at (0, -1), use the compass to pick up the length |AB| and draw a circle of that radius around C, then draw a ray from C at 20 degrees, mark where it meets the circle as D, and draw CD in the result color so it has the same length as AB. Finish by showing the text \"|CD| = |AB|\" at the bottom of the screen.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/020.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "copy-segment",
+    "transfer"
+  ],
+  "notes": "The compass is first set on A with radius |AB| (a zero-angle draw_arc with keep_compass=True) so it visibly picks up the length before moving to C."
+}

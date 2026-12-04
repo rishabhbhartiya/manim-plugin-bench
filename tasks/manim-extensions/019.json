@@ -1,0 +1,25 @@
+{
+  "id": "manim-extensions/019",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions' StandingWave, stack the first three harmonics (n = 1, 2, 3) vertically, fade them in, start all three waves and let them oscillate for 2 seconds.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "StandingWave"
+  ],
+  "reference_solution": "solutions/manim-extensions/019.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "physics",
+    "waves"
+  ]
+}

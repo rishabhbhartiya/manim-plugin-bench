@@ -1,0 +1,27 @@
+{
+  "id": "manim-ml/011",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "medium",
+  "prompt": "Using the manim-ml plugin, show dropout on a 3-5-3 network scaled 2x: play the hidden layer's forward pass with nodes 1 and 3 dropped so only the other hidden nodes light up.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/011.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "dropout",
+    "layer-args"
+  ],
+  "notes": "make_neural_network_dropout_animation() crashes on manim 0.22 (empty AnimationGroup), so the reference passes dropout_node_indices to the layer directly. Node indices follow node_group order, which runs from the bottom node up."
+}

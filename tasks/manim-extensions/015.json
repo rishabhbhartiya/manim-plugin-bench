@@ -1,0 +1,25 @@
+{
+  "id": "manim-extensions/015",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions' Trail, attach an orange trail (40 samples) to an orange dot at (2, 0), start tracing, rotate the dot once around the origin, then stop tracing and move the dot up by 1.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "Trail"
+  ],
+  "reference_solution": "solutions/manim-extensions/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "trail",
+    "updater"
+  ]
+}

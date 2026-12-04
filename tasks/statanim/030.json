@@ -1,0 +1,29 @@
+{
+  "id": "statanim/030",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "hard",
+  "prompt": "Using statanim in a ThreeDScene, show conditional probability: build a two-set Venn diagram with P(A) = 0.40, P(B) = 0.35, P(A and B) = 0.15, grow its circles, condition on B, and then show a fixed-in-frame ticker labeled \"P(A|B)\" in the upper-right corner counting from 0 to P(A and B)/P(B).",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "VennDiagram3D",
+    "VennData2",
+    "Ticker3D"
+  ],
+  "reference_solution": "solutions/statanim/030.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "venn",
+    "conditional",
+    "ticker"
+  ],
+  "notes": "Ticker3D.write_in() leaves the ticker invisible (it sets opacity 0 before FadeIn)."
+}

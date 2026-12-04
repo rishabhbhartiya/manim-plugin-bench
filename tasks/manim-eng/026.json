@@ -1,0 +1,30 @@
+{
+  "id": "manim-eng/026",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-eng plugin, draw two circuits side by side: on the left a battery with two resistors R in series, on the right a battery with two resistors R in parallel (with junction nodes). Under them write R_eq = R + R = 2R and R_eq = R·R/(R+R) = R/2.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Battery",
+    "Resistor",
+    "Node",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/026.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "series",
+    "parallel",
+    "comparison"
+  ]
+}

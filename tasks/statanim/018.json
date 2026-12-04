@@ -1,0 +1,25 @@
+{
+  "id": "statanim/018",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "medium",
+  "prompt": "Using statanim in a ThreeDScene, draw a stacked 3D bar chart for categories X, Y, Z with layers [1, 2, 1], [2, 1, 2], [1, 1, 3] (vertical scale 0.5, starting at x = -1), animate it growing, and highlight the bottom layer.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "StackedBarChart3D"
+  ],
+  "reference_solution": "solutions/statanim/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "bar-chart",
+    "stacked"
+  ]
+}

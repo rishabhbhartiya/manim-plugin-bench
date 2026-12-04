@@ -1,0 +1,27 @@
+{
+  "id": "manim-hardware/020",
+  "plugin": "manim-hardware",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-hardware, build a custom machine without HardwareDatapath: a 4-register 8-bit register file on the left, an ALU on the right, and three DataBus objects (register 1 to port_a, register 2 to port_b, port_out back to register 3), all bound with callables. Write 5 and 3, pulse the two input buses together, execute ADD 5 and 3 on the ALU, then pulse the output bus and write 8 into register 3.",
+  "required_imports": [
+    "manim_hardware"
+  ],
+  "required_classes": [
+    "RegisterFile",
+    "ArithmeticLogicUnit",
+    "DataBus"
+  ],
+  "reference_solution": "solutions/manim-hardware/020.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "custom",
+    "buses"
+  ]
+}

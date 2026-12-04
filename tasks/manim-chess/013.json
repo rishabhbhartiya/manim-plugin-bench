@@ -1,0 +1,26 @@
+{
+  "id": "manim-chess/013",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "medium",
+  "prompt": "Using manim-chess, load the endgame FEN \"8/P7/8/8/8/8/k6K/8 w - - 0 1\" and play the pawn move a7-a8 with promotion to a queen.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board",
+    "play_game"
+  ],
+  "reference_solution": "solutions/manim-chess/013.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "promotion"
+  ]
+}

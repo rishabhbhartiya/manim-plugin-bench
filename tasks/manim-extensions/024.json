@@ -1,0 +1,26 @@
+{
+  "id": "manim-extensions/024",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "hard",
+  "prompt": "Using manim-extensions' VMobjectInt, find where a blue circle of radius 2 crosses a red line from (-3, -1) to (3, 1.5). Draw both, then grow a LabelDot at each intersection point labelled P_1, P_2, ... one after another.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "VMobjectInt",
+    "LabelDot"
+  ],
+  "reference_solution": "solutions/manim-extensions/024.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "geometry",
+    "intersection"
+  ]
+}

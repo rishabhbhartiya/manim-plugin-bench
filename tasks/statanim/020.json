@@ -1,0 +1,27 @@
+{
+  "id": "statanim/020",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "medium",
+  "prompt": "Using statanim in a ThreeDScene, draw a two-set 3D Venn diagram with P(A) = 0.40, P(B) = 0.35 and P(A and B) = 0.15. Grow the circles, fill the zones, and animate the inclusion-exclusion formula.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "VennDiagram3D",
+    "VennData2"
+  ],
+  "reference_solution": "solutions/statanim/020.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "venn",
+    "probability"
+  ],
+  "notes": "VennDiagram3D(config) alone builds nothing; use the two_set / three_set factories."
+}

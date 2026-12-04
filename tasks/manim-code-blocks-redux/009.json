@@ -1,0 +1,26 @@
+{
+  "id": "manim-code-blocks-redux/009",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "medium",
+  "prompt": "Using manim-code-blocks, define a custom Theme that colors keywords \"#FF79C6\", functions \"#50FA7B\", strings \"#F1FA8C\", numbers \"#BD93F9\" and comments \"#6272A4\", with bracket colors [\"#FFB86C\", \"#8BE9FD\"]. Use it for a Python code block (a function with a comment, a string and a number), scaled 2x, and create it.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock",
+    "Theme"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/009.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "theme",
+    "python"
+  ]
+}

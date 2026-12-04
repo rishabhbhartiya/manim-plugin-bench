@@ -1,0 +1,25 @@
+{
+  "id": "manim-ml/003",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "easy",
+  "prompt": "Using the manim-ml plugin's FeedForwardNeuralNetwork architecture, create a network from the node counts [3, 4, 3], scale it 2x and animate it with Create.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "FeedForwardNeuralNetwork"
+  ],
+  "reference_solution": "solutions/manim-ml/003.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "architecture",
+    "feed-forward"
+  ]
+}

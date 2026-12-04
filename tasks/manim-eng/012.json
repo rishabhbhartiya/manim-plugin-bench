@@ -1,0 +1,29 @@
+{
+  "id": "manim-eng/012",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, build a Circuit with a 12 V battery on the left, an open switch S on the top wire and a resistor R on the right. Draw it, animate the switch closing, then animate a current label I appearing on the resistor.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Battery",
+    "Switch",
+    "Resistor",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/012.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "switch",
+    "current"
+  ]
+}

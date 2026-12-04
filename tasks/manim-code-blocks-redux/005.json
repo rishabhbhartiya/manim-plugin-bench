@@ -1,0 +1,25 @@
+{
+  "id": "manim-code-blocks-redux/005",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "easy",
+  "prompt": "Using manim-code-blocks, show the JavaScript function function square(x) { return x * x; } as a code block in the DejaVu Sans Mono font, scaled 2x, and create it.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/005.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "javascript",
+    "font"
+  ]
+}

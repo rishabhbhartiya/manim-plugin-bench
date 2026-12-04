@@ -1,0 +1,26 @@
+{
+  "id": "manim-radar/022",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, build a radar chart from a custom RadarConfig (radius 2.4, 4 grid levels, no sweep beam, no rainbow edges) over Speed, Power, Range, Comfort, Price, Safety with values 6, 8, 7, 5, 9, 7, and reveal it.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart",
+    "RadarConfig"
+  ],
+  "reference_solution": "solutions/manim-radar/022.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "config"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "manim-dsa/015",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-dsa plugin, show the indexed MArray [10, 20, 30, 40]. Highlight the cell at index 2, animate changing its value from 30 to 99, then remove the highlight.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MArray"
+  ],
+  "reference_solution": "solutions/manim-dsa/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "array",
+    "set_value",
+    "highlight"
+  ],
+  "notes": "manim-dsa 0.4.0: arr[i] returns the wrong cell (an unused hidden element sits at submobject 0), so the reference uses arr.elements[i]."
+}

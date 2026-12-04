@@ -1,0 +1,27 @@
+{
+  "id": "statanim/022",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "medium",
+  "prompt": "Using statanim in a ThreeDScene, roll two six-sided dice 500 times with the dice-sum accumulator (chart centred at x = 0, vertical scale 0.75), showing 40 rolls one by one so the triangular shape of the sum builds up.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "DiceSumAccumulator"
+  ],
+  "reference_solution": "solutions/statanim/022.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "dice",
+    "simulation",
+    "clt"
+  ],
+  "notes": "run_accumulation takes the scene and plays its own animations; add the accumulator to the scene first. (Replaces DataTable3D, whose rows overlap from every camera angle, and Urn3D, which is built y-up and renders on its side.)"
+}

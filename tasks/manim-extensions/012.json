@@ -1,0 +1,27 @@
+{
+  "id": "manim-extensions/012",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions, draw a base line from (-3, -1) to (3, -1), a point P at (1, 2), the yellow perpendicular from P to the line with PerpendicularLine, a right-angle mark at the foot with PerpendicularSign, and label P and the foot H with LabelDot.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "PerpendicularLine",
+    "PerpendicularSign",
+    "LabelDot"
+  ],
+  "reference_solution": "solutions/manim-extensions/012.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "geometry",
+    "perpendicular"
+  ]
+}

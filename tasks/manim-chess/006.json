@@ -1,0 +1,26 @@
+{
+  "id": "manim-chess/006",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "easy",
+  "prompt": "Using manim-chess, place an evaluation bar just to the left of a chessboard in the starting position, then animate the evaluation to +1.5 and then to -3.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board",
+    "EvaluationBar"
+  ],
+  "reference_solution": "solutions/manim-chess/006.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "eval"
+  ]
+}

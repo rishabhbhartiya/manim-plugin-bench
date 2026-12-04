@@ -1,0 +1,26 @@
+{
+  "id": "manim-code-blocks-redux/016",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "hard",
+  "prompt": "Using manim-code-blocks, show the same \"print hello\" program in four languages (Python, JavaScript, Go, Rust) as code blocks arranged in a 2x2 grid that fits the screen, and create them one after another with a lag, then fade them all out.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/016.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "grid",
+    "multi-language",
+    "lagged"
+  ]
+}

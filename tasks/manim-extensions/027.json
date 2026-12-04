@@ -1,0 +1,27 @@
+{
+  "id": "manim-extensions/027",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "hard",
+  "prompt": "Using manim-extensions' automata module, build the default ManimdeterministicFiniteAutomaton, fit a MovingCameraScene frame around it with 4 units of margin, show the input string \"101\" above it, draw the automaton, and play every step of play_string on that input (0.5 s each).",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "ManimdeterministicFiniteAutomaton"
+  ],
+  "reference_solution": "solutions/manim-extensions/027.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "automata",
+    "dfa",
+    "camera"
+  ],
+  "notes": "The default DFA comes from a JSON template bundled with the plugin."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "manim-eng/004",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-eng plugin, draw a vertical battery symbol (rotated so its terminals point up and down) with the voltage 9 V shown next to it, scaled up and animated with Create.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Battery"
+  ],
+  "reference_solution": "solutions/manim-eng/004.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "battery",
+    "voltage"
+  ]
+}

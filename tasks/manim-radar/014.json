@@ -1,0 +1,27 @@
+{
+  "id": "manim-radar/014",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, compare two models on one radar grid (\"Model A\" 9, 6, 5, 7, 8 in #17B8BA and \"Model B\" 6, 8, 8, 5, 6 in #E868C8, over Accuracy, Speed, Memory, Cost, Robustness, full scale 10), reveal it, then morph both datasets at once with a 0.15 s stagger to A = 7, 8, 6, 8, 9 and B = 8, 7, 9, 6, 5.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart",
+    "RadarData"
+  ],
+  "reference_solution": "solutions/manim-radar/014.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "compare",
+    "morph"
+  ]
+}

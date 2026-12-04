@@ -1,0 +1,25 @@
+{
+  "id": "manim-pymunk/018",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, drop three balls onto a white 3 by 0.3 paddle at (0, -1) that is a kinematic body spinning with angular velocity 1, so the balls get batted away. Simulate 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "kinematic-body",
+    "rotation"
+  ]
+}

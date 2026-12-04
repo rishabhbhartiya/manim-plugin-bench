@@ -1,0 +1,26 @@
+{
+  "id": "manim-ec/010",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-ec, animate a monetary expansion in IS-LM with numbered equilibria: raise the real money supply to 5 so LM shifts right, with axis arrows, keeping the old equilibrium labels visible.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "ISLMDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/010.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "is-lm",
+    "monetary-policy",
+    "numbered"
+  ]
+}

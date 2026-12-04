@@ -1,0 +1,27 @@
+{
+  "id": "manim-pymunk/003",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-pymunk, make an orange 0.6 square slide down a static triangular ramp with corners (-6, -3), (4, -3) and (-6, 1). Start the square on the ramp near (-4.5, 1.2), use friction 0.2, and simulate for 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/003.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "ramp",
+    "friction"
+  ],
+  "frame_edge_ok": true,
+  "notes": "frame_edge_ok: the square slides off the ramp end; on arm64 it reaches the frame edge by the last frame."
+}

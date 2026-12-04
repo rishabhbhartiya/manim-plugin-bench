@@ -1,0 +1,26 @@
+{
+  "id": "manim-straightedge-compass/015",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "medium",
+  "prompt": "Using manim-straightedge-compass, construct the centroid of the triangle A (-3, -2), B (3, -2), C (-0.5, 2.5): draw the three sides, mark the side midpoints (computed with the midpoint helper), draw the three medians, and mark their intersection G in the result color after flashing it.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "triangle",
+    "centroid",
+    "medians"
+  ]
+}

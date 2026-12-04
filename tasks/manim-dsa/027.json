@@ -1,0 +1,28 @@
+{
+  "id": "manim-dsa/027",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-dsa plugin, animate binary search for 23 in the indexed MArray [2, 5, 8, 12, 16, 23, 38, 56, 72]. Show three MVariables labelled lo, mid and hi under the array and update them each step, highlight the mid cell, dim the half that is discarded, and highlight the found cell (index 5) in green.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MArray",
+    "MVariable"
+  ],
+  "reference_solution": "solutions/manim-dsa/027.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "array",
+    "binary-search",
+    "variable"
+  ],
+  "notes": "manim-dsa 0.4.0: arr[i] returns the wrong cell (an unused hidden element sits at submobject 0), so the reference uses arr.elements[i]."
+}

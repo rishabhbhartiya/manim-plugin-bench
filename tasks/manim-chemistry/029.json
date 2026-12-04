@@ -1,0 +1,27 @@
+{
+  "id": "manim-chemistry/029",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "hard",
+  "prompt": "Using the manim-chemistry plugin, show the C-C bond going from ethyne to ethene to ethane as labelled two-carbon GraphMolecules (carbons at (0, 0) and (1.5, 0) with bond order 3, then 2, then 1), switching between them with a title that names each molecule and its bond order, and finish with the note '+ H2 at each step'.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "GraphMolecule"
+  ],
+  "reference_solution": "solutions/manim-chemistry/029.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "molecule",
+    "bond-order",
+    "sequence"
+  ],
+  "notes": "manim-chemistry 0.5.1: molecule_from_string(..., format='mol') crashes (the MOL parser expects a list of lines), so the reference writes a temporary .mol file and uses molecule_from_file."
+}

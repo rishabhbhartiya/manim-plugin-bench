@@ -1,0 +1,25 @@
+{
+  "id": "manim-extensions/007",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "easy",
+  "prompt": "Using manim-extensions' LabelDot, mark the points A (-2, -1), B (2, -1) and C (0, 2) with labels (A and B below, C above) and connect them into a triangle with lines.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "LabelDot"
+  ],
+  "reference_solution": "solutions/manim-extensions/007.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "geometry",
+    "label"
+  ]
+}

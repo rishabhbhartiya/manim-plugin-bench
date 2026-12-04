@@ -1,0 +1,26 @@
+{
+  "id": "manim-radar/004",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "easy",
+  "prompt": "Using manim-radar, create a RadarData snapshot named \"Model A\" in colour #17B8BA over the axes Accuracy, Speed, Memory, Cost and Robustness with values 9, 6, 5, 7, 8 (full scale 10), build a radar chart from it, and reveal it.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart",
+    "RadarData"
+  ],
+  "reference_solution": "solutions/manim-radar/004.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "data"
+  ]
+}

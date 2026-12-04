@@ -1,0 +1,26 @@
+{
+  "id": "statanim/014",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "medium",
+  "prompt": "Using statanim in a ThreeDScene, show the Binomial(10, 0.3) PMF as 3D bars, animate the bars, then morph the chart into Binomial(10, 0.7).",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "PMFVisualizer3D",
+    "BinomialDist"
+  ],
+  "reference_solution": "solutions/statanim/014.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "binomial",
+    "morph"
+  ]
+}

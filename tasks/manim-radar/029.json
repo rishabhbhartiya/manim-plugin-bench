@@ -1,0 +1,26 @@
+{
+  "id": "manim-radar/029",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "hard",
+  "prompt": "Using manim-radar, reveal a radar chart of a student's marks (Maths, Physics, Chemistry, Biology, English, Hindi = 6, 5, 7, 8, 6, 7, full scale 10) named \"Term 1\". Then step through Term 2 (7, 7, 7, 8, 7, 7) and Term 3 (9, 8, 8, 9, 7, 8), each with a morph that renames the chart, turn on the emphasis rim for the final term, and finally make the chart disappear.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart"
+  ],
+  "reference_solution": "solutions/manim-radar/029.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "morph",
+    "sequence"
+  ]
+}

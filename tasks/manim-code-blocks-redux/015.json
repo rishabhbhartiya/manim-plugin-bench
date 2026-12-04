@@ -1,0 +1,26 @@
+{
+  "id": "manim-code-blocks-redux/015",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "medium",
+  "prompt": "Using manim-code-blocks, show a Lua code block with a local table and a for-ipairs loop, scaled 2x. Animate it with the code text and background created over 2 seconds but the title tab created over 0.5 seconds.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "lua",
+    "timing"
+  ],
+  "notes": "create() returns (code background, code text, title background, title) animations."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "manim-ml/007",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "easy",
+  "prompt": "Using the manim-ml plugin, show a 28x28 grayscale image (generate a stripe pattern with numpy) as an ImageLayer feeding a 3-node and then a 3-node feed-forward layer, scaled 2x, and fade the network in.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "ImageLayer",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/007.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "image",
+    "fade-in"
+  ],
+  "notes": "IMG is a 28x28 uint8 diagonal-stripe pattern built with numpy, so no image file is needed. Create() on a network with Conv2D/Image/Embedding layers raises ValueError (empty Succession in the create override), so the reference uses FadeIn."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "manim-pymunk/015",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, knock over a tower: stack five 0.8 blue squares on a floor at y=-3 (centered at x=0) and send a heavy red ball (radius 0.3, density 5) from (-5, -1) at velocity (10, 0) into it. Simulate 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "collision",
+    "density",
+    "stack"
+  ],
+  "frame_edge_ok": true,
+  "notes": "frame_edge_ok: bodies may leave the frame under physics."
+}

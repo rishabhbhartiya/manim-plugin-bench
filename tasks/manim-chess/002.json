@@ -1,0 +1,25 @@
+{
+  "id": "manim-chess/002",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "easy",
+  "prompt": "Using manim-chess, show the position after 1. e4 e5 2. Nf3 Nc6 3. Bc4 (the Italian Game) by loading the FEN \"r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3\".",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board"
+  ],
+  "reference_solution": "solutions/manim-chess/002.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "fen"
+  ]
+}

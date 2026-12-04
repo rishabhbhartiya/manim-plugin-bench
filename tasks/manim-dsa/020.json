@@ -1,0 +1,27 @@
+{
+  "id": "manim-dsa/020",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-dsa plugin, draw an MTree with root A, children B and C, B's children D and E, and C's child F. Animate a preorder depth-first traversal from A, highlighting each node when it is visited and the edge used to reach it.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MTree"
+  ],
+  "reference_solution": "solutions/manim-dsa/020.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "tree",
+    "dfs",
+    "preorder",
+    "highlight"
+  ]
+}

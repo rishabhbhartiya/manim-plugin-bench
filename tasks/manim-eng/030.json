@@ -1,0 +1,30 @@
+{
+  "id": "manim-eng/030",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-eng plugin, show a Thevenin equivalent: draw a 12 V source with R_1 = 4 Ω in series and R_2 = 4 Ω across open terminals a and b, write V_th = 12·4/(4+4) = 6 V and R_th = 4 ∥ 4 = 2 Ω, then replace the circuit with the equivalent 6 V source V_th and R_th = 2 Ω feeding terminals a and b, titled 'Thevenin equivalent'.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "VoltageSource",
+    "Resistor",
+    "Node",
+    "OpenNode",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/030.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "thevenin",
+    "equivalent"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "manim-straightedge-compass/008",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "medium",
+  "prompt": "Using manim-straightedge-compass, perform Euclid's Proposition I.1: given A at (-1.5, -0.5) and B at (1.5, -0.5), draw the circle at A through B and the circle at B through A, mark their upper intersection C, and draw the sides AB, BC and CA of the equilateral triangle.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/008.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "euclid",
+    "equilateral-triangle"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "manim-pymunk/025",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-pymunk, build a simple car on a floor at y=-3: a blue 2.5 by 0.8 body at (-4, -1.6) with two white wheels of radius 0.5 below its bottom corners, each joined to the body with a VPivotJoint at the wheel center and driven by a VSimpleMotor at rate PI so the car drives right. Keep the car's parts from colliding with each other with a shape filter, and drive for 4 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "VPivotJoint",
+    "VSimpleMotor"
+  ],
+  "reference_solution": "solutions/manim-pymunk/025.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "vehicle",
+    "motor",
+    "shape-filter"
+  ],
+  "notes": "VPivotJoint(pivot_world=...) draws its pivot marker and lines at the wrong place (it treats the body-local anchor_a as a world point), so the reference uses anchor_a_local. VSimpleMotor(body, wheel, rate=PI) turns the wheels clockwise relative to the body, which drives right."
+}

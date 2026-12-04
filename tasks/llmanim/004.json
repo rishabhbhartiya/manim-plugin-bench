@@ -1,0 +1,26 @@
+{
+  "id": "llmanim/004",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "easy",
+  "prompt": "Using llmanim, show a context window of 12 token slots, make it appear, fill the first 7 slots, and fade in its usage label.",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "ContextWindowBar"
+  ],
+  "reference_solution": "solutions/llmanim/004.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "context-window",
+    "tokenization"
+  ],
+  "notes": "fill_up_to takes the scene and plays its own animations; show_usage_label returns a Text to animate."
+}

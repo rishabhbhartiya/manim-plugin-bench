@@ -1,0 +1,28 @@
+{
+  "id": "manim-chess/010",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "medium",
+  "prompt": "Using manim-chess, play 1. d4 d5 2. c4 e6 3. Nc3 Nf6 (as square-to-square moves) with an evaluation bar to the left of the board that updates after each move to 0.3, 0.2, 0.4, 0.3, 0.3, 0.2.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board",
+    "EvaluationBar",
+    "play_game"
+  ],
+  "reference_solution": "solutions/manim-chess/010.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "eval",
+    "game"
+  ]
+}

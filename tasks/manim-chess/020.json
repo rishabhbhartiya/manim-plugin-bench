@@ -1,0 +1,25 @@
+{
+  "id": "manim-chess/020",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "hard",
+  "prompt": "Using manim-chess in a MovingCameraScene, load the FEN \"6k1/5ppp/8/8/8/8/5PPP/R5K1 w - - 0 1\", zoom the camera in to half width centred on the e8 square (so the whole back rank is in view), move the rook a1-a8 to give mate while zoomed in, mark g8, then zoom the camera back out to the whole board.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board"
+  ],
+  "reference_solution": "solutions/manim-chess/020.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "camera"
+  ]
+}

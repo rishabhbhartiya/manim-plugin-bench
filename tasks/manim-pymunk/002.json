@@ -1,0 +1,25 @@
+{
+  "id": "manim-pymunk/002",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-pymunk, drop three filled balls of radius 0.3 (red at x=-2, green at x=0, blue at x=2, all at y=2) onto a static floor at y=-3 with elasticity 0.9 so they bounce, and simulate for 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/002.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "elasticity",
+    "bounce"
+  ]
+}

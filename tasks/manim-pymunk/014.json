@@ -1,0 +1,25 @@
+{
+  "id": "manim-pymunk/014",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, fire a cannonball: a white ball of radius 0.3 resting at (-5, -2.7) on a floor at y=-3 gets an impulse of (1.2, 1.4) applied at its center, so it arcs to the right and bounces. Simulate 4 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/014.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "impulse",
+    "projectile"
+  ]
+}

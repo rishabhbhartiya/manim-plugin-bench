@@ -1,0 +1,29 @@
+{
+  "id": "manim-ml/012",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "medium",
+  "prompt": "Using the manim-ml plugin, build a small CNN: a Convolutional2DLayer with 1 feature map of size 7 and filter size 3, then one with 3 feature maps of size 5 and filter size 3, then a 3-node feed-forward layer. Scale it 1.5x, fade it in and animate the forward pass with each step lasting 2 seconds.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "Convolutional2DLayer",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/012.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "cnn",
+    "convolution",
+    "forward-pass"
+  ],
+  "notes": "NeuralNetwork.make_forward_pass_animation() raises ValueError on manim 0.22 (every step wraps an empty AnimationGroup). The reference plays each layer's make_forward_pass_animation() and skips empty ones. Create() on a network with Conv2D/Image/Embedding layers raises ValueError (empty Succession in the create override), so the reference uses FadeIn. Without run_time the convolution sweep makes a ~2 minute video."
+}

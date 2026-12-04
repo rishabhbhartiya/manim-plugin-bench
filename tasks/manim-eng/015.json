@@ -1,0 +1,29 @@
+{
+  "id": "manim-eng/015",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, build a Circuit with a battery V on the left and two vertical resistors R_1 and R_2 in parallel, using Node objects at the top and bottom junctions so solder blobs appear where three wires meet.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Battery",
+    "Resistor",
+    "Node",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "parallel",
+    "node"
+  ]
+}

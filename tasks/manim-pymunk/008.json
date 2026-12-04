@@ -1,0 +1,28 @@
+{
+  "id": "manim-pymunk/008",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-pymunk, spin a Gear with 12 teeth and radius 1 pinned at the origin: pin it to a static dot with a VPinJoint, give it an angular velocity of PI and run 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "Gear",
+    "VPinJoint"
+  ],
+  "reference_solution": "solutions/manim-pymunk/008.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "gear",
+    "rotation"
+  ],
+  "notes": "The axle dot sits inside the gear, so both are put in one shape-filter group to stop them colliding."
+}

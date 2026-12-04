@@ -1,0 +1,26 @@
+{
+  "id": "manim-radar/023",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, place a radar chart with radius 2.2 on the left (Speed, Power, Range, Comfort, Price, Safety = 8, 6, 7, 9, 5, 8). Reveal it, then morph it to 6, 9, 7, 8, 6, 9 while writing the formula S = \\sum_i w_i x_i on the right.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart"
+  ],
+  "reference_solution": "solutions/manim-radar/023.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "layout",
+    "math"
+  ]
+}

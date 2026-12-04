@@ -1,0 +1,28 @@
+{
+  "id": "manim-pymunk/030",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-pymunk, build a seesaw: a gray triangle stand with its tip at (0, -2), a static pivot dot at the tip, and a white 6 by 0.2 plank centered on the pivot with a VPivotJoint, tilted 0.3 rad so its right end is down. Put a small blue ball (radius 0.25) on the right end, then drop a heavy red 0.8 square (density 8) from (-2.6, 2.5) onto the left end so the ball gets launched. Simulate 4 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "VPivotJoint"
+  ],
+  "reference_solution": "solutions/manim-pymunk/030.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "seesaw",
+    "lever",
+    "density"
+  ],
+  "notes": "The pivot is a static Dot at the plank's center, so both default anchors (ORIGIN) line up."
+}

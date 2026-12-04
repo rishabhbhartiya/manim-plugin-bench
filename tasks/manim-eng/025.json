@@ -1,0 +1,30 @@
+{
+  "id": "manim-eng/025",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-eng plugin, draw a full-wave bridge rectifier in ladder form: two vertical arms of two diodes each (D_1 over D_3, D_2 over D_4) all pointing up from a '-' rail to a '+' rail, an AC voltage source marked ~ between the arm midpoints, and a load resistor R_L across the rails on the right.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Diode",
+    "VoltageSource",
+    "Resistor",
+    "Node",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/025.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "rectifier",
+    "diodes"
+  ]
+}

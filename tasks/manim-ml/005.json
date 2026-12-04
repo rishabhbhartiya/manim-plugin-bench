@@ -1,0 +1,26 @@
+{
+  "id": "manim-ml/005",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "easy",
+  "prompt": "Using the manim-ml plugin, draw a 3-4-2 network where the input layer nodes are GREEN and the output layer nodes are RED, scaled 2x, and fade it in.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/005.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "node-color",
+    "fade-in"
+  ]
+}

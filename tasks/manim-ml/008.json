@@ -1,0 +1,26 @@
+{
+  "id": "manim-ml/008",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "medium",
+  "prompt": "Using the manim-ml plugin, draw a 3-5-2 neural network scaled 2x with Create, then animate a forward pass through it layer by layer.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/008.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "forward-pass"
+  ],
+  "notes": "NeuralNetwork.make_forward_pass_animation() raises ValueError on manim 0.22 (every step wraps an empty AnimationGroup). The reference plays each layer's make_forward_pass_animation() and skips empty ones."
+}

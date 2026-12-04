@@ -1,0 +1,26 @@
+{
+  "id": "manim-chemistry/005",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "easy",
+  "prompt": "Using the manim-chemistry plugin, draw a Bohr model of sodium (11 electrons, 11 protons, 12 neutrons) with yellow electrons, red protons, grey neutrons and light-blue orbits, animated with Create.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "BohrAtom"
+  ],
+  "reference_solution": "solutions/manim-chemistry/005.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "bohr",
+    "atom",
+    "color"
+  ]
+}

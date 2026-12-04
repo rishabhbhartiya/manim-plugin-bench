@@ -1,0 +1,27 @@
+{
+  "id": "manim-pymunk/020",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, keep a red ball of radius 0.3 on a horizontal groove: use a VGrooveJoint on a static floor at y=-1 with the groove running from 3 units left to 3 units right of the floor's center, 1 unit above it. Start the ball at (2, 0) with velocity (-3, 0) and simulate 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "VGrooveJoint"
+  ],
+  "reference_solution": "solutions/manim-pymunk/020.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "groove-joint",
+    "track"
+  ],
+  "notes": "Groove points are local to the floor (centered at (0, -1)), so the groove sits at y=0."
+}

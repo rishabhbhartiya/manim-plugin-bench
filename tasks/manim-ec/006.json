@@ -1,0 +1,26 @@
+{
+  "id": "manim-ec/006",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-ec, draw an AD-AS diagram with an upward-sloping SRAS (slope 0.5), put the title \"AD-AS model\" at the top of the screen, and write the title while creating the diagram.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "ADASDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/006.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "ad-as",
+    "sloped-sras",
+    "title"
+  ]
+}

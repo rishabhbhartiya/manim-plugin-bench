@@ -1,0 +1,27 @@
+{
+  "id": "manim-pymunk/004",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-pymunk, build a pendulum: a static pivot dot at (0, 2.5) and a yellow ball of radius 0.3 starting at (2.5, 2.5), joined by a VPinJoint drawn as a line. Let it swing for 4 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "VPinJoint"
+  ],
+  "reference_solution": "solutions/manim-pymunk/004.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "pendulum",
+    "constraint",
+    "pin-joint"
+  ]
+}

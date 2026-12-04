@@ -1,0 +1,25 @@
+{
+  "id": "manim-extensions/009",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "easy",
+  "prompt": "Using manim-extensions' physics Lens, draw a convex lens with focal length 3 and thickness 0.4 filled blue at 50% opacity, with the caption \"f = 3\" below it, and fade them in.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "Lens"
+  ],
+  "reference_solution": "solutions/manim-extensions/009.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "physics",
+    "optics"
+  ]
+}

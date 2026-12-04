@@ -1,0 +1,26 @@
+{
+  "id": "manim-ml/001",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "easy",
+  "prompt": "Using the manim-ml plugin, build a feed-forward neural network with layers of 3, 5 and 2 nodes, scale it up 2x and draw it with Create.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/001.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "feed-forward",
+    "create"
+  ]
+}

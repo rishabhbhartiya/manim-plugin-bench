@@ -1,0 +1,26 @@
+{
+  "id": "manim-chemistry/016",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "medium",
+  "prompt": "Using the manim-chemistry plugin, stack MElementObject tiles for H, Li, Na and K in a column that fits the screen height, then draw a yellow box around Li, Na and K only with the label 'Alkali metals' beside it.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "MElementObject"
+  ],
+  "reference_solution": "solutions/manim-chemistry/016.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "element",
+    "group",
+    "highlight"
+  ]
+}

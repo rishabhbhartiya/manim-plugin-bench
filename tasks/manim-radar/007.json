@@ -1,0 +1,28 @@
+{
+  "id": "manim-radar/007",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "easy",
+  "prompt": "Using manim-radar, add a DeepSpace starfield linked to a radar chart (axes Speed, Power, Range, Comfort, Price, Safety; values 8, 6, 7, 9, 5, 8) behind it, then reveal the chart.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart",
+    "DeepSpace"
+  ],
+  "reference_solution": "solutions/manim-radar/007.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "backdrop"
+  ],
+  "frame_edge_ok": true,
+  "notes": "frame_edge_ok: a full-frame starfield backdrop is the point of the task."
+}

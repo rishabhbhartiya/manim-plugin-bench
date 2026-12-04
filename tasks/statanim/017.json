@@ -1,0 +1,25 @@
+{
+  "id": "statanim/017",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "medium",
+  "prompt": "Using statanim in a ThreeDScene, draw a grouped 3D bar chart of quarterly sales for two products: Q1 (3, 4), Q2 (5, 2), Q3 (2, 6), with series labels \"A\" and \"B\" (vertical scale 0.5, starting at x = -2). Animate it growing and then highlight series B.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "GroupedBarChart3D"
+  ],
+  "reference_solution": "solutions/statanim/017.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "bar-chart",
+    "grouped"
+  ]
+}

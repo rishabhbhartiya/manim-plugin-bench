@@ -1,0 +1,25 @@
+{
+  "id": "manim-extensions/006",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "easy",
+  "prompt": "Using manim-extensions' easeOutBounce rate function, drop a red dot from (0, 3) onto a horizontal line at y=-2 over 2 seconds so it bounces as it lands.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "easeOutBounce"
+  ],
+  "reference_solution": "solutions/manim-extensions/006.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "rate-function",
+    "bounce"
+  ]
+}

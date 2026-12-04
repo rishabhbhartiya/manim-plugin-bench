@@ -1,0 +1,26 @@
+{
+  "id": "manim-ec/014",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-ec, show long-run growth in AD-AS: move LRAS from 5 to 7, then let SRAS adjust to the new long-run price level so the equilibrium ends on the new LRAS.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "ADASDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/014.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "ad-as",
+    "lras",
+    "long-run"
+  ]
+}

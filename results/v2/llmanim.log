@@ -1,0 +1,25 @@
+[1/20] PASS llmanim/002
+[2/20] PASS llmanim/001
+[3/20] PASS llmanim/004
+[4/20] PASS llmanim/003
+[5/20] PASS llmanim/006
+[6/20] PASS llmanim/005
+[7/20] PASS llmanim/007
+[8/20] PASS llmanim/008
+[9/20] PASS llmanim/009
+[10/20] PASS llmanim/010
+[11/20] PASS llmanim/011
+[12/20] PASS llmanim/012
+[13/20] PASS llmanim/013
+[14/20] PASS llmanim/014
+[15/20] PASS llmanim/015
+[16/20] PASS llmanim/016
+[17/20] PASS llmanim/017
+[18/20] PASS llmanim/018
+[19/20] PASS llmanim/020
+[20/20] PASS llmanim/019
+{
+  "tasks": 20,
+  "references_passing": 20,
+  "failing": []
+}

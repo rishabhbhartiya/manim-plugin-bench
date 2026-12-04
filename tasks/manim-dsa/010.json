@@ -1,0 +1,28 @@
+{
+  "id": "manim-dsa/010",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-dsa plugin, animate breadth-first search from node A on the graph A-B, A-C, B-D, B-E, C-F, E-F drawn as an MGraph. Show an MVariable labelled 'current' holding the node being processed. Highlight A first, then each newly discovered node together with the edge used to reach it, updating 'current' as nodes are dequeued.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MGraph",
+    "MVariable"
+  ],
+  "reference_solution": "solutions/manim-dsa/010.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "graph",
+    "bfs",
+    "traversal",
+    "variable"
+  ]
+}

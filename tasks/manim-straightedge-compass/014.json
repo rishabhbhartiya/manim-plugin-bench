@@ -1,0 +1,25 @@
+{
+  "id": "manim-straightedge-compass/014",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "medium",
+  "prompt": "Using manim-straightedge-compass, draw a circle of radius 2 around the origin and a construction line from (-3.5, -1.5) to (3.5, 1), mark where the line cuts the circle as X and Y using the circle-line intersection helper, and draw the chord XY in the plugin's RESULT_RED color.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/014.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circle-line",
+    "chord"
+  ]
+}

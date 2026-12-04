@@ -1,0 +1,28 @@
+{
+  "id": "manim-dsa/019",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-dsa plugin, reverse the word CODE with a stack: animate pushing C, O, D, E onto an MStack on the left, then pop them one by one and append each popped letter to an initially empty MArray labelled 'output' on the right, so it ends as E, D, O, C.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MStack",
+    "MArray"
+  ],
+  "reference_solution": "solutions/manim-dsa/019.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "stack",
+    "array",
+    "reverse",
+    "string"
+  ]
+}

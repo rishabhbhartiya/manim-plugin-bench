@@ -1,0 +1,28 @@
+{
+  "id": "manim-dsa/028",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-dsa plugin, draw the binary search tree with root 50, children 30 and 70, 30's children 20 and 40, and 70's children 60 and 80 as an MTree. Animate an inorder traversal: highlight each node when it is visited and append its value to an initially empty MArray below the tree, ending with 20, 30, 40, 50, 60, 70, 80.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MTree",
+    "MArray"
+  ],
+  "reference_solution": "solutions/manim-dsa/028.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "tree",
+    "bst",
+    "inorder",
+    "traversal"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "manim-radar/026",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "hard",
+  "prompt": "Using manim-radar, show a 12-axis 3D dodecahedron radar (axes S1 to S12, values 3 to 9 cycling 3, 5, 7, 9, full scale 10) spinning slowly, grow its skeleton in, then morph every value to 10 minus its old value.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "PolyRadarChart",
+    "PolyMorph"
+  ],
+  "reference_solution": "solutions/manim-radar/026.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "3d",
+    "poly"
+  ],
+  "notes": "grow_in(scene) plays its own animations."
+}

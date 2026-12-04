@@ -1,0 +1,25 @@
+{
+  "id": "manim-hardware/002",
+  "plugin": "manim-hardware",
+  "plugin_version": "0.1.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-hardware, show a 4-register, 8-bit register file and write the value 5 into register 1.",
+  "required_imports": [
+    "manim_hardware"
+  ],
+  "required_classes": [
+    "RegisterFile"
+  ],
+  "reference_solution": "solutions/manim-hardware/002.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "registers",
+    "write"
+  ]
+}

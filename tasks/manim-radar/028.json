@@ -1,0 +1,26 @@
+{
+  "id": "manim-radar/028",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "hard",
+  "prompt": "Using manim-radar, put two small radar charts (radius 1.8) side by side: \"Before\" on the left (Speed, Power, Range, Comfort, Price, Safety = 4, 5, 3, 6, 5, 4, theme \"ember\") and \"After\" on the right (same axes, 4, 5, 3, 6, 5, 4, theme \"aurora\"). Reveal both together, then morph only the right one to 8, 9, 7, 9, 8, 8 with the \"glitch\" transition.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart"
+  ],
+  "reference_solution": "solutions/manim-radar/028.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "layout",
+    "theme"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "manim-dsa/006",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-dsa plugin, draw a binary search tree (MTree) with root 8, children 3 and 10, and 3's children 1 and 6. Animate its creation, then highlight the search path for the value 6 one node at a time: 8, then 3, then 6.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MTree"
+  ],
+  "reference_solution": "solutions/manim-dsa/006.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "tree",
+    "bst",
+    "highlight",
+    "path"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "manim-eng/027",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-eng plugin, illustrate Kirchhoff's current law: a junction Node labelled A fed by R_1 from the left and splitting to R_2 (upper) and R_3 (lower) on the right. Add current arrows I_1 flowing into the junction and I_2, I_3 flowing out into the two branches, then write and circumscribe I_1 = I_2 + I_3.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Resistor",
+    "Node",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/027.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "kcl",
+    "current"
+  ]
+}

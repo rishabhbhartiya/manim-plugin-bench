@@ -1,0 +1,35 @@
+[1/30] PASS statanim/002
+[2/30] PASS statanim/003
+[3/30] PASS statanim/004
+[4/30] PASS statanim/005
+[5/30] PASS statanim/001
+[6/30] PASS statanim/006
+[7/30] PASS statanim/007
+[8/30] PASS statanim/008
+[9/30] PASS statanim/009
+[10/30] PASS statanim/010
+[11/30] PASS statanim/011
+[12/30] PASS statanim/013
+[13/30] PASS statanim/012
+[14/30] PASS statanim/015
+[15/30] PASS statanim/014
+[16/30] PASS statanim/017
+[17/30] PASS statanim/018
+[18/30] PASS statanim/016
+[19/30] PASS statanim/019
+[20/30] PASS statanim/021
+[21/30] PASS statanim/022
+[22/30] PASS statanim/023
+[23/30] PASS statanim/024
+[24/30] PASS statanim/020
+[25/30] PASS statanim/026
+[26/30] PASS statanim/027
+[27/30] PASS statanim/028
+[28/30] PASS statanim/025
+[29/30] PASS statanim/029
+[30/30] PASS statanim/030
+{
+  "tasks": 30,
+  "references_passing": 30,
+  "failing": []
+}

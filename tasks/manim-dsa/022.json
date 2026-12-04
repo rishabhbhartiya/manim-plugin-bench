@@ -1,0 +1,27 @@
+{
+  "id": "manim-dsa/022",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-dsa plugin, visualise the two-pointer technique on the sorted indexed MArray [1, 3, 4, 6, 8, 11] to find two values summing to 10, showing 'target = 10' at the top. Highlight the left pointer in blue and the right pointer in orange, move the pointer that needs to move, and highlight the final pair (4 and 6) in green.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MArray"
+  ],
+  "reference_solution": "solutions/manim-dsa/022.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "array",
+    "two-pointers",
+    "highlight"
+  ],
+  "notes": "manim-dsa 0.4.0: arr[i] returns the wrong cell (an unused hidden element sits at submobject 0), so the reference uses arr.elements[i]."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "llmanim/013",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "medium",
+  "prompt": "Using llmanim, show the single attention head summary pipeline (input, projection, scores, softmax, weighted sum, output) for sequence length 4, build it, and then indicate the \"scores\" stage followed by the \"softmax\" stage.",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "SingleHeadSummary"
+  ],
+  "reference_solution": "solutions/llmanim/013.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "attention",
+    "summary"
+  ],
+  "notes": "Stage ids are the strings 'input', 'proj', 'scores', 'softmax', 'weighted' and 'output'."
+}

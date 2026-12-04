@@ -1,0 +1,25 @@
+{
+  "id": "manim-extensions/013",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions' MathTexBrace, write a^2 + b^2 (scaled 1.5x) and put a brace under it labelled c^2, drawing the expression first and then the brace.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "MathTexBrace"
+  ],
+  "reference_solution": "solutions/manim-extensions/013.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "mathtex",
+    "brace"
+  ]
+}

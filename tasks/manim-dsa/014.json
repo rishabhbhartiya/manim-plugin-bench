@@ -1,0 +1,27 @@
+{
+  "id": "manim-dsa/014",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-dsa plugin, draw a tree (MTree) in the purple tree style with root 1, children 2 and 3, node 2 having children 4 and 5, and node 3 having child 6. Add the label 'Tree' above it and animate its creation.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MTree",
+    "MTreeStyle"
+  ],
+  "reference_solution": "solutions/manim-dsa/014.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "tree",
+    "style",
+    "label"
+  ]
+}

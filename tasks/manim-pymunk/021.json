@@ -1,0 +1,26 @@
+{
+  "id": "manim-pymunk/021",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk's SpaceScene camera, drop a ball from (0, 2) onto a floor at y=-3 and make the camera frame follow the ball with an updater for 2 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/021.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "camera",
+    "updater"
+  ],
+  "notes": "SpaceScene is a ZoomedScene (MovingCamera), so self.camera.frame exists."
+}

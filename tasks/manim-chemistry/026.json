@@ -1,0 +1,28 @@
+{
+  "id": "manim-chemistry/026",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "hard",
+  "prompt": "Using the manim-chemistry plugin, show period 3 (Na to Ar, atomic numbers 11-18) as a row of MElementObject tiles along the bottom, draw a small BohrAtom for each element above its tile, indicate each atom's outer shell, and write its valence electron count (1 to 8) above it.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "MElementObject",
+    "BohrAtom"
+  ],
+  "reference_solution": "solutions/manim-chemistry/026.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "element",
+    "bohr",
+    "periodic-trend",
+    "valence"
+  ]
+}

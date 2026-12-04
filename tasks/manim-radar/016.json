@@ -1,0 +1,26 @@
+{
+  "id": "manim-radar/016",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, compare two builds on a radar grid (\"Build 1\" 8, 9, 10, 4, 9, 7 and \"Build 2\" 10, 6, 5, 10, 7, 9 over Speed, Power, Range, Comfort, Price, Safety, full scale 10), reveal it, then highlight the gap region between the two datasets, hold, and clear the highlight.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart",
+    "RadarData"
+  ],
+  "reference_solution": "solutions/manim-radar/016.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "gap"
+  ]
+}

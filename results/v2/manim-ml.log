@@ -1,0 +1,25 @@
+[1/20] PASS manim-ml/001
+[2/20] PASS manim-ml/002
+[3/20] PASS manim-ml/003
+[4/20] PASS manim-ml/004
+[5/20] PASS manim-ml/005
+[6/20] PASS manim-ml/006
+[7/20] PASS manim-ml/007
+[8/20] PASS manim-ml/008
+[9/20] PASS manim-ml/009
+[10/20] PASS manim-ml/011
+[11/20] PASS manim-ml/010
+[12/20] PASS manim-ml/013
+[13/20] PASS manim-ml/012
+[14/20] PASS manim-ml/015
+[15/20] PASS manim-ml/014
+[16/20] PASS manim-ml/016
+[17/20] PASS manim-ml/017
+[18/20] PASS manim-ml/019
+[19/20] PASS manim-ml/018
+[20/20] PASS manim-ml/020
+{
+  "tasks": 20,
+  "references_passing": 20,
+  "failing": []
+}

@@ -1,0 +1,27 @@
+{
+  "id": "manim-extensions/029",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "hard",
+  "prompt": "Using manim-extensions' gearbox, show rack-and-pinion motion: a white 15-tooth Gear and a red 8-tooth Rack with the same module, with the rack beside the gear. Rotate the gear by two tooth pitches while the rack slides down by the matching arc length, linearly over 3 seconds.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "Gear",
+    "Rack"
+  ],
+  "reference_solution": "solutions/manim-extensions/029.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "gearbox",
+    "rack-and-pinion"
+  ],
+  "notes": "The rack moves by rp * angle (arc length at the pitch radius) so the teeth stay meshed."
+}

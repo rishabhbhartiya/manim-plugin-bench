@@ -1,0 +1,26 @@
+{
+  "id": "statanim/009",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "easy",
+  "prompt": "Using statanim in a ThreeDScene (camera phi 60 degrees, theta -45 degrees), draw a flat 4 x 4 heat map of random values (numpy default_rng seed 0), animate it growing, and then highlight the cell in row 1, column 2.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "HeatMap3D",
+    "HeatMapConfig"
+  ],
+  "reference_solution": "solutions/statanim/009.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "heatmap",
+    "flat"
+  ]
+}

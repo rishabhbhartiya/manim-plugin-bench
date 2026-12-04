@@ -1,0 +1,26 @@
+{
+  "id": "statanim/006",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "easy",
+  "prompt": "Using statanim, show a shuffled standard deck (seed 0) face down on the left side of the screen, fade it in, and deal the top card face up to the right.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "Deck3D"
+  ],
+  "reference_solution": "solutions/statanim/006.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "cards",
+    "props"
+  ],
+  "notes": "This is the card example from the statanim README."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "manim-extensions/014",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions' FileTree, show a project with folders \"app\" (containing \"main.py\" and a \"models\" folder with \"user.py\") and \"tests\" (containing \"test_main.py\"), plus a top-level \"setup.py\". Then highlight line 1 in yellow and line 5 in green.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "FileTree"
+  ],
+  "reference_solution": "solutions/manim-extensions/014.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "file-tree",
+    "highlight"
+  ],
+  "notes": "FileTree.highlight takes a zero-based line index."
+}

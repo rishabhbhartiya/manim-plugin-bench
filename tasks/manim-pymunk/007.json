@@ -1,0 +1,26 @@
+{
+  "id": "manim-pymunk/007",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-pymunk's Apple mobject, drop a red filled apple (scaled 1.5) from (0, 2) onto a floor at y=-3 and simulate 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "Apple"
+  ],
+  "reference_solution": "solutions/manim-pymunk/007.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "custom-mobject",
+    "gravity"
+  ]
+}

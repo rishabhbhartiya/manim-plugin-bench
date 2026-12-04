@@ -1,0 +1,24 @@
+{
+  "id": "manim-hardware/001",
+  "plugin": "manim-hardware",
+  "plugin_version": "0.1.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-hardware, show a register file with 4 registers of 8 bits and hold it on screen.",
+  "required_imports": [
+    "manim_hardware"
+  ],
+  "required_classes": [
+    "RegisterFile"
+  ],
+  "reference_solution": "solutions/manim-hardware/001.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "registers"
+  ]
+}

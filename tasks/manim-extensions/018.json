@@ -1,0 +1,26 @@
+{
+  "id": "manim-extensions/018",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions' physics module, draw the electric field of a dipole: a +1 Charge at (-1.5, 0), a -1 Charge at (1.5, 0) and an ElectricField built from both, all scaled to 6.5 units tall. Fade it in.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "Charge",
+    "ElectricField"
+  ],
+  "reference_solution": "solutions/manim-extensions/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "physics",
+    "electric-field"
+  ]
+}

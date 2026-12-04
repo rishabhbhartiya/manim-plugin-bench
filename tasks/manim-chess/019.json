@@ -1,0 +1,29 @@
+{
+  "id": "manim-chess/019",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "hard",
+  "prompt": "Using manim-chess, walk through the Fried Liver Attack line 1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. Nxf7 move by move without play_game: before each move draw an arrow from its start square to its end square, wait, remove the arrow, make the move, and update an evaluation bar on the left with the evals 0.3, 0.3, 0.4, 0.4, 0.5, 0.5, 0.0, 0.0, 0.6, 0.5, 1.2.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board",
+    "EvaluationBar",
+    "convert_from_PGN"
+  ],
+  "reference_solution": "solutions/manim-chess/019.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "pgn",
+    "eval",
+    "arrows"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "manim-radar/013",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, compare two datasets on one radar grid: \"Hölder\" (#17B8BA) with values 8, 9, 10, 4, 9, 7 and \"AM-GM\" (#E868C8) with values 10, 6, 5, 10, 7, 9, both full scale 10, over the axes Speed, Power, Range, Comfort, Price, Safety, with radius 2.4. Reveal the chart.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart",
+    "RadarData"
+  ],
+  "reference_solution": "solutions/manim-radar/013.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "compare"
+  ]
+}

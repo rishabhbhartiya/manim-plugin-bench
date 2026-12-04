@@ -1,0 +1,25 @@
+{
+  "id": "manim-extensions/021",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions' gearbox Gear, mesh a white 12-tooth gear with a blue 24-tooth gear (use mesh_to) and rotate them together by one tooth pitch each, in opposite directions, over 3 seconds.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "Gear"
+  ],
+  "reference_solution": "solutions/manim-extensions/021.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "gearbox",
+    "mesh"
+  ]
+}

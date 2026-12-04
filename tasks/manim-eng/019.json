@@ -1,0 +1,30 @@
+{
+  "id": "manim-eng/019",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, build an RL Circuit with a battery V, a switch S that starts closed, a resistor R on the top wire and an inductor L on the right side. Draw it and then animate the switch opening.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Battery",
+    "Switch",
+    "Resistor",
+    "Inductor",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/019.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "rl",
+    "switch"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "manim-chemistry/025",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "hard",
+  "prompt": "Using the manim-chemistry plugin, animate the ionic bond in NaCl: draw sodium (11, 11, 12) and chlorine (17, 17, 18, green electrons) as BohrAtoms labelled Na and Cl, move sodium's valence electron along an arc into the gap in chlorine's outer shell, fade sodium's empty outer orbit, relabel them Na+ and Cl- with superscripts, and write 'Sodium Chloride' / NaCl with NamedFormula at the top.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "BohrAtom",
+    "NamedFormula"
+  ],
+  "reference_solution": "solutions/manim-chemistry/025.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "bohr",
+    "ionic-bond",
+    "electron-transfer"
+  ]
+}

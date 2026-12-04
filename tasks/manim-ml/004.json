@@ -1,0 +1,27 @@
+{
+  "id": "manim-ml/004",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "easy",
+  "prompt": "Using the manim-ml plugin, switch to its light_mode color scheme and draw a 2-4-1 feed-forward network scaled 2x with Create.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/004.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "color-scheme",
+    "light-mode"
+  ],
+  "notes": "Setting manim_ml.config.color_scheme also changes the scene background to white. In light_mode the connection edges are drawn white too, so they are invisible."
+}

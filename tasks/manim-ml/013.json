@@ -1,0 +1,29 @@
+{
+  "id": "manim-ml/013",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "medium",
+  "prompt": "Using the manim-ml plugin, draw a CNN with Convolutional2DLayer(1, 8), Convolutional2DLayer(3, 6, 3), a MaxPooling2DLayer with kernel size 2 and Convolutional2DLayer(5, 2, 2), scaled 1.5x, with a caption \"Conv + MaxPool\" below it. Fade both in.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "Convolutional2DLayer",
+    "MaxPooling2DLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/013.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "cnn",
+    "max-pooling",
+    "caption"
+  ],
+  "notes": "The max-pooling forward pass raises AttributeError (manim_ml.three_d_config is missing), so this task is static. Create() on a network with Conv2D/Image/Embedding layers raises ValueError (empty Succession in the create override), so the reference uses FadeIn."
+}

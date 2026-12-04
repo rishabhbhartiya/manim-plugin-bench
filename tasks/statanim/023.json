@@ -1,0 +1,26 @@
+{
+  "id": "statanim/023",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "medium",
+  "prompt": "Using statanim, show a step panel titled \"Test\" with three steps: (\"State hypotheses\", \"H0 vs H1\"), (\"Compute statistic\", \"z = 2.1\"), (\"Decide\", \"reject H0\"). Reveal all the steps and then walk through them one by one.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "StepPanel3D"
+  ],
+  "reference_solution": "solutions/statanim/023.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "panel",
+    "ui",
+    "hypothesis-test"
+  ]
+}

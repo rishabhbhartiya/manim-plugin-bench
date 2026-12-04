@@ -1,0 +1,27 @@
+{
+  "id": "manim-chemistry/008",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "easy",
+  "prompt": "Using the manim-chemistry plugin, draw ethyne as a GraphMolecule with element labels on the atoms, built from a MOL description with two carbons at (0, 0) and (1.2, 0) joined by a triple bond. Animate it with Create.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "GraphMolecule"
+  ],
+  "reference_solution": "solutions/manim-chemistry/008.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "molecule",
+    "graph",
+    "triple-bond"
+  ],
+  "notes": "manim-chemistry 0.5.1: molecule_from_string(..., format='mol') crashes (the MOL parser expects a list of lines), so the reference writes a temporary .mol file and uses molecule_from_file."
+}

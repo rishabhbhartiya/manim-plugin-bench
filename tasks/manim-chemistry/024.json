@@ -1,0 +1,27 @@
+{
+  "id": "manim-chemistry/024",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "hard",
+  "prompt": "Using the manim-chemistry plugin, animate balancing H2 + O2 -> H2O built from ChemicalFormula objects. Show an 'H: n | O: n' atom tally under each side, flag the unbalanced right side, then add the coefficient 2 in front of H2O and then in front of H2, updating the tallies to H: 4 | O: 2 on both sides, and circumscribe the balanced equation in green.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "ChemicalFormula"
+  ],
+  "reference_solution": "solutions/manim-chemistry/024.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "equation",
+    "balancing",
+    "counting"
+  ],
+  "notes": "manim-chemistry 0.5.1: ChemicalFormula colours element 1 with metal_color, element 2 with non_metal_color and O with oxygen_color; any further non-oxygen element is silently dropped."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "manim-straightedge-compass/018",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "hard",
+  "prompt": "Using manim-straightedge-compass, construct the circumcircle of triangle A (-2.5, -1.5), B (2, -1.8), C (0.5, 2): draw the sides, construct the perpendicular bisectors of AB and BC (short compass arcs of radius 0.75 times the side length near each intersection, then the bisector line), mark their intersection O, and draw the circle centred at O through A in the result color.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circumcircle",
+    "triangle",
+    "perpendicular-bisector"
+  ],
+  "frame_edge_ok": true,
+  "notes": "frame_edge_ok: construction arcs extend past the frame edge."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "manim-pymunk/022",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, make a conveyor belt: a static thick gray line from (-5, -2) to (5, -2) with surface velocity (3, 0) that carries a yellow 0.6 square dropped at (-3, -1) to the right. Simulate 4 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/022.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "surface-velocity",
+    "conveyor"
+  ],
+  "frame_edge_ok": true,
+  "notes": "frame_edge_ok: bodies may leave the frame under physics."
+}

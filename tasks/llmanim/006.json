@@ -1,0 +1,25 @@
+{
+  "id": "llmanim/006",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "easy",
+  "prompt": "Using llmanim, show a softmax bar chart for the logits [2.0, 1.0, 0.5, -1.0] over the tokens \"cat\", \"dog\", \"car\", \"sky\", fade it in, and then lower the temperature to 0.5 so the distribution sharpens.",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "SoftmaxCurve"
+  ],
+  "reference_solution": "solutions/llmanim/006.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "softmax",
+    "temperature"
+  ]
+}

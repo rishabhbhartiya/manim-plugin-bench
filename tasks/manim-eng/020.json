@@ -1,0 +1,28 @@
+{
+  "id": "manim-eng/020",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, build a Circuit with a voltage source set to 5 V and a resistor R in a loop, then animate the source's voltage changing to 9 V.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "VoltageSource",
+    "Resistor",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/020.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "source",
+    "animation"
+  ]
+}

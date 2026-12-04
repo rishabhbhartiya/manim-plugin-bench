@@ -1,0 +1,27 @@
+{
+  "id": "manim-chemistry/020",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "medium",
+  "prompt": "Using the manim-chemistry plugin, draw acetic acid as an MMoleculeObject with bond numbering turned on and the title 'Acetic acid' at the top, built from a MOL description with atoms C1 (0, 0), C2 (1.3, 0.75), O3 (2.6, 0), O4 (1.3, 2.25); bonds 1-2 single, 2-3 single, 2-4 double.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "MMoleculeObject"
+  ],
+  "reference_solution": "solutions/manim-chemistry/020.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "molecule",
+    "numbering",
+    "bonds"
+  ],
+  "notes": "manim-chemistry 0.5.1: molecule_from_string(..., format='mol') crashes (the MOL parser expects a list of lines), so the reference writes a temporary .mol file and uses molecule_from_file."
+}

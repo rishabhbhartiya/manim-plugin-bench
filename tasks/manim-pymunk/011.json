@@ -1,0 +1,26 @@
+{
+  "id": "manim-pymunk/011",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, put a 1x1 white square on a floor at y=-3 and a red 1x1 square 3.5 units above it, connect them with a VDampedSpring (rest length 2, stiffness 80, damping 5), and simulate 4 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "VDampedSpring"
+  ],
+  "reference_solution": "solutions/manim-pymunk/011.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "spring",
+    "constraint"
+  ]
+}

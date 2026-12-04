@@ -1,0 +1,39 @@
+[1/30] PASS manim-radar/001
+[2/30] PASS manim-radar/002
+[3/30] PASS manim-radar/003
+[4/30] PASS manim-radar/004
+[5/30] PASS manim-radar/005
+[6/30] PASS manim-radar/006
+[7/30] PASS manim-radar/008
+[8/30] FAIL manim-radar/007  (check failed)
+[9/30] PASS manim-radar/009
+[10/30] PASS manim-radar/010
+[11/30] PASS manim-radar/011
+[12/30] PASS manim-radar/012
+[13/30] PASS manim-radar/013
+[14/30] PASS manim-radar/014
+[15/30] PASS manim-radar/015
+[16/30] PASS manim-radar/016
+[17/30] PASS manim-radar/017
+[18/30] PASS manim-radar/018
+[19/30] FAIL manim-radar/019  (check failed)
+[20/30] PASS manim-radar/020
+[21/30] PASS manim-radar/022
+[22/30] PASS manim-radar/023
+[23/30] FAIL manim-radar/021  (check failed)
+[24/30] PASS manim-radar/024
+[25/30] PASS manim-radar/025
+[26/30] PASS manim-radar/027
+[27/30] PASS manim-radar/028
+[28/30] PASS manim-radar/029
+[29/30] PASS manim-radar/026
+[30/30] PASS manim-radar/030
+{
+  "tasks": 30,
+  "references_passing": 27,
+  "failing": [
+    "manim-radar/007",
+    "manim-radar/019",
+    "manim-radar/021"
+  ]
+}

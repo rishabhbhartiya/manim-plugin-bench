@@ -1,0 +1,25 @@
+{
+  "id": "manim-radar/017",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, show an overflow radar chart named \"Berserker\" in colour #F040E0 over Speed, Power, Range, Comfort, Price, Safety with values 8, 6, 14, 9, 5, 8 and full scale 10, so the Range value stabs past the outer ring. Bring it in with its burst-in animation.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "OverflowRadarChart"
+  ],
+  "reference_solution": "solutions/manim-radar/017.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "overflow"
+  ]
+}

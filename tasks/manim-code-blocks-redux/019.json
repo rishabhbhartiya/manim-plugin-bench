@@ -1,0 +1,26 @@
+{
+  "id": "manim-code-blocks-redux/019",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "hard",
+  "prompt": "Using manim-code-blocks, show a Java method public static int square(int x) { return x * x; } scaled 1.4x on the left, and on the right a plain (no language) code block showing the output square(7) = 49. Create the Java block, draw an arrow from it to the output position, create the output block, then circumscribe the output.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/019.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "java",
+    "output",
+    "arrow"
+  ]
+}

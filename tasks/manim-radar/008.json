@@ -1,0 +1,25 @@
+{
+  "id": "manim-radar/008",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "easy",
+  "prompt": "Using manim-radar, make a radar chart with radius 2.2 over the axes Speed, Power, Range, Comfort, Price and Safety (values 5, 6, 7, 8, 7, 6), move it to the left side of the frame, and reveal it.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart"
+  ],
+  "reference_solution": "solutions/manim-radar/008.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "layout"
+  ]
+}

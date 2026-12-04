@@ -1,0 +1,30 @@
+{
+  "id": "manim-eng/016",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, build an RC circuit as a Circuit: a voltage source V_s on the left, resistor R on the top wire, capacitor C on the right, and both the source and the capacitor returning to a single Ground symbol at the bottom.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "VoltageSource",
+    "Resistor",
+    "Capacitor",
+    "Ground",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/016.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "rc",
+    "ground"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "manim-dsa/003",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-dsa plugin, show a variable box (MVariable) with initial value 0 and the label 'count'. Animate its creation, then animate changing its value to 5.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MVariable"
+  ],
+  "reference_solution": "solutions/manim-dsa/003.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "variable",
+    "update"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "manim-straightedge-compass/011",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "medium",
+  "prompt": "Using manim-straightedge-compass, erect a perpendicular at point C (0, -1) on the line through A (-3, -1) and B (3, -1): draw the line, draw a circle of radius 1.5 around C, mark its intersections with the line as D and E, draw circles of radius 2.5 around D and E, mark their upper intersection F, and draw CF.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/011.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "perpendicular"
+  ]
+}

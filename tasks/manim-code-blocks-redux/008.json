@@ -1,0 +1,26 @@
+{
+  "id": "manim-code-blocks-redux/008",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "medium",
+  "prompt": "Using manim-code-blocks, put a Python version (def greet(): print(\"hi\")) on the left and a Ruby version (def greet; puts \"hi\"; end on three lines) on the right, each scaled 1.6x, and create both at the same time.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/008.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "python",
+    "ruby",
+    "comparison"
+  ]
+}

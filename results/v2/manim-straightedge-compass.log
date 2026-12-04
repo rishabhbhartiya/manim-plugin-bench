@@ -1,0 +1,28 @@
+[1/20] PASS manim-straightedge-compass/002
+[2/20] PASS manim-straightedge-compass/001
+[3/20] PASS manim-straightedge-compass/004
+[4/20] PASS manim-straightedge-compass/003
+[5/20] PASS manim-straightedge-compass/005
+[6/20] PASS manim-straightedge-compass/006
+[7/20] PASS manim-straightedge-compass/007
+[8/20] PASS manim-straightedge-compass/008
+[9/20] PASS manim-straightedge-compass/009
+[10/20] PASS manim-straightedge-compass/010
+[11/20] PASS manim-straightedge-compass/012
+[12/20] PASS manim-straightedge-compass/011
+[13/20] PASS manim-straightedge-compass/013
+[14/20] PASS manim-straightedge-compass/014
+[15/20] PASS manim-straightedge-compass/015
+[16/20] FAIL manim-straightedge-compass/016  (check failed)
+[17/20] PASS manim-straightedge-compass/017
+[18/20] FAIL manim-straightedge-compass/018  (check failed)
+[19/20] PASS manim-straightedge-compass/019
+[20/20] PASS manim-straightedge-compass/020
+{
+  "tasks": 20,
+  "references_passing": 18,
+  "failing": [
+    "manim-straightedge-compass/016",
+    "manim-straightedge-compass/018"
+  ]
+}

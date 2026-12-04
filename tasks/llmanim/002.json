@@ -1,0 +1,25 @@
+{
+  "id": "llmanim/002",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "easy",
+  "prompt": "Using llmanim, draw a 4 x 6 matrix box, animate it filling in, and then highlight its third row (index 2).",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "MatrixBox"
+  ],
+  "reference_solution": "solutions/llmanim/002.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "matrix",
+    "highlight"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "manim-eng/022",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, draw a 10 V source driving a 5 Ω resistor R in a Circuit, add a current label I on the resistor, work through I = V/R, I = 10/5, I = 2 A on the right, and finally change the current label to 2 A.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "VoltageSource",
+    "Resistor",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/022.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "ohms-law",
+    "current"
+  ]
+}

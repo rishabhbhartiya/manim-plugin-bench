@@ -1,0 +1,27 @@
+{
+  "id": "manim-extensions/025",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "hard",
+  "prompt": "Using manim-extensions' TangentPoint, construct the circle through the points (-1, 2) and (1, 1.5) that is tangent to the line from (-4, -1) to (4, -1). Draw the line, the two points, the red circle, a dashed radius to the tangent point, and label the tangent point T with LabelDot.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "TangentPoint",
+    "LabelDot"
+  ],
+  "reference_solution": "solutions/manim-extensions/025.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "geometry",
+    "tangent",
+    "construction"
+  ]
+}

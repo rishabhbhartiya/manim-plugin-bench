@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+media/
+results/mac_full.*
+.DS_Store

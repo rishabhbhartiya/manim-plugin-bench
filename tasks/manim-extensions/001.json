@@ -1,0 +1,25 @@
+{
+  "id": "manim-extensions/001",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "easy",
+  "prompt": "Using manim-extensions' TypeWriter animation, type \"Hello, Manim!\" at the top of the screen one character at a time (0.1 s per character), then type \"Plugins make it easier.\" below it.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "TypeWriter"
+  ],
+  "reference_solution": "solutions/manim-extensions/001.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "animation",
+    "text"
+  ]
+}

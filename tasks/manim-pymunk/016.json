@@ -1,0 +1,26 @@
+{
+  "id": "manim-pymunk/016",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, count bounces: drop a ball from (0, 2) onto a floor at y=-3, give the ball and floor collision types, and use a collision handler so a \"N bounces\" label in the top-left corner updates every time they touch. Simulate 4 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/016.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "collision-handler",
+    "counter"
+  ],
+  "notes": "set_collision_type only works after the body has been added (it raises AttributeError: no attribute 'shapes' before add_*_body)."
+}

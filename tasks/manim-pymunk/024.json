@@ -1,0 +1,28 @@
+{
+  "id": "manim-pymunk/024",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-pymunk, build Newton's cradle: five balls of radius 0.3 hanging 3 units below static dots at x = -1.2, -0.6, 0, 0.6, 1.2 (y=2.5) on VPinJoints drawn as lines, with elasticity 1. Start the leftmost ball pulled up and out to the left at the same string length, and simulate 5 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "VPinJoint"
+  ],
+  "reference_solution": "solutions/manim-pymunk/024.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "newtons-cradle",
+    "elasticity",
+    "pin-joint"
+  ],
+  "notes": "Balls are exactly 2r apart so they touch at rest; pymunk does not reproduce an ideal cradle, the energy spreads over several balls."
+}

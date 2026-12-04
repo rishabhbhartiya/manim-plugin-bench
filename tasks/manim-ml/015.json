@@ -1,0 +1,29 @@
+{
+  "id": "manim-ml/015",
+  "plugin": "manim-ml",
+  "plugin_version": "0.0.24",
+  "difficulty": "medium",
+  "prompt": "Using the manim-ml plugin, build an image autoencoder: a 28x28 numpy stripe image as an ImageLayer, feed-forward layers 3, 5 and 3, and the same image as an output ImageLayer. Scale 1.5x, fade it in and run a layer-by-layer forward pass.",
+  "required_imports": [
+    "manim_ml"
+  ],
+  "required_classes": [
+    "NeuralNetwork",
+    "ImageLayer",
+    "FeedForwardLayer"
+  ],
+  "reference_solution": "solutions/manim-ml/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "image",
+    "autoencoder",
+    "forward-pass"
+  ],
+  "notes": "IMG is a 28x28 uint8 diagonal-stripe pattern built with numpy, so no image file is needed. NeuralNetwork.make_forward_pass_animation() raises ValueError on manim 0.22 (every step wraps an empty AnimationGroup). The reference plays each layer's make_forward_pass_animation() and skips empty ones. Create() on a network with Conv2D/Image/Embedding layers raises ValueError (empty Succession in the create override), so the reference uses FadeIn."
+}

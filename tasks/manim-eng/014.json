@@ -1,0 +1,29 @@
+{
+  "id": "manim-eng/014",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, build a series Circuit of a 9 V battery, R_1 on the top wire and R_2 on the right side, draw voltage arrows V_1 and V_2 across the two resistors one after the other, and write 9 V = V_1 + V_2 at the bottom.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Battery",
+    "Resistor",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/014.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "series",
+    "voltage-arrow",
+    "kvl"
+  ]
+}

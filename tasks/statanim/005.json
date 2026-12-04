@@ -1,0 +1,25 @@
+{
+  "id": "statanim/005",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "easy",
+  "prompt": "Using statanim in a ThreeDScene, show the five polyhedral dice D4, D6, D8, D12 and D20 (size 0.7) in a row and fade them in together.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "Die3D"
+  ],
+  "reference_solution": "solutions/statanim/005.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "dice",
+    "props"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "statanim/024",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "hard",
+  "prompt": "Using statanim in a ThreeDScene, illustrate the law of large numbers: run the LLN accumulator for 200 fair coin flips (p = 0.5) on a chart starting at x = -3.5 with width 7 and vertical scale 3.5, drawn in batches of 5, with the fixed-in-frame title \"Law of large numbers\" at the top.",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "LLNAccumulator"
+  ],
+  "reference_solution": "solutions/statanim/024.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "lln",
+    "simulation"
+  ],
+  "notes": "animate_draw takes the scene and plays its own animations; the accumulator must be added to the scene first or only the p line appears."
+}

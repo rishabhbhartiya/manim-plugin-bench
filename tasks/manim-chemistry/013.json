@@ -1,0 +1,26 @@
+{
+  "id": "manim-chemistry/013",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "medium",
+  "prompt": "Using the manim-chemistry plugin, draw a Bohr model of oxygen (8, 8, 8) and spin its two electron shells around the nucleus for one full turn at constant speed, the inner shell one way and the outer shell the opposite way.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "BohrAtom"
+  ],
+  "reference_solution": "solutions/manim-chemistry/013.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "bohr",
+    "electrons",
+    "rotation"
+  ]
+}

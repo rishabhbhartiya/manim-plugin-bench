@@ -1,0 +1,27 @@
+{
+  "id": "manim-extensions/028",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "hard",
+  "prompt": "Using manim-extensions' RubiksCube in a ThreeDScene, show a cube scaled 0.6 with the camera at phi=50 degrees and theta=160 degrees, fade it in, then play the moves R, U, R' and U' with CubeMove (0.6 s each).",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "RubiksCube",
+    "CubeMove"
+  ],
+  "reference_solution": "solutions/manim-extensions/028.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "rubiks-cube",
+    "3d"
+  ],
+  "notes": "Solving (cube.solve_by_kociemba) needs the optional kociemba package; the moves themselves do not."
+}

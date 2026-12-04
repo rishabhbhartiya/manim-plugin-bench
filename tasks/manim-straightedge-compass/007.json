@@ -1,0 +1,27 @@
+{
+  "id": "manim-straightedge-compass/007",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "easy",
+  "prompt": "Using manim-straightedge-compass in a plain Scene (not EuclidScene), fade in a Compass mobject opened to radius 2 with its needle at the origin, then play CompassDrawArc so it draws a full blue circle.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "Compass",
+    "CompassDrawArc"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/007.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "compass",
+    "low-level"
+  ],
+  "notes": "CompassDrawArc grows an existing Arc, so it is seeded with a near-zero angle arc and the sweep is passed separately."
+}

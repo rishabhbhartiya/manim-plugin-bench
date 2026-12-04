@@ -1,0 +1,28 @@
+{
+  "id": "manim-eng/011",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, build a closed loop with a Circuit: a vertical 6 V battery on the left and a vertical resistor (label R, annotation 100 Ω) on the right, wired top to top and bottom to bottom with the circuit's automatic wires.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Battery",
+    "Resistor",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/011.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "series",
+    "wires"
+  ]
+}

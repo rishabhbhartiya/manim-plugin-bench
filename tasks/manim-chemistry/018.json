@@ -1,0 +1,26 @@
+{
+  "id": "manim-chemistry/018",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "medium",
+  "prompt": "Using the manim-chemistry plugin, write the reaction 2 H2 + O2 -> 2 H2O piece by piece, using ChemicalFormula for H2, O2 and H2O with hydrogen in light blue and oxygen in red, then circumscribe the whole equation.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "ChemicalFormula"
+  ],
+  "reference_solution": "solutions/manim-chemistry/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "equation",
+    "reaction"
+  ],
+  "notes": "manim-chemistry 0.5.1: ChemicalFormula colours element 1 with metal_color, element 2 with non_metal_color and O with oxygen_color; any further non-oxygen element is silently dropped."
+}

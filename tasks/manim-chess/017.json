@@ -1,0 +1,29 @@
+{
+  "id": "manim-chess/017",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "hard",
+  "prompt": "Using manim-chess, start from the custom FEN \"6k1/5ppp/8/8/8/8/5PPP/R5K1 w - - 0 1\" (a back-rank mate puzzle). First draw an arrow showing the idea a1-a8, remove it, then convert the PGN \"1. Ra8#\" from that FEN and play it, and mark g8.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board",
+    "play_game",
+    "convert_from_PGN"
+  ],
+  "reference_solution": "solutions/manim-chess/017.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "pgn",
+    "fen",
+    "puzzle"
+  ]
+}

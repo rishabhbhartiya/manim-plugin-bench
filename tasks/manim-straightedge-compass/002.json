@@ -1,0 +1,25 @@
+{
+  "id": "manim-straightedge-compass/002",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "easy",
+  "prompt": "Using manim-straightedge-compass, mark the point O at the origin and draw a circle of radius 2 around it with the animated compass.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/002.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circle",
+    "basics"
+  ]
+}

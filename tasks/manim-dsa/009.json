@@ -1,0 +1,29 @@
+{
+  "id": "manim-dsa/009",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-dsa plugin, visualise one pass of bubble sort on the indexed MArray [5, 1, 4, 2]. For each adjacent pair, highlight both cells, swap them if the left value is larger, then clear the highlight. The final array should read [1, 4, 2, 5].",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MArray"
+  ],
+  "reference_solution": "solutions/manim-dsa/009.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "array",
+    "sorting",
+    "bubble-sort",
+    "swap",
+    "highlight"
+  ],
+  "notes": "manim-dsa 0.4.0: arr[i] returns the wrong cell (an unused hidden element sits at submobject 0), so the reference uses arr.elements[i]."
+}

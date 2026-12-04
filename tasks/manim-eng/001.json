@@ -1,0 +1,26 @@
+{
+  "id": "manim-eng/001",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-eng plugin, draw a resistor symbol with the label R_1 and the annotation 220 Ω (typeset as TeX), scaled up and animated with Create.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Resistor"
+  ],
+  "reference_solution": "solutions/manim-eng/001.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "resistor",
+    "label",
+    "annotation"
+  ]
+}

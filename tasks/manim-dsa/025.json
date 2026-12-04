@@ -1,0 +1,29 @@
+{
+  "id": "manim-dsa/025",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-dsa plugin, animate Dijkstra's algorithm from A on the weighted undirected MGraph with edges A-B (4), A-C (1), B-C (2), B-D (5), C-D (8). Show a distance table as an MArray under the graph with node names below its cells, starting as 0, -, -, -. Update a distance cell whenever it improves and highlight each finalised node and its tree edge in green; the final distances are 0, 3, 1, 8.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MGraph",
+    "MArray"
+  ],
+  "reference_solution": "solutions/manim-dsa/025.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "graph",
+    "dijkstra",
+    "shortest-path",
+    "weighted"
+  ],
+  "notes": "manim-dsa 0.4.0: arr[i] returns the wrong cell (an unused hidden element sits at submobject 0), so the reference uses arr.elements[i]."
+}

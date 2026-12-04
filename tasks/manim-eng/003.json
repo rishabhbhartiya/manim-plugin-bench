@@ -1,0 +1,27 @@
+{
+  "id": "manim-eng/003",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-eng plugin, draw a resistor, a capacitor and an inductor side by side, labelled R, C and L, and draw them one after another.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Resistor",
+    "Capacitor",
+    "Inductor"
+  ],
+  "reference_solution": "solutions/manim-eng/003.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "passive",
+    "row"
+  ]
+}

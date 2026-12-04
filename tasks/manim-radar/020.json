@@ -1,0 +1,25 @@
+{
+  "id": "manim-radar/020",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, reveal a radar chart with radius 2.0 (Speed, Power, Range, Comfort, Price, Safety = 8, 6, 7, 9, 5, 8), push in on it by a factor of 1.35 over 0.8 s, morph it to 9, 7, 8, 9, 6, 9, then pull back out by the same factor.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart"
+  ],
+  "reference_solution": "solutions/manim-radar/020.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "camera"
+  ]
+}

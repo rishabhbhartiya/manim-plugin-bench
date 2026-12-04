@@ -1,0 +1,25 @@
+{
+  "id": "llmanim/015",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "medium",
+  "prompt": "Using llmanim, show a stack of 6 transformer layers that fits the frame, animate it appearing, play the data flow through the stack, highlight layer 3, and add the early/late layer labels.",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "LayerStackAnim"
+  ],
+  "reference_solution": "solutions/llmanim/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "layers",
+    "stack"
+  ]
+}

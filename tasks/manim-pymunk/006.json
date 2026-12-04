@@ -1,0 +1,25 @@
+{
+  "id": "manim-pymunk/006",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-pymunk, simulate moon gravity: create a SpaceScene with gravity (0, -1.62), drop a gray ball of radius 0.4 from (0, 2) onto a floor at y=-3, and add the label \"Moon\" in the top-left corner. Simulate 4 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/006.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "gravity",
+    "scene-config"
+  ]
+}

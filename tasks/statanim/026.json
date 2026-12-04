@@ -1,0 +1,26 @@
+{
+  "id": "statanim/026",
+  "plugin": "statanim",
+  "plugin_version": "0.2.0",
+  "difficulty": "hard",
+  "prompt": "Using statanim, deal a five-card poker hand: show a shuffled standard deck (seed 1) near the top of the screen, fade it in, and deal five cards face up into a row along the bottom (centred, 1.6 units apart).",
+  "required_imports": [
+    "statanim"
+  ],
+  "required_classes": [
+    "Deck3D"
+  ],
+  "reference_solution": "solutions/statanim/026.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "cards",
+    "props",
+    "deal"
+  ]
+}

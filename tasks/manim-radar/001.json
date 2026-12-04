@@ -1,0 +1,25 @@
+{
+  "id": "manim-radar/001",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "easy",
+  "prompt": "Using manim-radar, build a six-axis radar chart (Speed, Power, Range, Comfort, Price, Safety) with values 8, 6, 7, 9, 5, 8 and the title \"Six axes\", reveal it from the centre, and hold.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart"
+  ],
+  "reference_solution": "solutions/manim-radar/001.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "reveal"
+  ]
+}

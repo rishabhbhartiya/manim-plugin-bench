@@ -1,0 +1,27 @@
+{
+  "id": "manim-pymunk/023",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, build a double pendulum: a static pivot at (0, 3), a first ball (radius 0.25) at (1.5, 3) pinned to it, and a second ball at (3, 3) pinned to the first, with both joints drawn as lines. Simulate 5 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "VPinJoint"
+  ],
+  "reference_solution": "solutions/manim-pymunk/023.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "pendulum",
+    "chaos",
+    "pin-joint"
+  ]
+}

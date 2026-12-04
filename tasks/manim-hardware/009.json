@@ -1,0 +1,25 @@
+{
+  "id": "manim-hardware/009",
+  "plugin": "manim-hardware",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-hardware, build a datapath with 8 registers of 4 bits, write 12 into register 1 and 10 into register 2, then run an AND cycle with the result going into register 5.",
+  "required_imports": [
+    "manim_hardware"
+  ],
+  "required_classes": [
+    "HardwareDatapath"
+  ],
+  "reference_solution": "solutions/manim-hardware/009.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "datapath",
+    "and"
+  ]
+}

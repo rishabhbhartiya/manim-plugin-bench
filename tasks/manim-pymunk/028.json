@@ -1,0 +1,26 @@
+{
+  "id": "manim-pymunk/028",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-pymunk, topple a row of 8 dominoes: white 0.2 by 1.2 rectangles standing on a floor at y=-3, spaced 0.7 apart starting at x=-3. Push the first one with an impulse of (0.6, 0) applied 0.5 above its center so the whole row falls. Simulate 5 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/028.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "dominoes",
+    "impulse",
+    "chain-reaction"
+  ]
+}

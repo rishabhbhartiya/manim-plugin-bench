@@ -1,0 +1,25 @@
+{
+  "id": "manim-straightedge-compass/019",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "hard",
+  "prompt": "Using manim-straightedge-compass, construct the two tangents from the external point P (3, 0) to the circle of radius 1.8 around O (-1.5, 0): draw the circle, find the midpoint M of OP with a perpendicular-bisector construction (compass arcs of radius 3 around O and P near the intersections), draw the circle centred at M through O, mark where it meets the first circle as T1 and T2, and draw the tangent segments PT1 and PT2 and the radii OT1 and OT2.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/019.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "tangent",
+    "thales"
+  ]
+}

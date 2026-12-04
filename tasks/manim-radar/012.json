@@ -1,0 +1,25 @@
+{
+  "id": "manim-radar/012",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, reveal a radar chart over the axes Speed, Power, Range, Comfort, Price and Safety (values 8, 6, 7, 9, 5, 8), then do the big \"zoom\" transition to 3, 9, 9, 2, 8, 6 with a run time of 1.6 seconds and rename it \"Rebalanced\".",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart"
+  ],
+  "reference_solution": "solutions/manim-radar/012.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "zoom"
+  ]
+}

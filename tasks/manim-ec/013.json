@@ -1,0 +1,26 @@
+{
+  "id": "manim-ec/013",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-ec, show the consumption/investment split in the Solow model: draw the diagram, show the c and i share braces at the steady state, then raise the savings rate to 0.45 so the braces move with the new steady state.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "SolowDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/013.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "solow",
+    "shares"
+  ],
+  "notes": "shift_savings updates the share braces automatically while they are visible."
+}

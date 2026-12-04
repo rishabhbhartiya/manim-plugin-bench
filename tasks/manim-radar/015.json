@@ -1,0 +1,27 @@
+{
+  "id": "manim-radar/015",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, compare two players on one radar grid (\"Alice\" 7, 9, 4, 8, 6 and \"Bob\" 9, 5, 8, 6, 7 over Pace, Shooting, Passing, Dribbling, Defending, full scale 10), reveal it, then focus on Alice (dimming Bob) for a moment, then unfocus.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart",
+    "RadarData"
+  ],
+  "reference_solution": "solutions/manim-radar/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "focus"
+  ],
+  "notes": "focus()/unfocus() set a target opacity that the chart's updater eases towards; they are not animations, so the reference waits after each call."
+}

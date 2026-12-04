@@ -1,0 +1,25 @@
+{
+  "id": "manim-extensions/008",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "easy",
+  "prompt": "Using manim-extensions' ColorText, show a color swatch for the RGB value [255, 128, 0] above one for the named color RED, arranged vertically, and fade them in.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "ColorText"
+  ],
+  "reference_solution": "solutions/manim-extensions/008.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "color",
+    "text"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "manim-code-blocks-redux/011",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "medium",
+  "prompt": "Using manim-code-blocks, show a three-line Python block (x = 1, y = 2, print(x + y)) scaled 2x and highlight the second line with a translucent yellow rectangle as wide as the code background, positioned at that line.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/011.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "highlight",
+    "line"
+  ],
+  "notes": "CodeBlock.code is a single MarkupText, so a line is located from its height divided by the line count. The code text has z_index 3, so the bar uses 4 to stay visible."
+}

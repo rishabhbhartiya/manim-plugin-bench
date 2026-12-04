@@ -1,0 +1,26 @@
+{
+  "id": "manim-chess/018",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "hard",
+  "prompt": "Using manim-chess, show two boards side by side, each scaled to 55%: the left one plays 1. e4 c5 (Sicilian) and the right one plays 1. e4 e6 (French). Label them \"Sicilian\" and \"French\" above each board and play the left game first, then the right game.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board",
+    "play_game"
+  ],
+  "reference_solution": "solutions/manim-chess/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "layout"
+  ]
+}

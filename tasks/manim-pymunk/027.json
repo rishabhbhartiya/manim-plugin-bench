@@ -1,0 +1,31 @@
+{
+  "id": "manim-pymunk/027",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-pymunk, show joint limits: a wheel of radius 1 pinned at (-2, 0) is driven by a VSimpleMotor at rate 2, and a red 0.2 by 2 lever pinned at (2, 0) is tied to the wheel by a VRatchetJoint, while a VRotaryLimitJoint keeps the lever within plus or minus PI/4 of a static anchor and a VDampedRotarySpring (stiffness 50) pulls it back. Simulate 4 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "VPinJoint",
+    "VSimpleMotor",
+    "VRatchetJoint",
+    "VRotaryLimitJoint",
+    "VDampedRotarySpring"
+  ],
+  "reference_solution": "solutions/manim-pymunk/027.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "rotary-limit",
+    "ratchet",
+    "rotary-spring"
+  ]
+}

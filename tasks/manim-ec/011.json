@@ -1,0 +1,27 @@
+{
+  "id": "manim-ec/011",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-ec, show fiscal policy in IS-LM: a fiscal expansion that raises autonomous spending to 13, a pause, and then a fiscal contraction back to 9.5. Show a caption at the top that reads \"Fiscal expansion\" and then changes to \"Fiscal contraction\".",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "ISLMDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/011.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "is-lm",
+    "fiscal-policy",
+    "caption"
+  ],
+  "notes": "get_shift_animation never stores the new curve label, so a second shift of the same curve leaves the first moved label on screen. The reference removes the stale copy."
+}

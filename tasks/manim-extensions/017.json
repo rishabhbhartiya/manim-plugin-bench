@@ -1,0 +1,25 @@
+{
+  "id": "manim-extensions/017",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions' economics SupplyDemandDiagram, draw demand P = 9 - 0.5Q and supply P = 1 + 0.5Q with the equilibrium shown, then animate the supply curve shifting to P = 3 + 0.5Q with arrows.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "SupplyDemandDiagram"
+  ],
+  "reference_solution": "solutions/manim-extensions/017.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "economics",
+    "supply-demand"
+  ]
+}

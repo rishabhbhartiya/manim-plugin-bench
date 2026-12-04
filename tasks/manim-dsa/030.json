@@ -1,0 +1,28 @@
+{
+  "id": "manim-dsa/030",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-dsa plugin, animate Kahn's topological sort on the DAG with edges A->C, B->C, B->D, C->E, D->E, E->F drawn as an MGraph laid out left to right. Each time a node is taken from the queue, highlight it in green, append it to an initially empty MArray under the graph, and highlight its outgoing edges in green. The order should be A, B, C, D, E, F.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MGraph",
+    "MArray"
+  ],
+  "reference_solution": "solutions/manim-dsa/030.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "graph",
+    "dag",
+    "topological-sort",
+    "kahn"
+  ]
+}

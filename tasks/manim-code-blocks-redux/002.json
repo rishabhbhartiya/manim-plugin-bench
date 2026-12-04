@@ -1,0 +1,25 @@
+{
+  "id": "manim-code-blocks-redux/002",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "easy",
+  "prompt": "Using manim-code-blocks, display a Rust hello-world program (fn main with println!(\"Hello, world!\");) as a code block scaled 2x, created with create() over 2 seconds.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/002.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "rust",
+    "hello-world"
+  ]
+}

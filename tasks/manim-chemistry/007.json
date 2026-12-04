@@ -1,0 +1,27 @@
+{
+  "id": "manim-chemistry/007",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "easy",
+  "prompt": "Using the manim-chemistry plugin, draw ethanol as a skeletal formula with MMoleculeObject built from a MOL description with atoms C1 (0, 0), C2 (1.3, 0.75), O3 (2.6, 0); bonds 1-2 single, 2-3 single. Animate it with Create.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "MMoleculeObject"
+  ],
+  "reference_solution": "solutions/manim-chemistry/007.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "molecule",
+    "skeletal",
+    "mol-file"
+  ],
+  "notes": "manim-chemistry 0.5.1: molecule_from_string(..., format='mol') crashes (the MOL parser expects a list of lines), so the reference writes a temporary .mol file and uses molecule_from_file."
+}

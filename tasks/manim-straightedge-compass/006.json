@@ -1,0 +1,25 @@
+{
+  "id": "manim-straightedge-compass/006",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "easy",
+  "prompt": "Using manim-straightedge-compass, mark A at (-2.5, -1) and B at (2.5, 1), draw the segment AB, then compute the midpoint with the plugin's midpoint helper and mark it as M in the result yellow color.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/006.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "midpoint",
+    "segment"
+  ]
+}

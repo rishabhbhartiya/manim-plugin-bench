@@ -1,0 +1,27 @@
+{
+  "id": "manim-pymunk/026",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-pymunk, make a mini Galton board: a triangle of static peg dots (radius 0.08) in 5 rows spaced 0.6 apart starting at (0, 2), bins made of static vertical lines at the bottom, side walls at x=-2.4 and x=2.4, a floor at y=-3, and 15 small balls (radius 0.12) dropped one after another from just above the top peg. Simulate 6 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/026.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "galton-board",
+    "many-bodies",
+    "probability"
+  ],
+  "notes": "Bodies can be added while the simulation runs; each wait() advances the physics."
+}

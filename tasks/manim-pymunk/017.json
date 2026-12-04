@@ -1,0 +1,26 @@
+{
+  "id": "manim-pymunk/017",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, fill a cup: build an open cup from three static lines (walls at x=-2 and x=2 from y=1 down to y=-2, and a bottom from (-2, -2) to (2, -2)) and drop 10 blue balls of radius 0.2 into it from above. Simulate 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/017.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "container",
+    "many-bodies"
+  ],
+  "notes": "is_solid=False closes every outline (the last point is joined back to the first), so an open cup becomes a closed box. The reference builds the walls from separate Lines."
+}

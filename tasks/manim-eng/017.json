@@ -1,0 +1,30 @@
+{
+  "id": "manim-eng/017",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using the manim-eng plugin, build an LED circuit: a 5 V battery, a 330 Ω current-limiting resistor R on the top, an LED D_1 on the right with its anode at the top, and an open switch S on the bottom wire. Close the switch and then show a soft yellow glow behind the LED.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Battery",
+    "Resistor",
+    "LED",
+    "Switch",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/017.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "led",
+    "switch"
+  ]
+}

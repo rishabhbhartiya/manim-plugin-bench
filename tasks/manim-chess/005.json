@@ -1,0 +1,25 @@
+{
+  "id": "manim-chess/005",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "easy",
+  "prompt": "Using manim-chess, show the starting position and draw chess.com-style arrows from e2 to e4 and from g1 to f3, then remove the arrows.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board"
+  ],
+  "reference_solution": "solutions/manim-chess/005.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "arrows"
+  ]
+}

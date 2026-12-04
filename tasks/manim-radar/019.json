@@ -1,0 +1,25 @@
+{
+  "id": "manim-radar/019",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, build a radar chart with radius 2.4 and the rainbow web turned on (axes Speed, Power, Range, Comfort, Price, Safety; values 8, 6, 7, 5, 9, 4). First trace the web, then reveal the data polygon.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart"
+  ],
+  "reference_solution": "solutions/manim-radar/019.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "web"
+  ]
+}

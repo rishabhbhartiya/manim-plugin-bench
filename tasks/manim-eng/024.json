@@ -1,0 +1,29 @@
+{
+  "id": "manim-eng/024",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-eng plugin, draw a Wheatstone bridge in box form: two vertical arms (R_1 over R_3 on the left, R_2 over R_x on the right) joined by nodes at the top and bottom, a galvanometer drawn as a resistor labelled G between the arm midpoints, and a voltage source V on the far left feeding the top and bottom nodes. Then write R_1/R_3 = R_2/R_x.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Resistor",
+    "VoltageSource",
+    "Node",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/024.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "bridge",
+    "wheatstone"
+  ]
+}

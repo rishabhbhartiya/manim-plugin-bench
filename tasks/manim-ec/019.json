@@ -1,0 +1,27 @@
+{
+  "id": "manim-ec/019",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-ec's EconDiagram base class, build a labor-market diagram with axes labeled \"L\" and \"W\": labor demand W = 9 - 0.8L (blue, label \"LD\") and labor supply W = 1 + 0.8L (red, label \"LS\"), with the equilibrium marked as L* and W*. Create it, then shift labor supply to W = 2.6 + 0.8L with axis arrows.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "EconDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/019.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "custom-diagram",
+    "labor-market",
+    "shift"
+  ],
+  "notes": "LS starts at x_range [0, 10]; at L = 10 it reaches W = 9, inside the default y range."
+}

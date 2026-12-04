@@ -1,0 +1,25 @@
+{
+  "id": "manim-hardware/005",
+  "plugin": "manim-hardware",
+  "plugin_version": "0.1.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-hardware, show an ALU and execute the ADD operation on the inputs 6 and 7.",
+  "required_imports": [
+    "manim_hardware"
+  ],
+  "required_classes": [
+    "ArithmeticLogicUnit"
+  ],
+  "reference_solution": "solutions/manim-hardware/005.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "alu",
+    "execute"
+  ]
+}

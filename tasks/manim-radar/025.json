@@ -1,0 +1,27 @@
+{
+  "id": "manim-radar/025",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "hard",
+  "prompt": "Using manim-radar, compare two overflow datasets on one grid with full scale 10 (\"Hero\" 8, 6, 14, 9, 5, 8 in #17B8BA and \"Villain\" 12, 7, 6, 5, 13, 4 in #F040E0, axes Speed, Power, Range, Comfort, Price, Safety). Burst them in, then morph both to Hero 9, 7, 16, 8, 6, 9 and Villain 6, 11, 7, 6, 15, 5.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "OverflowRadarChart",
+    "RadarData"
+  ],
+  "reference_solution": "solutions/manim-radar/025.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "overflow",
+    "compare"
+  ]
+}

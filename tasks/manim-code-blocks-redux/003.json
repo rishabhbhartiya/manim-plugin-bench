@@ -1,0 +1,25 @@
+{
+  "id": "manim-code-blocks-redux/003",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "easy",
+  "prompt": "Using manim-code-blocks, show the SQL query SELECT name, age FROM users WHERE age > 18; as a code block scaled 2x, create it, wait one second and then remove it with uncreate().",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/003.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "sql",
+    "uncreate"
+  ]
+}

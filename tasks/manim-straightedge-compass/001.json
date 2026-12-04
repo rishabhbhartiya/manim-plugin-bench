@@ -1,0 +1,25 @@
+{
+  "id": "manim-straightedge-compass/001",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "easy",
+  "prompt": "Using manim-straightedge-compass, mark points A at (-2, 0) and B at (2, 0) with labels and draw the segment AB with the animated straightedge.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/001.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "segment",
+    "basics"
+  ]
+}

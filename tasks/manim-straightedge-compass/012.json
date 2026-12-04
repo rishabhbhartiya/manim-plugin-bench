@@ -1,0 +1,27 @@
+{
+  "id": "manim-straightedge-compass/012",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "medium",
+  "prompt": "Using manim-straightedge-compass in a plain Scene (not EuclidScene), fade in a Straightedge posed along the line from (-2.5, -1) to (2.5, 1), then use a PencilTip and RulerDraw to draw a yellow line along its edge between those points, and fade out the pencil and ruler.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "Straightedge",
+    "PencilTip",
+    "RulerDraw"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/012.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "straightedge",
+    "low-level"
+  ]
+}

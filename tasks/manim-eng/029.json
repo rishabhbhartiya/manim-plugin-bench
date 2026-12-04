@@ -1,0 +1,30 @@
+{
+  "id": "manim-eng/029",
+  "plugin": "manim-eng",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using the manim-eng plugin, build a circuit step by step: start from an empty Circuit, add and draw a battery V, a switch S, a resistor R and a capacitor C one at a time, then add and draw each connecting wire one at a time to close the loop, and finally close the switch.",
+  "required_imports": [
+    "manim_eng"
+  ],
+  "required_classes": [
+    "Battery",
+    "Switch",
+    "Resistor",
+    "Capacitor",
+    "Circuit"
+  ],
+  "reference_solution": "solutions/manim-eng/029.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "circuit",
+    "incremental",
+    "build"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "manim-chess/009",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "medium",
+  "prompt": "Using manim-chess, convert the PGN \"1. e4 e5 2. Nf3 Nc6 3. Bb5 a6\" (the Ruy Lopez) into moves and play it from the starting position.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board",
+    "play_game",
+    "convert_from_PGN"
+  ],
+  "reference_solution": "solutions/manim-chess/009.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "pgn"
+  ],
+  "notes": "convert_from_PGN finds the move text after the last ']' of the headers; a PGN with no header line yields no moves, so the reference keeps an [Event] header."
+}

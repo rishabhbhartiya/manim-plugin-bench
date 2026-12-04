@@ -1,0 +1,31 @@
+{
+  "id": "manim-pymunk/013",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-pymunk, build a 2:1 gear train: a small 8-tooth gear of radius 0.6 pinned at (-2, 0) driven by a VSimpleMotor at rate 2, and a large 16-tooth gear of radius 1.2 pinned at (0, 0) coupled with a VGearJoint so it turns at half speed in the opposite direction. Label them \"driver\" and \"driven\". Run 4 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene",
+    "Gear",
+    "VGearJoint",
+    "VPinJoint",
+    "VSimpleMotor"
+  ],
+  "reference_solution": "solutions/manim-pymunk/013.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "gear-train",
+    "motor",
+    "ratio"
+  ],
+  "notes": "VGearJoint ratio is (angle of b) / (angle of a) inverted: ratio=-2 makes the large gear turn at half speed, opposite way."
+}

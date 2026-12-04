@@ -1,0 +1,25 @@
+{
+  "id": "manim-code-blocks-redux/010",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "medium",
+  "prompt": "Using manim-code-blocks, show a Python code block with a buggy line (return a - b inside def add), scaled 2x, create it, then replace it with a fixed block (return a + b) in the same place using a fade transform.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/010.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "transform",
+    "bug-fix"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "manim-ec/003",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-ec, draw the default IS-LM diagram with its equilibrium and animate it with Create.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "ISLMDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/003.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "is-lm",
+    "create"
+  ]
+}

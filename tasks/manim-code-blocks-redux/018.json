@@ -1,0 +1,26 @@
+{
+  "id": "manim-code-blocks-redux/018",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "hard",
+  "prompt": "Using manim-code-blocks, step through a refactor in three versions of a Python function (a loop that sums a list with s = s + n, then sum(nums), then a one-line lambda), each scaled 2x. Show a caption \"Step k/3\" above, create version 1, and for each next version uncreate the old block, create the new one in the same place and update the caption.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/018.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "refactor",
+    "sequence",
+    "uncreate"
+  ]
+}

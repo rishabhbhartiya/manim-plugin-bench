@@ -1,0 +1,25 @@
+{
+  "id": "manim-hardware/015",
+  "plugin": "manim-hardware",
+  "plugin_version": "0.1.0",
+  "difficulty": "medium",
+  "prompt": "Using manim-hardware, build a 3-register, 6-bit RegisterFile with box width 0.5 and height 0.35, write 41 into register 0, 22 into register 1 and 63 into register 2, in a single AnimationGroup with a lag ratio of 0.3.",
+  "required_imports": [
+    "manim_hardware"
+  ],
+  "required_classes": [
+    "RegisterFile"
+  ],
+  "reference_solution": "solutions/manim-hardware/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "registers",
+    "group"
+  ]
+}

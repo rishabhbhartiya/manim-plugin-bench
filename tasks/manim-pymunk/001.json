@@ -1,0 +1,26 @@
+{
+  "id": "manim-pymunk/001",
+  "plugin": "manim-pymunk",
+  "plugin_version": "1.2.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-pymunk, drop a filled blue circle of radius 0.4 from (0, 2) onto a static floor line from (-6, -3) to (6, -3) and let it bounce for 3 seconds.",
+  "required_imports": [
+    "manim_pymunk"
+  ],
+  "required_classes": [
+    "SpaceScene"
+  ],
+  "reference_solution": "solutions/manim-pymunk/001.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "gravity",
+    "static-body",
+    "dynamic-body"
+  ]
+}

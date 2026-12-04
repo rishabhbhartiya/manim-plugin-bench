@@ -1,0 +1,29 @@
+{
+  "id": "manim-ec/017",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "hard",
+  "prompt": "Using manim-ec, place a small IS-LM diagram (axes 4 by 3) on the left and a small AD-AS diagram (axes 4 by 3) on the right, titled \"IS-LM\" and \"AD-AS\". Animate a monetary expansion in both at the same time: LM shifts with the money supply raised to 5, and AD shifts with the money supply raised to 30, both with axis arrows.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "ISLMDiagram",
+    "ADASDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/017.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "linked",
+    "is-lm",
+    "ad-as",
+    "monetary-policy"
+  ],
+  "notes": "The plugin's own LinkedISLM_ADAS class always raises TypeError (it passes numbered_eq to ADASDiagram, which does not accept it), so the linked layout is built from the two diagrams."
+}

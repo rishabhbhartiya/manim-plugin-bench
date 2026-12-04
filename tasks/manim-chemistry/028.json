@@ -1,0 +1,28 @@
+{
+  "id": "manim-chemistry/028",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "hard",
+  "prompt": "Using the manim-chemistry plugin, illustrate structural isomers: write C2H6O at the top with ChemicalFormula, then create ethanol (C-C-O chain) and dimethyl ether (C-O-C chain) as NamedMolecules from copies of the formula, connect them to the formula with arrows, and write 'same formula, different structure' at the bottom. Use MOL descriptions with atoms at (0, 0), (1.3, 0.75), (2.6, 0) and single bonds 1-2, 2-3.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "ChemicalFormula",
+    "NamedMolecule"
+  ],
+  "reference_solution": "solutions/manim-chemistry/028.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "molecule",
+    "isomers",
+    "formula"
+  ],
+  "notes": "manim-chemistry 0.5.1: molecule_from_string(..., format='mol') crashes (the MOL parser expects a list of lines), so the reference writes a temporary .mol file and uses molecule_from_file."
+}

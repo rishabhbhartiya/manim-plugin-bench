@@ -1,0 +1,31 @@
+[1/20] PASS manim-hardware/001
+[2/20] PASS manim-hardware/002
+[3/20] PASS manim-hardware/004
+[4/20] PASS manim-hardware/003
+[5/20] PASS manim-hardware/005
+[6/20] PASS manim-hardware/006
+[7/20] FAIL manim-hardware/007  (check failed)
+[8/20] FAIL manim-hardware/008  (check failed)
+[9/20] PASS manim-hardware/009
+[10/20] PASS manim-hardware/010
+[11/20] PASS manim-hardware/012
+[12/20] PASS manim-hardware/013
+[13/20] FAIL manim-hardware/011  (check failed)
+[14/20] PASS manim-hardware/015
+[15/20] PASS manim-hardware/014
+[16/20] FAIL manim-hardware/017  (check failed)
+[17/20] PASS manim-hardware/016
+[18/20] PASS manim-hardware/019
+[19/20] FAIL manim-hardware/018  (check failed)
+[20/20] PASS manim-hardware/020
+{
+  "tasks": 20,
+  "references_passing": 15,
+  "failing": [
+    "manim-hardware/007",
+    "manim-hardware/008",
+    "manim-hardware/011",
+    "manim-hardware/017",
+    "manim-hardware/018"
+  ]
+}

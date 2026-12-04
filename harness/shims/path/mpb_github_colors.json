@@ -1,0 +1,58 @@
+{
+ "C": {
+  "color": "#555555",
+  "url": "https://github.com/trending?l=C"
+ },
+ "C#": {
+  "color": "#7355dd",
+  "url": "https://github.com/trending?l=Csharp"
+ },
+ "C++": {
+  "color": "#f34b7d",
+  "url": "https://github.com/trending?l=C++"
+ },
+ "Fortran": {
+  "color": "#4d41b1",
+  "url": "https://github.com/trending?l=Fortran"
+ },
+ "Go": {
+  "color": "#00ADD8",
+  "url": "https://github.com/trending?l=Go"
+ },
+ "Haskell": {
+  "color": "#5e5086",
+  "url": "https://github.com/trending?l=Haskell"
+ },
+ "Java": {
+  "color": "#b07219",
+  "url": "https://github.com/trending?l=Java"
+ },
+ "JavaScript": {
+  "color": "#f1e05a",
+  "url": "https://github.com/trending?l=JavaScript"
+ },
+ "Lua": {
+  "color": "#000080",
+  "url": "https://github.com/trending?l=Lua"
+ },
+ "Python": {
+  "color": "#3572A5",
+  "url": "https://github.com/trending?l=Python"
+ },
+ "Ruby": {
+  "color": "#701516",
+  "url": "https://github.com/trending?l=Ruby"
+ },
+ "Rust": {
+  "color": "#dea584",
+  "url": "https://github.com/trending?l=Rust"
+ },
+ "SQL": {
+  "color": "#e38c00",
+  "url": "https://github.com/trending?l=SQL"
+ },
+ "TypeScript": {
+  "color": "#3178c6",
+  "url": "https://github.com/trending?l=TypeScript"
+ }
+}

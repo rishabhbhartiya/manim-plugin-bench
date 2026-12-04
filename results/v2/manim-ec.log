@@ -1,0 +1,25 @@
+[1/20] PASS manim-ec/002
+[2/20] PASS manim-ec/001
+[3/20] PASS manim-ec/003
+[4/20] PASS manim-ec/004
+[5/20] PASS manim-ec/005
+[6/20] PASS manim-ec/006
+[7/20] PASS manim-ec/007
+[8/20] PASS manim-ec/008
+[9/20] PASS manim-ec/010
+[10/20] PASS manim-ec/009
+[11/20] PASS manim-ec/012
+[12/20] PASS manim-ec/011
+[13/20] PASS manim-ec/013
+[14/20] PASS manim-ec/014
+[15/20] PASS manim-ec/015
+[16/20] PASS manim-ec/016
+[17/20] PASS manim-ec/017
+[18/20] PASS manim-ec/018
+[19/20] PASS manim-ec/019
+[20/20] PASS manim-ec/020
+{
+  "tasks": 20,
+  "references_passing": 20,
+  "failing": []
+}

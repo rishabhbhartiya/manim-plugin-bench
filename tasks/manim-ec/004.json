@@ -1,0 +1,25 @@
+{
+  "id": "manim-ec/004",
+  "plugin": "manim-ec",
+  "plugin_version": "0.1.0",
+  "difficulty": "easy",
+  "prompt": "Using manim-ec, draw the default Solow growth diagram (production function, savings curve and break-even line with the steady state marked) and animate it with Create.",
+  "required_imports": [
+    "manim_ec"
+  ],
+  "required_classes": [
+    "SolowDiagram"
+  ],
+  "reference_solution": "solutions/manim-ec/004.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "solow",
+    "create"
+  ]
+}

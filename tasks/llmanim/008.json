@@ -1,0 +1,28 @@
+{
+  "id": "llmanim/008",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "medium",
+  "prompt": "Using llmanim, build a small embedding pipeline: show a token row for \"the\", \"cat\", \"sat\" (IDs 1, 2, 3) near the top, a 4 x 6 matrix box in llmanim's token color below it that fills in, an animated data-flow arrow labeled \"embed\" from the row to the matrix, then highlight the tokens in sequence and highlight matrix row 2.",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "TokenRow",
+    "MatrixBox"
+  ],
+  "reference_solution": "solutions/llmanim/008.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "pipeline",
+    "embedding",
+    "readme"
+  ],
+  "notes": "This is the plugin README example with two fixes: TOKEN_COLOR lives in llmanim.base.shapes (not llmanim.styles.colors), and the row's boxes are row.token_boxes (the README uses row.boxes, which does not exist)."
+}

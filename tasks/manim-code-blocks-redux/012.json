@@ -1,0 +1,25 @@
+{
+  "id": "manim-code-blocks-redux/012",
+  "plugin": "manim-code-blocks-redux",
+  "plugin_version": "1.0.14",
+  "difficulty": "medium",
+  "prompt": "Using manim-code-blocks, show a Haskell factorial definition (factorial 0 = 1 / factorial n = n * factorial (n - 1)) scaled 2x with the title \"Recursion\" above it, create the block and write the title.",
+  "required_imports": [
+    "manim_code_blocks"
+  ],
+  "required_classes": [
+    "CodeBlock"
+  ],
+  "reference_solution": "solutions/manim-code-blocks-redux/012.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "haskell",
+    "title"
+  ]
+}

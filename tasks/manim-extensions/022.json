@@ -1,0 +1,27 @@
+{
+  "id": "manim-extensions/022",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions' algorithm Queue, show a queue of capacity 4 (total width 8) holding [7], enqueue new nodes 3 and then 9 (each starting to the right of the queue), then dequeue once.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "Queue",
+    "Node"
+  ],
+  "reference_solution": "solutions/manim-extensions/022.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "algorithm",
+    "queue"
+  ],
+  "notes": "Queue places enqueued nodes on top of existing ones for some capacity/width combinations (the docs' own QueueExample with capacity 5 and 3 initial items shows the overlap). capacity=4, total_width=8 with one initial item lays out cleanly."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "manim-chess/014",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "medium",
+  "prompt": "Using manim-chess, load the FEN \"r3k3/8/8/3N4/8/8/8/4K3 w - - 0 1\", show the knight fork idea by moving the knight d5-c7, then draw arrows from c7 to the king on e8 and the rook on a8 and mark both target squares.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board"
+  ],
+  "reference_solution": "solutions/manim-chess/014.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "tactics"
+  ]
+}

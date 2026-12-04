@@ -1,0 +1,25 @@
+{
+  "id": "llmanim/005",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "easy",
+  "prompt": "Using llmanim, draw a GPT-style transformer block diagram (pre-norm, with LayerNorm, multi-head attention, add, LayerNorm, FFN, add), scaled so it fits the frame, animate it appearing, and then play the data flow through it.",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "TransformerBlockDiagram"
+  ],
+  "reference_solution": "solutions/llmanim/005.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "transformer-block",
+    "gpt"
+  ]
+}

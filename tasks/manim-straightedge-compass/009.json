@@ -1,0 +1,24 @@
+{
+  "id": "manim-straightedge-compass/009",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "medium",
+  "prompt": "Using manim-straightedge-compass, construct the perpendicular bisector of A (-1.5, 0) and B (1.5, 0): draw a circle of radius |AB| around each point, mark the two intersections X and Y, draw the line XY, and mark where it crosses AB as M.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/009.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "perpendicular-bisector"
+  ]
+}

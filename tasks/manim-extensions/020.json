@@ -1,0 +1,26 @@
+{
+  "id": "manim-extensions/020",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "medium",
+  "prompt": "Using manim-extensions' Table, write a table (scaled 2x) with header [\"Fruit\", \"Price\"] and rows [\"Apple\", \"30\"] and [\"Mango\", \"60\"], circumscribe the \"Price\" column, then add a row [\"Banana\", \"10\"] with its animations.",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "Table"
+  ],
+  "reference_solution": "solutions/manim-extensions/020.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "table",
+    "data"
+  ],
+  "notes": "add_row returns (row, animations); the animations must be played by the caller."
+}

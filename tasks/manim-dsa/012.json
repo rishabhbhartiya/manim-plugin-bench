@@ -1,0 +1,27 @@
+{
+  "id": "manim-dsa/012",
+  "plugin": "manim-dsa",
+  "plugin_version": "0.4.0",
+  "difficulty": "easy",
+  "prompt": "Using the manim-dsa plugin, draw a call stack as an MStack in the green stack style holding the frames f, g and h (h on top), with the label 'Call Stack' above it. Keep everything on screen and animate its creation.",
+  "required_imports": [
+    "manim_dsa"
+  ],
+  "required_classes": [
+    "MStack",
+    "MStackStyle"
+  ],
+  "reference_solution": "solutions/manim-dsa/012.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "stack",
+    "style",
+    "label"
+  ]
+}

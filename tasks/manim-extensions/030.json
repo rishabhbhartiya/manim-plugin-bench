@@ -1,0 +1,28 @@
+{
+  "id": "manim-extensions/030",
+  "plugin": "manim-extensions",
+  "plugin_version": "1.0.6",
+  "difficulty": "hard",
+  "prompt": "Using manim-extensions' data_structures MArray, show the array [4, 8, 15, 16, 23] labelled \"nums\", add an MArrayPointer labelled \"i\" above index 0, then move the pointer to index 2, append 42 to the array, move the pointer to the new last element and relabel it \"end\".",
+  "required_imports": [
+    "manim_extensions"
+  ],
+  "required_classes": [
+    "MArray",
+    "MArrayPointer"
+  ],
+  "reference_solution": "solutions/manim-extensions/030.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "data-structures",
+    "array",
+    "pointer"
+  ],
+  "notes": "MArray takes the scene as its first argument and plays its own animations (shift_to_elem, append_elem)."
+}

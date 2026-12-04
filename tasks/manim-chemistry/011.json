@@ -1,0 +1,26 @@
+{
+  "id": "manim-chemistry/011",
+  "plugin": "manim-chemistry",
+  "plugin_version": "0.5.1",
+  "difficulty": "medium",
+  "prompt": "Using the manim-chemistry plugin, compare neon (10 e, 10 p, 10 n) and argon (18 e, 18 p, 22 n) as BohrAtoms side by side, then write the labels 'Neon (2, 8)' and 'Argon (2, 8, 8)' under them.",
+  "required_imports": [
+    "manim_chemistry"
+  ],
+  "required_classes": [
+    "BohrAtom"
+  ],
+  "reference_solution": "solutions/manim-chemistry/011.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "bohr",
+    "comparison",
+    "noble-gas"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "llmanim/003",
+  "plugin": "llmanim",
+  "plugin_version": "0.1.3",
+  "difficulty": "easy",
+  "prompt": "Using llmanim, show an 8-dimensional embedding vector bar labeled \"x\" with values evenly spaced from -1 to 1, fade it in, add value labels, and pulse it.",
+  "required_imports": [
+    "llmanim"
+  ],
+  "required_classes": [
+    "VectorBar"
+  ],
+  "reference_solution": "solutions/llmanim/003.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "vector",
+    "embedding"
+  ]
+}

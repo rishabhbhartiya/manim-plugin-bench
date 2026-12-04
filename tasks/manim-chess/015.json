@@ -1,0 +1,25 @@
+{
+  "id": "manim-chess/015",
+  "plugin": "manim-chess",
+  "plugin_version": "0.0.38",
+  "difficulty": "medium",
+  "prompt": "Using manim-chess, build a chessboard with custom colours (dark squares #B58863, light squares #F0D9B5), set the starting position, and move pieces by hand with move_piece: e2-e4, then c7-c5, pausing after each move.",
+  "required_imports": [
+    "manim_chess"
+  ],
+  "required_classes": [
+    "Board"
+  ],
+  "reference_solution": "solutions/manim-chess/015.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "chess",
+    "colors"
+  ]
+}

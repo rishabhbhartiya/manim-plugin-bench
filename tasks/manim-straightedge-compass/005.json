@@ -1,0 +1,25 @@
+{
+  "id": "manim-straightedge-compass/005",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "easy",
+  "prompt": "Using manim-straightedge-compass, open with the scene's title intro \"Straightedge and Compass\" (written, then moved to the corner), then mark O at the origin and draw a circle of radius 1.5 around it.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/005.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "intro",
+    "circle"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "manim-straightedge-compass/016",
+  "plugin": "manim-straightedge-compass",
+  "plugin_version": "0.1.1",
+  "difficulty": "hard",
+  "prompt": "Using manim-straightedge-compass, construct a regular hexagon inscribed in a circle: show the title intro \"Regular hexagon\", draw a circle of radius 2.2 around the origin, step around it with short compass arcs of the same radius to find the six vertices (starting at angle 0), mark them, and draw the six sides with the straightedge kept on stage between sides.",
+  "required_imports": [
+    "manim_sc"
+  ],
+  "required_classes": [
+    "EuclidScene"
+  ],
+  "reference_solution": "solutions/manim-straightedge-compass/016.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "hexagon",
+    "polygon",
+    "intro"
+  ],
+  "notes": "Tool timings are shortened via the EuclidScene class attributes so the video stays reasonably short. frame_edge_ok: construction arcs extend past the frame edge.",
+  "frame_edge_ok": true
+}

@@ -1,0 +1,25 @@
+[1/20] PASS manim-chess/002
+[2/20] PASS manim-chess/001
+[3/20] PASS manim-chess/003
+[4/20] PASS manim-chess/004
+[5/20] PASS manim-chess/005
+[6/20] PASS manim-chess/006
+[7/20] PASS manim-chess/007
+[8/20] PASS manim-chess/008
+[9/20] PASS manim-chess/009
+[10/20] PASS manim-chess/010
+[11/20] PASS manim-chess/011
+[12/20] PASS manim-chess/012
+[13/20] PASS manim-chess/013
+[14/20] PASS manim-chess/014
+[15/20] PASS manim-chess/015
+[16/20] PASS manim-chess/017
+[17/20] PASS manim-chess/018
+[18/20] PASS manim-chess/016
+[19/20] PASS manim-chess/020
+[20/20] PASS manim-chess/019
+{
+  "tasks": 20,
+  "references_passing": 20,
+  "failing": []
+}

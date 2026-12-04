@@ -1,0 +1,29 @@
+{
+  "id": "manim-radar/021",
+  "plugin": "manim-radar",
+  "plugin_version": "0.1.2",
+  "difficulty": "medium",
+  "prompt": "Using manim-radar, play a reel on a radar chart (Speed, Power, Range, Comfort, Price, Safety, starting at 8, 6, 7, 9, 5, 8) through three snapshots: \"All round\" 9, 9, 8, 9, 9, 9, \"Glass cannon\" 3, 10, 9, 2, 6, 2, and \"Tank\" 4, 6, 5, 8, 7, 10, with a starfield backdrop.",
+  "required_imports": [
+    "manim_radar"
+  ],
+  "required_classes": [
+    "RadarChart",
+    "RadarData",
+    "RadarReel"
+  ],
+  "reference_solution": "solutions/manim-radar/021.py",
+  "checks": [
+    "renders",
+    "uses_plugin",
+    "min_duration",
+    "frames"
+  ],
+  "min_duration_s": 1.0,
+  "tags": [
+    "radar",
+    "reel"
+  ],
+  "notes": "RadarReel.play_on(scene) plays its own intro, morphs and outro. frame_edge_ok: the reel's backdrop fills the whole frame.",
+  "frame_edge_ok": true
+}
