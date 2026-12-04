@@ -133,6 +133,7 @@ def find_solution(root: Path, rel: str):
     ../manim-plugin-bench-private (or $MPB_PRIVATE_DIR) with the same solutions/<plugin>/NNN.py layout.
     """
     import os
+    root = Path(root).resolve()   # relative "tasks/.." has no real parent otherwise
     for base in (root, Path(os.environ.get("MPB_PRIVATE_DIR", root.parent / "manim-plugin-bench-private"))):
         if (base / rel).is_file():
             return base / rel
