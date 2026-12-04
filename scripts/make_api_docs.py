@@ -23,6 +23,9 @@ MAX_METHODS = 14          # per class, chosen by overlap with the task prompt
 QUIRKS = json.loads((ROOT / "api_docs" / "quirks.json").read_text()) if (ROOT / "api_docs" / "quirks.json").exists() else {}
 
 
+ERRATA = json.loads((ROOT / "api_docs" / "errata.json").read_text()) if (ROOT / "api_docs" / "errata.json").exists() else {}
+
+
 def plugin_modules():
     mods = defaultdict(set)
     for f in (ROOT / "tasks").glob("*/*.json"):
@@ -138,10 +141,18 @@ def index_for(tops):
                 for mname, m in inspect.getmembers(cls, inspect.isfunction):
                     if mname.startswith("_") or m.__qualname__.split(".")[0] != name:
                         continue
-                    methods.append(f".{mname}{sig(m)}  {first_line(m)}".rstrip())
+                    tag = ""
+                    try:
+                        if "scene" in list(inspect.signature(m).parameters)[1:3]:
+                            tag = "  [takes the scene and plays its own animations: just call it, do not pass it to self.play]"
+                    except (TypeError, ValueError):
+                        pass
+                    methods.append(f".{mname}{sig(m)}  {first_line(m)}{tag}".rstrip())
                     mtoks.append(set(toks(mname) + toks(first_line(m))))
                 at = attrs_of(cls)
-                entries.append({"name": name, "imp": imp, "sig": sig(cls), "doc": first_line(cls),
+                abstract = inspect.isabstract(cls)
+                entries.append({"name": name, "imp": imp, "sig": sig(cls), "abstract": abstract,
+                                "doc": first_line(cls) + ("  [ABSTRACT: cannot be instantiated; use a concrete subclass]" if abstract else ""),
                                 "methods": methods, "mtoks": mtoks, "attrs": at,
                                 "tokens": toks(name) * 3 + toks(first_line(cls)) + toks(" ".join(
                                     m.split("(")[0] for m in methods)) + toks(" ".join(at))})
@@ -198,7 +209,7 @@ def contents(entries, skip, cap=5000):
     groups = defaultdict(list)
     for e in entries:
         if e["name"] not in skip:
-            groups[e["imp"].rsplit(" import ", 1)[0]].append(e["name"])
+            groups[e["imp"].rsplit(" import ", 1)[0]].append(e["name"] + (" (abstract)" if e.get("abstract") else ""))
     out, used = [], 0
     for imp, ns in sorted(groups.items()):
         line = f"{imp} import {', '.join(sorted(ns))}"
@@ -232,6 +243,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", type=Path, default=ROOT / "api_docs")
     ap.add_argument("--k", type=int, default=15, help="classes per task")
+    ap.add_argument("--errata", action="store_true",
+                    help="also add api_docs/errata.json (known plugin bugs) -> open_book_errata.jsonl")
     args = ap.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     idx = {pl: index_for(tops) for pl, tops in sorted(plugin_modules().items())}
@@ -249,7 +262,9 @@ def main():
         qt = frozenset(toks(t["prompt"]))
         text = "\n\n".join(render(e, qt) for e in got)
         toc = contents(idx[t["plugin"]], names)
-        quirks = QUIRKS.get(t["plugin"])
+        quirks = list(QUIRKS.get(t["plugin"], []))
+        if args.errata:
+            quirks += [x for x in ERRATA.get(t["plugin"], []) if x not in quirks]
         if toc:
             text += "\n\n# Other public names in this plugin (name only):\n" + toc
         if quirks:
@@ -267,7 +282,7 @@ def main():
             m_need += len(need); m_hit += len(shown)
         sizes.append(len(text))
         rows.append({"id": t["id"], "api_docs": text})
-    with open(args.out / "open_book.jsonl", "w") as fh:
+    with open(args.out / ("open_book_errata.jsonl" if args.errata else "open_book.jsonl"), "w") as fh:
         for r in rows:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
     print(f"methods used by the reference that are shown in the prompt: {m_hit}/{m_need}")

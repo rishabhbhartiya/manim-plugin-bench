@@ -1,0 +1,80 @@
+{
+  "llmanim": [
+    "Methods named fill_up_to, play_full, lookup, fill_next and overflow_flash take the scene and play their own animations; call them, do not pass them to self.play.",
+    "scaled_dot_product returns (output, weights). show_usage_label returns a Text to animate. side_by_side_comparison returns (RoPERotationAnim, FadeIn animation).",
+    "TOKEN_COLOR lives in llmanim.base.shapes (not llmanim.styles.colors). A row's boxes are row.token_boxes (README says row.boxes, which does not exist).",
+    "Attention stage ids are the strings 'input', 'proj', 'scores', 'softmax', 'weighted', 'output'. Transformer sub-layer kinds are case-sensitive: 'LN', 'MHA', 'Add', 'FFN' (lower-case silently highlights nothing).",
+    "CausalMask.build_anim animates cells that are not in the scene, so add the CausalMask to the scene before calling build_anim, or the -inf cells never appear."
+  ],
+  "manim-chemistry": [
+    "molecule_from_string(..., format='mol') crashes in 0.5.1 (the MOL parser expects a list of lines). Workaround: write the MOL text to a temporary .mol file and use molecule_from_file.",
+    "GMAnimationBuilder with default atoms/bonds crashes ('dict_values' has no copy); pass atoms and bonds explicitly as VGroups.",
+    "GraphMolecule may store a bond as (to, from); look edges up in both orders. Bond indices start at 0.",
+    "ChemicalFormula colours element 1 with metal_color, element 2 with non_metal_color and O with oxygen_color; any further non-oxygen element is silently dropped."
+  ],
+  "manim-chess": [
+    "play_game moves pieces instantly and waits one second after each move.",
+    "convert_from_PGN finds the move text after the last ']' of the header block; a PGN with no header line yields no moves, so keep an [Event \"x\"] header."
+  ],
+  "manim-code-blocks-redux": [
+    "CodeBlock.code is a single MarkupText; locate a line from its height divided by the line count. The code text has z_index 3, so anything drawn over it needs z_index 4 or more.",
+    "The C++ tokenizer raises 'Unrecognized Token' on preprocessor lines (#include, #define); start snippets at main().",
+    "create() returns (code background, code text, title background, title) animations.",
+    "Token types left out of a Theme are drawn white, so a light theme must also colour class names, symbols and the C# 'semicolon' token type."
+  ],
+  "manim-dsa": [
+    "In 0.4.0, arr[i] returns the wrong cell (an unused hidden element sits at submobject 0); use arr.elements[i].",
+    "pop() with the default index -1 shifts the new last cell onto its neighbour; pass the last index explicitly.",
+    "An MGraph built from a single node with no edges raises KeyError; start from an empty graph and add nodes."
+  ],
+  "manim-ec": [
+    "The shock methods and shift/savings methods return a list of animations that must be played in order.",
+    "get_shift_animation never stores the new curve label, so a second shift of the same curve leaves the old label on screen; remove the stale label yourself.",
+    "ADASDiagram(numbered_eq=True) (README) raises TypeError; use mark_equilibrium(..., numbered=True). The plugin's LinkedISLM_ADAS class always raises TypeError; build the linked layout from the two diagrams.",
+    "animate_shares_along returns an UpdateFromAlphaFunc on a group that is not yet in the scene; add the group to the scene first or the braces only appear at the end."
+  ],
+  "manim-eng": [
+    "In 0.1.0 a voltage source's voltage text uses the label slot, so passing both voltage= and label= shows only the voltage."
+  ],
+  "manim-extensions": [
+    "MArray takes the scene as its first argument and plays its own animations (shift_to_elem, append_elem).",
+    "add_row returns (row, animations) and increase_savings returns a list of animations; the caller must play them.",
+    "FileTree.highlight takes a zero-based line index. get_node takes a path tuple: (0, 2) is the third child of the root.",
+    "Queue overlaps enqueued nodes for some capacity/width combinations; capacity=4, total_width=8 with one initial item lays out cleanly.",
+    "cube.solve_by_kociemba needs the optional kociemba package; the moves themselves do not."
+  ],
+  "manim-hardware": [
+    "Build and play one cycle before constructing the next, so each reads the latest committed registers. Negative results wrap to the word length (7 - 8 = 15 in 4 bits)."
+  ],
+  "manim-ml": [
+    "NeuralNetwork.make_forward_pass_animation() raises ValueError on manim 0.22 (every step wraps an empty AnimationGroup). Play each layer's make_forward_pass_animation() yourself and skip empty ones.",
+    "Create() on a network with Conv2D/Image/Embedding layers raises ValueError (empty Succession); use FadeIn instead.",
+    "make_neural_network_dropout_animation() crashes on manim 0.22; pass dropout_node_indices to the layer directly (layer_args). Node indices follow node_group order, from the bottom node up.",
+    "nn.animate.scale(...) raises AttributeError; use ScaleInPlace or nn.animate.shift. NeuralNetwork.scale() returns None, so it cannot be chained. The max-pooling forward pass raises AttributeError (manim_ml.three_d_config is missing).",
+    "Setting manim_ml.config.color_scheme also changes the scene background to white; in light_mode the connection edges are drawn white too, so they are invisible.",
+    "Without run_time the convolution sweep makes a ~2 minute video."
+  ],
+  "manim-pymunk": [
+    "VGearJoint ratio is (angle of b) / (angle of a) inverted: ratio=-2 makes the large gear turn at half speed in the opposite direction.",
+    "set_collision_type only works after the body has been added (AttributeError: no attribute 'shapes' otherwise).",
+    "is_solid=False closes every outline (the last point is joined back to the first); build an open shape from separate Lines.",
+    "VPivotJoint(pivot_world=...) draws its marker at the wrong place; use anchor_a_local. VSimpleMotor(body, wheel, rate=PI) turns the wheels clockwise relative to the body, which drives right.",
+    "SpaceScene is a ZoomedScene, so self.camera.frame exists. Bodies can be added while the simulation runs; each wait() advances the physics.",
+    "Objects drawn overlapping (an axle inside a gear) collide unless they share a shape-filter group."
+  ],
+  "manim-radar": [
+    "set_scene_background() only sets config.background_color, so inside construct() it has no effect; also assign its return value to self.camera.background_color.",
+    "focus()/unfocus() set a target opacity that the chart's updater eases toward; they are not animations, so call self.wait() after each.",
+    "RadarReel.play_on(scene) and grow_in(scene) take the scene and play their own animations."
+  ],
+  "manim-straightedge-compass": [
+    "CompassDrawArc grows an existing Arc, so seed it with a near-zero-angle arc and pass the sweep separately.",
+    "Tool timings can be shortened via the EuclidScene class attributes."
+  ],
+  "statanim": [
+    "Ticker3D.write_in() sets opacity to 0 and then returns FadeIn, so the ticker never becomes visible; use FadeIn(ticker) instead.",
+    "highlight_* methods change the chart in place and return it, not an animation; .animate on the chart fails (it holds the scene).",
+    "run_accumulation(scene), animate_draw(scene) and CoinFlipAnimation.build(scene) take the scene; add the accumulator to the scene first. build(scene) returns a list of animations to play together.",
+    "VennDiagram3D(config) alone builds nothing; use the two_set / three_set factories. shade_region takes x_min and x_max (README says x_lo/x_hi, which raises TypeError)."
+  ]
+}
