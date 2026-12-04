@@ -126,28 +126,51 @@ def _run_parallel(jobs, workers: int, label: str):
     return sorted(results, key=lambda r: (r["id"], r.get("sample", 0)))
 
 
+def find_solution(root: Path, rel: str):
+    """Reference solution path: repo copy, else the private test-solutions checkout, else None.
+
+    Test-split reference solutions are not published (see README). Maintainers keep them in
+    ../manim-plugin-bench-private (or $MPB_PRIVATE_DIR) with the same solutions/<plugin>/NNN.py layout.
+    """
+    import os
+    for base in (root, Path(os.environ.get("MPB_PRIVATE_DIR", root.parent / "manim-plugin-bench-private"))):
+        if (base / rel).is_file():
+            return base / rel
+    return None
+
+
 def cmd_validate(args) -> int:
     tasks = load_tasks(args.tasks)
     problems = []
     ids = Counter(t.get("id") for t in tasks)
+    hidden = 0
     for t in tasks:
         path = Path(t.pop("_path"))
         problems += validate_task(t, path)
-        ref = Path(args.tasks).parent / t.get("reference_solution", "")
-        if not ref.is_file():
-            problems.append(f"{path}: reference solution not found at {ref}")
+        ref = find_solution(Path(args.tasks).parent, t.get("reference_solution", ""))
+        if ref is None:
+            hidden += 1
     problems += [f"duplicate id {i}" for i, n in ids.items() if n > 1]
     for p in problems:
         print(p)
-    print(f"{len(tasks)} tasks, {len(problems)} problems")
+    print(f"{len(tasks)} tasks, {len(problems)} problems"
+          + (f" ({hidden} reference solutions not available here: test split is private)" if hidden else ""))
     return 1 if problems else 0
 
 
 def cmd_verify(args) -> int:
     tasks = load_tasks(args.tasks, args.plugin)
     root = Path(args.tasks).parent
-    jobs = [(evaluate_one, t, (root / t["reference_solution"]).read_text(), args.timeout,
-             (args.keep / t["id"]) if args.keep else None) for t in tasks]
+    jobs, skipped = [], 0
+    for t in tasks:
+        ref = find_solution(root, t["reference_solution"])
+        if ref is None:
+            skipped += 1
+            continue
+        jobs.append((evaluate_one, t, ref.read_text(), args.timeout,
+                     (args.keep / t["id"]) if args.keep else None))
+    if skipped:
+        print(f"skipping {skipped} tasks without a reference solution (private test split)", file=sys.stderr)
     results = _run_parallel(jobs, args.workers, "verify")
     failed = [r for r in results if not r["passed"]]
     if args.out:
