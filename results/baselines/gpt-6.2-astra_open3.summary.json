@@ -1,0 +1,27 @@
+{
+  "overall": {
+    "tasks": 2,
+    "pass@1": 0.5
+  },
+  "by_plugin": {
+    "llmanim": {
+      "tasks": 1,
+      "pass@1": 1.0
+    },
+    "statanim": {
+      "tasks": 1,
+      "pass@1": 0.0
+    }
+  },
+  "by_difficulty": {
+    "medium": {
+      "tasks": 2,
+      "pass@1": 0.5
+    }
+  },
+  "failure_types": {
+    "IndexError": 1
+  },
+  "samples": 2,
+  "tasks_without_predictions": 348
+}
