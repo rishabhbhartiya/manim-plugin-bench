@@ -125,6 +125,22 @@ All reference solutions pass all checks.
 Plugins that do not work on Manim 0.22 are covered only through their working components; some
 plugins have 20 tasks instead of 30 for that reason. `notes` and the repo README list the bugs found.
 
+## Baselines (dev split)
+
+Pass@1 on the 84 dev tasks, open-book: the prompt includes a retrieved API reference of the plugin.
+Generation ran on Kaggle Benchmarks and scoring uses the harness. These are development numbers; the
+leaderboard that counts is on the hidden-solution test split (coming).
+
+| model | pass@1 (mean of samples) | samples | range |
+|---|---|---|---|
+| gemini-3.6-flash | 67.1% | 3 | 64.3-71.4% |
+| gemma-4-31b | 58.3% | 3 | 54.8-60.7% |
+| gpt-oss-120b | 40.5% | 1 | - |
+
+- Without the API reference a closed-book pilot (9 tasks, 4 models) scored 0%.
+- One sample is noisy: re-running the same prompts moves pass@1 by about 5 points. Compare models on averages of several samples.
+- gpt-oss-120b often writes `manif` instead of `manim` in imports, which fails the task regardless of the docs.
+
 ## Limitations
 
 - The checks do not prove the picture is *right*, only that the scene renders, uses the plugin and is not
