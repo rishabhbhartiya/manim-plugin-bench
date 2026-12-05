@@ -1,0 +1,64 @@
+{
+  "overall": {
+    "tasks": 47,
+    "pass@1": 0.5745
+  },
+  "by_plugin": {
+    "llmanim": {
+      "tasks": 5,
+      "pass@1": 0.8
+    },
+    "manim-chemistry": {
+      "tasks": 7,
+      "pass@1": 0.2857
+    },
+    "manim-chess": {
+      "tasks": 5,
+      "pass@1": 0.6
+    },
+    "manim-code-blocks-redux": {
+      "tasks": 5,
+      "pass@1": 0.8
+    },
+    "manim-dsa": {
+      "tasks": 7,
+      "pass@1": 0.4286
+    },
+    "manim-ec": {
+      "tasks": 5,
+      "pass@1": 0.8
+    },
+    "manim-eng": {
+      "tasks": 7,
+      "pass@1": 0.2857
+    },
+    "manim-extensions": {
+      "tasks": 6,
+      "pass@1": 0.8333
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "tasks": 16,
+      "pass@1": 0.75
+    },
+    "hard": {
+      "tasks": 11,
+      "pass@1": 0.4545
+    },
+    "medium": {
+      "tasks": 20,
+      "pass@1": 0.5
+    }
+  },
+  "failure_types": {
+    "AttributeError": 8,
+    "OtherCheckFailed": 4,
+    "PluginNotUsed": 3,
+    "ValueError": 2,
+    "TypeError": 2,
+    "SyntaxError": 1
+  },
+  "samples": 47,
+  "tasks_without_predictions": 303
+}

@@ -207,7 +207,7 @@ def cmd_score(args) -> int:
         out = Path(args.out)
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text("\n".join(json.dumps(r) for r in results) + "\n")
-        out.with_suffix(".summary.json").write_text(json.dumps(summary, indent=2))
+        (out.with_suffix(".summary.json") if out.suffix == ".jsonl" else out.with_name(out.name + ".summary.json")).write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))
     return 0
 
