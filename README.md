@@ -175,6 +175,28 @@ repo so they do not end up in training data. Consequences:
   `MPB_PRIVATE_DIR`) and `verify` then covers all 350 tasks.
 - Scoring a model needs no reference solution at all; the checks run on the generated code.
 
+## Baselines (dev split)
+
+Pass@1 on the 84 dev tasks, open-book (the prompt includes a retrieved API reference of the plugin).
+Generation ran on Kaggle Benchmarks; scoring uses this harness. Dev numbers are for development: the
+leaderboard that counts is on the hidden-solution **test** split (coming).
+
+| model | pass@1 (mean of samples) | samples | range |
+|---|---|---|---|
+| gemini-3.6-flash | 67.1% | 3 | 64.3-71.4% |
+| gemma-4-31b | 58.3% | 3 | 54.8-60.7% |
+| gpt-oss-120b | 40.5% | 1 | - |
+
+- **Docs matter.** Without the API reference a closed-book pilot (9 tasks, 4 models) scored 0%.
+- **One sample is noisy.** Re-running the same prompts moves pass@1 by about 5 points (84 tasks, 10-14
+  tasks flip). Compare models only on averages of several samples.
+- **Known plugin bugs.** Adding a short list of known plugin bugs ("errata") fixes tasks that never pass
+  otherwise (for example `statanim/007`, `statanim/030`), but the overall number stays within noise.
+- gpt-oss-120b often writes `manif` instead of `manim` in imports, which fails the task regardless of docs.
+
+Full tables: [`leaderboard/baselines.md`](leaderboard/baselines.md). Reproduce with
+`scripts/kaggle_generate.py` (generation) and `scripts/score_dir.py` (scoring).
+
 ## License
 
 Harness and tasks: MIT. Plugins keep their own (all MIT, see `docker/PLUGINS.md`).
