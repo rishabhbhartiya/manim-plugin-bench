@@ -46,4 +46,4 @@ for (model, label), v in sorted(cells.items(), key=lambda kv: (kv[0][0], order[k
     print(f"| {model} | {label} | {len(v)} | {sum(v)/len(v):.1%} | {min(v):.1%}-{max(v):.1%} |")
 print("\nOne sample moves by about 5 points on the dev split; compare rows with several samples.")
 if skipped:
-    print("\nSkipped (incomplete): " + ", ".join(skipped))
+    print("skipped (incomplete): " + ", ".join(skipped), file=sys.stderr)

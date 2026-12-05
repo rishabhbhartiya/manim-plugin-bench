@@ -181,11 +181,13 @@ Pass@1 on the 84 dev tasks, open-book (the prompt includes a retrieved API refer
 Generation ran on Kaggle Benchmarks; scoring uses this harness. Dev numbers are for development: the
 leaderboard that counts is on the hidden-solution **test** split (coming).
 
-| model | pass@1 (mean of samples) | samples | range |
-|---|---|---|---|
-| gemini-3.6-flash | 67.1% | 3 | 64.3-71.4% |
-| gemma-4-31b | 58.3% | 3 | 54.8-60.7% |
-| gpt-oss-120b | 40.5% | 1 | - |
+| model | docs | pass@1 (mean of samples) | samples | range |
+|---|---|---|---|---|
+| gemini-3.6-flash | v5 API reference | 67.1% | 3 | 64.3-71.4% |
+| gemma-4-31b | v5 API reference | 58.3% | 3 | 54.8-60.7% |
+| gpt-oss-120b | v5 API reference | 40.5% | 1 | - |
+
+Other docs versions (v4, and v5 plus known plugin bugs) are in [`baselines.md`](leaderboard/baselines.md).
 
 - **Docs matter.** Without the API reference a closed-book pilot (9 tasks, 4 models) scored 0%.
 - **One sample is noisy.** Re-running the same prompts moves pass@1 by about 5 points (84 tasks, 10-14

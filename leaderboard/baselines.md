@@ -12,5 +12,3 @@
 | gpt-oss-120b | v5 docs | 1 | 40.5% | 40.5%-40.5% |
 
 One sample moves by about 5 points on the dev split; compare rows with several samples.
-
-Skipped (incomplete): gpt-5.4-mini_open6.jsonl (47/84 tasks)
