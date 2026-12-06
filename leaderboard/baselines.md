@@ -1,4 +1,12 @@
-## Dev split, pass@1 (mean over samples)
+## Test split (266 tasks, reference solutions hidden), pass@1 (mean over samples)
+
+| model | docs | samples | mean | min-max |
+|---|---|---|---|---|
+| gemini-3.6-flash | v5 docs | 1 | 72.6% | 72.6%-72.6% |
+| gemma-4-31b | v5 docs | 1 | 66.2% | 66.2%-66.2% |
+| gpt-oss-120b | v5 docs | 1 | 35.7% | 35.7%-35.7% |
+
+## Dev split (84 tasks), pass@1 (mean over samples)
 
 | model | docs | samples | mean | min-max |
 |---|---|---|---|---|

@@ -1,0 +1,95 @@
+{
+  "overall": {
+    "tasks": 266,
+    "pass@1": 0.3571
+  },
+  "by_plugin": {
+    "llmanim": {
+      "tasks": 15,
+      "pass@1": 0.5333
+    },
+    "manim-chemistry": {
+      "tasks": 23,
+      "pass@1": 0.1304
+    },
+    "manim-chess": {
+      "tasks": 15,
+      "pass@1": 0.4
+    },
+    "manim-code-blocks-redux": {
+      "tasks": 15,
+      "pass@1": 0.6
+    },
+    "manim-dsa": {
+      "tasks": 23,
+      "pass@1": 0.1304
+    },
+    "manim-ec": {
+      "tasks": 15,
+      "pass@1": 0.4
+    },
+    "manim-eng": {
+      "tasks": 23,
+      "pass@1": 0.1739
+    },
+    "manim-extensions": {
+      "tasks": 23,
+      "pass@1": 0.5217
+    },
+    "manim-hardware": {
+      "tasks": 15,
+      "pass@1": 0.4667
+    },
+    "manim-ml": {
+      "tasks": 15,
+      "pass@1": 0.0667
+    },
+    "manim-pymunk": {
+      "tasks": 23,
+      "pass@1": 0.2609
+    },
+    "manim-radar": {
+      "tasks": 23,
+      "pass@1": 0.3478
+    },
+    "manim-straightedge-compass": {
+      "tasks": 15,
+      "pass@1": 0.8
+    },
+    "statanim": {
+      "tasks": 23,
+      "pass@1": 0.4348
+    }
+  },
+  "by_difficulty": {
+    "easy": {
+      "tasks": 91,
+      "pass@1": 0.5165
+    },
+    "hard": {
+      "tasks": 63,
+      "pass@1": 0.2698
+    },
+    "medium": {
+      "tasks": 112,
+      "pass@1": 0.2768
+    }
+  },
+  "failure_types": {
+    "TypeError": 45,
+    "AttributeError": 34,
+    "ImportError": 19,
+    "ValueError": 17,
+    "OtherCheckFailed": 15,
+    "NameError": 12,
+    "ModuleNotFoundError": 10,
+    "PluginNotUsed": 7,
+    "KeyError": 6,
+    "IndexError": 2,
+    "UnknownError": 2,
+    "AssertionError": 1,
+    "Timeout": 1
+  },
+  "samples": 266,
+  "tasks_without_predictions": 84
+}

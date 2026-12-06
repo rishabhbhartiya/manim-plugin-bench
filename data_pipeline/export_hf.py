@@ -125,11 +125,23 @@ All reference solutions pass all checks.
 Plugins that do not work on Manim 0.22 are covered only through their working components; some
 plugins have 20 tasks instead of 30 for that reason. `notes` and the repo README list the bugs found.
 
+## Baselines (test split)
+
+Pass@1 on the 266 test tasks (reference solutions hidden), open-book: the prompt includes a retrieved API
+reference of the plugin. One sample per model, so expect about 3 points of noise. Generation ran on Kaggle
+Benchmarks and scoring uses the harness.
+
+| model | docs | pass@1 | passed |
+|---|---|---|---|
+| gemini-3.6-flash | v5 API reference | 72.6% | 193/266 |
+| gemma-4-31b | v5 API reference | 66.2% | 176/266 |
+| gpt-oss-120b | v5 API reference | 35.7% | 95/266 |
+
 ## Baselines (dev split)
 
 Pass@1 on the 84 dev tasks, open-book: the prompt includes a retrieved API reference of the plugin.
 Generation ran on Kaggle Benchmarks and scoring uses the harness. These are development numbers; the
-leaderboard that counts is on the hidden-solution test split (coming).
+leaderboard that counts is on the hidden-solution test split (table above).
 
 | model | docs | pass@1 (mean of samples) | samples | range |
 |---|---|---|---|---|
