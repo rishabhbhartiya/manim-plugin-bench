@@ -29,7 +29,7 @@ SFT_FILE = "sft_v2.jsonl"
 BENCH_REPO = "rishabhbhartiya/manimplugin-bench"
 OPEN_BOOK_URL = ("https://raw.githubusercontent.com/rishabhbhartiya/manim-plugin-bench/main/"
                  "api_docs/open_book.jsonl")
-MAX_LEN = 4096                                # longer examples are dropped
+MAX_LEN = 6144                                # longer examples are dropped (4096 would drop 33% of the data)
 EPOCHS = 2
 LR = 2e-4
 ACCUM = 16
@@ -70,7 +70,14 @@ def encode(user, answer):
 
 
 def load_train():
-    path = hf_hub_download(SFT_REPO, SFT_FILE, repo_type="dataset")
+    token = os.environ.get("HF_TOKEN")
+    if not token:
+        try:  # Kaggle: Add-ons -> Secrets -> HF_TOKEN (needed while the SFT repo is private)
+            from kaggle_secrets import UserSecretsClient
+            token = UserSecretsClient().get_secret("HF_TOKEN")
+        except Exception:
+            token = None
+    path = hf_hub_download(SFT_REPO, SFT_FILE, repo_type="dataset", token=token)
     out, dropped = [], 0
     for line in open(path):
         r = json.loads(line)
