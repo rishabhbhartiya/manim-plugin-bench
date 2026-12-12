@@ -158,10 +158,9 @@ solution is also checked by eye at 25/50/75/100% of its video. Comparing sampled
    (easy/medium/hard mix), with 10% held out as a hidden test split.
 2. **Training data:** generate and render-filter candidate solutions from plugin
    docs and examples, dedup against the benchmark.
-3. **Baselines:** score open models (1.5B–7B) and an API model.
-4. **Fine-tune:** QLoRA SFT on a 1.5B–3B coder model (Kaggle/Colab GPUs),
-   then DPO and GRPO with this harness as the render reward. Push checkpoints to the HF Hub.
-5. **Release:** dataset and model on Hugging Face, leaderboard Space.
+3. **Baselines:** done. Three API or large open models on dev and test (see the tables below).
+4. **Fine-tune:** v1 done. QLoRA SFT of SmolLM3-3B on 980 render-filtered examples (1 epoch, Kaggle T4): 27.8% on test, against 0.0% for the base model on dev. Next: more data for the weak plugins (dsa, pymunk, statanim, eng), then DPO and GRPO with this harness as the render reward. Details in [`training/README.md`](training/README.md).
+5. **Release:** the dataset is on Hugging Face. The v1 adapter is prepared (private for now). A leaderboard Space is still open.
 
 ## Test-split reference solutions are private
 
