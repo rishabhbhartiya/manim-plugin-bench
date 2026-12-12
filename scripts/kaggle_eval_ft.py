@@ -21,10 +21,10 @@ from peft import PeftModel  # noqa: E402
 from transformers import AutoModelForCausalLM, AutoTokenizer  # noqa: E402
 
 # ---------------- CONFIG ----------------
-SPLIT = "dev"                                   # run "dev" first (84 tasks), then "test" (266)
-NAME = "ft-smollm3-3b"                          # model name shown in the leaderboard
+SPLIT = "test"                                  # "dev" (84 tasks) or "test" (266)
+NAME = "ft-smollm3-3b"                          # output file name; CHANGE it for every different model (base: "smollm3-3b-base")
 MODEL_ID = "HuggingFaceTB/SmolLM3-3B"
-ADAPTER = "/kaggle/working/ft/adapter"          # or a HF repo id
+ADAPTER = "/kaggle/input/notebooks/rishabhbhartiya/manim-plugin-smoke/ft/adapter"   # None = base model, no fine-tuning
 DOCS = "plain"
 SAMPLE = 1
 LIMIT = None
@@ -72,7 +72,7 @@ tok.padding_side = "left"
 if tok.pad_token is None:
     tok.pad_token = tok.eos_token
 model = AutoModelForCausalLM.from_pretrained(MODEL_ID, torch_dtype=torch.float16, device_map={"": 0})
-model = PeftModel.from_pretrained(model, ADAPTER)
+model = PeftModel.from_pretrained(model, ADAPTER) if ADAPTER else model   # ADAPTER = None -> the plain base model
 model.eval()
 
 

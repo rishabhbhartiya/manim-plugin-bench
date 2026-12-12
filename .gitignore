@@ -4,3 +4,9 @@ __pycache__/
 media/
 results/mac_full.*
 .DS_Store
+
+new_prompts.jsonl
+train_preds_*.jsonl
+repair_preds_*.jsonl
+runs/
+training/sft_v2.jsonl
