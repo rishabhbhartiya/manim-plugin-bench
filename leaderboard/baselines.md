@@ -2,6 +2,7 @@
 
 | model | docs | samples | mean | min-max |
 |---|---|---|---|---|
+| ft-smollm3-3b | v5 docs | 1 | 27.8% | 27.8%-27.8% |
 | gemini-3.6-flash | v5 docs | 1 | 72.6% | 72.6%-72.6% |
 | gemma-4-31b | v5 docs | 1 | 66.2% | 66.2%-66.2% |
 | gpt-oss-120b | v5 docs | 1 | 35.7% | 35.7%-35.7% |
@@ -10,6 +11,7 @@
 
 | model | docs | samples | mean | min-max |
 |---|---|---|---|---|
+| ft-smollm3-3b | v5 docs | 1 | 29.8% | 29.8%-29.8% |
 | gemini-3.6-flash | v4 docs | 1 | 72.6% | 72.6%-72.6% |
 | gemini-3.6-flash | v5 docs | 3 | 67.1% | 64.3%-71.4% |
 | gemini-3.6-flash | v5 docs + known bugs | 1 | 71.4% | 71.4%-71.4% |
@@ -18,5 +20,6 @@
 | gemma-4-31b | v5 docs + known bugs | 1 | 57.1% | 57.1%-57.1% |
 | gpt-oss-120b | v4 docs | 1 | 31.0% | 31.0%-31.0% |
 | gpt-oss-120b | v5 docs | 1 | 40.5% | 40.5%-40.5% |
+| smollm3-3b-base | v5 docs | 1 | 0.0% | 0.0%-0.0% |
 
 One sample moves by about 5 points on the dev split; compare rows with several samples.
