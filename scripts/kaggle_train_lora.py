@@ -28,12 +28,14 @@ class CompletionLossTrainer(Trainer):
     """Loss on the answer tokens only. The first attempts ran out of memory because SmolLM3 has a 128k vocabulary:
     full-length (6k tokens) fp32 logits are ~3 GB each. Here the backbone is run first, then lm_head + cross-entropy
     are applied to the answer positions in checkpointed chunks, so no big logits tensor is ever kept.
-    Batch size is 1, so the answer is the unmasked tail of the sequence."""
+    Works for any micro-batch size: the slice starts at the earliest answer token over all rows, and prompt tokens
+    of every row are already -100 in the labels, so they are ignored by the loss."""
 
     def compute_loss(self, model, inputs, return_outputs=False, num_items_in_batch=None, **kwargs):
         from torch.utils.checkpoint import checkpoint
         labels = inputs.pop("labels")
-        first = int((labels[0] != -100).nonzero()[0].item())      # index of the first answer token (>= 1)
+        has_ans = (labels != -100)
+        first = int(has_ans.any(dim=0).nonzero()[0].item())       # earliest answer token over ALL rows (>= 1)
         inner = self.accelerator.unwrap_model(model).get_base_model()   # SmolLM3ForCausalLM with the LoRA layers
         h = inner.model(input_ids=inputs["input_ids"], attention_mask=inputs.get("attention_mask"),
                         use_cache=False).last_hidden_state
