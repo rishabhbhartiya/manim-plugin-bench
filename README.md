@@ -159,7 +159,7 @@ solution is also checked by eye at 25/50/75/100% of its video. Comparing sampled
 2. **Training data:** generate and render-filter candidate solutions from plugin
    docs and examples, dedup against the benchmark.
 3. **Baselines:** done. Three API or large open models on dev and test (see the tables below).
-4. **Fine-tune:** v1 done. QLoRA SFT of SmolLM3-3B on 980 render-filtered examples (1 epoch, Kaggle T4): 27.8% on test, against 0.0% for the base model on dev. Next: more data for the weak plugins (dsa, pymunk, statanim, eng), then DPO and GRPO with this harness as the render reward. Details in [`training/README.md`](training/README.md).
+4. **Fine-tune:** done (two runs). QLoRA SFT of SmolLM3-3B on 980 render-filtered examples (1 epoch, Kaggle T4): 28.2% on test (corrected loss; the first run gave 27.8%), against 0.0% for the base model on dev. Next: more data for the weak plugins (dsa, pymunk, statanim, eng), then DPO and GRPO with this harness as the render reward. Details in [`training/README.md`](training/README.md).
 5. **Release:** the dataset is on Hugging Face. The v1 adapter is prepared (private for now). A leaderboard Space is still open.
 
 ## Test-split reference solutions are private
@@ -185,7 +185,7 @@ Benchmarks and scoring uses the harness.
 | gemini-3.6-flash | v5 API reference | 72.6% | 193/266 |
 | gemma-4-31b | v5 API reference | 66.2% | 176/266 |
 | gpt-oss-120b | v5 API reference | 35.7% | 95/266 |
-| SmolLM3-3B + LoRA fine-tune (ours, v1) | v5 API reference | 27.8% | 74/266 |
+| SmolLM3-3B + LoRA fine-tune (ours, run 2) | v5 API reference | 28.2% | 75/266 |
 
 The SmolLM3-3B row is our fine-tune of a 3B model (QLoRA on 980 filtered solutions written by gemini-3.6-flash for synthetic prompts, 1 epoch, greedy decoding, one sample). It is a different weight class from the other rows, so read it as a small-model baseline, not a direct comparison. The 95% range of a 266-task score is about plus or minus 5 points.
 
@@ -200,7 +200,7 @@ leaderboard that counts is on the hidden-solution **test** split (table above).
 | gemini-3.6-flash | v5 API reference | 67.1% | 3 | 64.3-71.4% |
 | gemma-4-31b | v5 API reference | 58.3% | 3 | 54.8-60.7% |
 | gpt-oss-120b | v5 API reference | 40.5% | 1 | - |
-| SmolLM3-3B + LoRA fine-tune (ours, v1) | v5 API reference | 29.8% | 1 | - |
+| SmolLM3-3B + LoRA fine-tune (ours, run 2) | v5 API reference | 27.4% | 1 | - |
 | SmolLM3-3B base (no fine-tune) | v5 API reference | 0.0% | 1 | - |
 
 The SmolLM3-3B base model passes 0 of 84 dev tasks: 50 of its 84 scripts have a SyntaxError, against 3 after the fine-tune.

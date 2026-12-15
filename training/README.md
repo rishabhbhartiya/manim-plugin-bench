@@ -33,7 +33,7 @@ Filters: renders, lasts >= 1 s, frame check, uses a name imported from the plugi
 | final set | 4,387 examples (`sft_v2.jsonl`, not published) |
 | length | the prompts hold about 3,000 to 5,000 tokens of API reference. A 4,096 limit would drop 33% of the examples (and nearly all of extensions, pymunk and chemistry); 6,144 keeps 95% |
 | training | 980 examples (70 per plugin), 1 epoch, 31 optimizer steps, about 5 h on a Kaggle T4 |
-| result | test 27.8% (74/266), dev 29.8% (25/84). Base SmolLM3-3B on dev: 0.0% (50 of 84 scripts fail with a SyntaxError) |
+| result | run 2 (corrected loss): test 28.2% (75/266), dev 27.4% (23/84). Run 1 (first run, loss ignored part of the answer tokens in some batch rows): test 27.8% (74/266), dev 29.8% (25/84). The two runs differ on 35 test tasks (18 vs 17, p=1.0), so the totals are equal within noise. Base SmolLM3-3B on dev: 0.0% (50 of 84 scripts fail with a SyntaxError) |
 
 Lessons:
 
