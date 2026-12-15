@@ -22,7 +22,7 @@ Pipeline (the dev split is the validation set and is never trained on; test task
 Filters: renders, lasts >= 1 s, frame check, uses a name imported from the plugin, and no near copy
 (5-gram Jaccard >= 0.8) of any benchmark reference solution; prompts within Jaccard 0.6 of a benchmark prompt are dropped.
 
-## Run log: v1 (December 2026)
+## Run log: runs 1 and 2 (December 2026)
 
 | step | result |
 |---|---|

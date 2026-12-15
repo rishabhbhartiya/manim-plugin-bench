@@ -160,7 +160,7 @@ solution is also checked by eye at 25/50/75/100% of its video. Comparing sampled
    docs and examples, dedup against the benchmark.
 3. **Baselines:** done. Three API or large open models on dev and test (see the tables below).
 4. **Fine-tune:** done (two runs). QLoRA SFT of SmolLM3-3B on 980 render-filtered examples (1 epoch, Kaggle T4): 28.2% on test (corrected loss; the first run gave 27.8%), against 0.0% for the base model on dev. Next: more data for the weak plugins (dsa, pymunk, statanim, eng), then DPO and GRPO with this harness as the render reward. Details in [`training/README.md`](training/README.md).
-5. **Release:** the dataset is on Hugging Face. The v1 adapter is prepared (private for now). A leaderboard Space is still open.
+5. **Release:** the dataset is on Hugging Face. The adapters from both runs are prepared (private for now; run 2, with the corrected loss, is the one reported in the paper). A leaderboard Space is still open.
 
 ## Test-split reference solutions are private
 
