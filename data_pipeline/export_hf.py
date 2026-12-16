@@ -137,6 +137,9 @@ Benchmarks and scoring uses the harness.
 | gemma-4-31b | v5 API reference | 66.2% | 176/266 |
 | gpt-oss-120b | v5 API reference | 35.7% | 95/266 |
 | SmolLM3-3B + LoRA fine-tune (ours, run 2) | v5 API reference | 28.2% | 75/266 |
+| SmolLM3-3B + LoRA fine-tune (ours, run 1, flawed loss) | v5 API reference | 27.8% | 74/266 |
+| SmolLM3-3B + LoRA fine-tune (ours, run 3, seed 7) | v5 API reference | 24.4% | 65/266 |
+| SmolLM3-3B, no fine-tune | v5 API reference | 0.8% | 2/266 |
 
 The SmolLM3-3B row is our fine-tune of a 3B model (QLoRA on 980 filtered solutions written by gemini-3.6-flash for synthetic prompts, 1 epoch, greedy decoding, one sample). It is a different weight class from the other rows, so read it as a small-model baseline, not a direct comparison. The 95% range of a 266-task score is about plus or minus 5 points.
 
@@ -152,6 +155,9 @@ leaderboard that counts is on the hidden-solution test split (table above).
 | gemma-4-31b | v5 API reference | 58.3% | 3 | 54.8-60.7% |
 | gpt-oss-120b | v5 API reference | 40.5% | 1 | - |
 | SmolLM3-3B + LoRA fine-tune (ours, run 2) | v5 API reference | 27.4% | 1 | - |
+| SmolLM3-3B + LoRA fine-tune (ours, run 1, flawed loss) | v5 API reference | 29.8% | 1 | - |
+| SmolLM3-3B + LoRA fine-tune (ours, run 3, seed 7) | v5 API reference | 33.3% | 1 | - |
+| SmolLM3-3B, no fine-tune | v5 API reference | 0.0% | 1 | - |
 | SmolLM3-3B base (no fine-tune) | v5 API reference | 0.0% | 1 | - |
 
 The SmolLM3-3B base model passes 0 of 84 dev tasks: 50 of its 84 scripts have a SyntaxError, against 3 after the fine-tune.
