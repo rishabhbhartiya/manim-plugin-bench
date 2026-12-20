@@ -128,14 +128,20 @@ plugins have 20 tasks instead of 30 for that reason. `notes` and the repo README
 ## Baselines (test split)
 
 Pass@1 on the 266 test tasks (reference solutions hidden), open-book: the prompt includes a retrieved API
-reference of the plugin. One sample per model, so expect about 3 points of noise. Generation ran on Kaggle
-Benchmarks and scoring uses the harness.
+reference of the plugin. Hosted models are single samples, except gemini-3.6-flash and gemma-4-31b, which are the
+mean of three samples. Expect a few points of noise from sampling alone. gpt-5.5 was run on the test split only.
+Generation ran on Kaggle Benchmarks and scoring uses the harness.
 
 | model | docs | pass@1 | passed |
 |---|---|---|---|
-| gemini-3.6-flash | v5 API reference | 72.6% | 193/266 |
-| gemma-4-31b | v5 API reference | 66.2% | 176/266 |
+| gemini-3.6-flash (mean of 3) | v5 API reference | 72.3% | 192.3/266 |
+| gpt-5.5 | v5 API reference | 69.9% | 186/266 |
+| gemma-4-31b (mean of 3) | v5 API reference | 64.7% | 172.0/266 |
+| grok-4.6 | v5 API reference | 64.3% | 171/266 |
+| gpt-5.4-mini | v5 API reference | 57.1% | 152/266 |
+| gemma-4-26b-a4b | v5 API reference | 52.3% | 139/266 |
 | gpt-oss-120b | v5 API reference | 35.7% | 95/266 |
+| gpt-5.4-nano | v5 API reference | 33.8% | 90/266 |
 | SmolLM3-3B + LoRA fine-tune (ours, run 2) | v5 API reference | 28.2% | 75/266 |
 | SmolLM3-3B + LoRA fine-tune (ours, run 1, flawed loss) | v5 API reference | 27.8% | 74/266 |
 | SmolLM3-3B + LoRA fine-tune (ours, run 3, seed 7) | v5 API reference | 24.4% | 65/266 |
@@ -157,7 +163,6 @@ leaderboard that counts is on the hidden-solution test split (table above).
 | SmolLM3-3B + LoRA fine-tune (ours, run 2) | v5 API reference | 27.4% | 1 | - |
 | SmolLM3-3B + LoRA fine-tune (ours, run 1, flawed loss) | v5 API reference | 29.8% | 1 | - |
 | SmolLM3-3B + LoRA fine-tune (ours, run 3, seed 7) | v5 API reference | 33.3% | 1 | - |
-| SmolLM3-3B, no fine-tune | v5 API reference | 0.0% | 1 | - |
 | SmolLM3-3B base (no fine-tune) | v5 API reference | 0.0% | 1 | - |
 
 The SmolLM3-3B base model passes 0 of 84 dev tasks: 50 of its 84 scripts have a SyntaxError, against 3 after the fine-tune.
